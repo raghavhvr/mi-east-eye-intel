@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:39:10.923Z",
+  "generated_at": "2026-11-30T11:52:57.028Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -21,11 +21,23 @@
       "condition": "Partly Cloudy",
       "city": "Riyadh"
     },
-    "UAE": {
-      "temp_c": 29,
-      "wind_kmh": 4,
+    "Oman": {
+      "temp_c": 28,
+      "wind_kmh": 23,
       "condition": "Clear",
-      "city": "Abu Dhabi"
+      "city": "Muscat"
+    },
+    "Bahrain": {
+      "temp_c": 27,
+      "wind_kmh": 5,
+      "condition": "Partly Cloudy",
+      "city": "Manama"
+    },
+    "Kuwait": {
+      "temp_c": 25,
+      "wind_kmh": 14,
+      "condition": "Partly Cloudy",
+      "city": "Kuwait City"
     },
     "Qatar": {
       "temp_c": 28,
@@ -33,74 +45,65 @@
       "condition": "Clear",
       "city": "Doha"
     },
-    "Kuwait": {
-      "temp_c": 28,
-      "wind_kmh": 6,
+    "UAE": {
+      "temp_c": 29,
+      "wind_kmh": 9,
       "condition": "Partly Cloudy",
-      "city": "Kuwait City"
-    },
-    "Oman": {
-      "temp_c": 28,
-      "wind_kmh": 25,
-      "condition": "Clear",
-      "city": "Muscat"
-    },
-    "Bahrain": {
-      "temp_c": 25,
-      "wind_kmh": 7,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
-    },
-    "Lebanon": {
-      "temp_c": 19,
-      "wind_kmh": 26,
-      "condition": "Partly Cloudy",
-      "city": "Beirut"
-    },
-    "Yemen": {
-      "temp_c": 25,
-      "wind_kmh": 4,
-      "condition": "Clear",
-      "city": "Sanaa"
-    },
-    "Jordan": {
-      "temp_c": 18,
-      "wind_kmh": 21,
-      "condition": "Partly Cloudy",
-      "city": "Amman"
-    },
-    "Iraq": {
-      "temp_c": 24,
-      "wind_kmh": 10,
-      "condition": "Partly Cloudy",
-      "city": "Baghdad"
+      "city": "Abu Dhabi"
     },
     "Egypt": {
       "temp_c": 23,
-      "wind_kmh": 5,
+      "wind_kmh": 17,
       "condition": "Partly Cloudy",
       "city": "Cairo"
     },
-    "Iran": {
-      "temp_c": 18,
-      "wind_kmh": 5,
+    "Yemen": {
+      "temp_c": 26,
+      "wind_kmh": 8,
       "condition": "Clear",
+      "city": "Sanaa"
+    },
+    "Iran": {
+      "temp_c": 12,
+      "wind_kmh": 5,
+      "condition": "Rain",
       "city": "Tehran"
+    },
+    "Iraq": {
+      "temp_c": 19,
+      "wind_kmh": 12,
+      "condition": "Showers",
+      "city": "Baghdad"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.312234,
+    "KWD": 0.311722,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 54.822326,
-    "IQD": 1513.934906
+    "EGP": 54.686418,
+    "IQD": 1514.615995
   },
   "lottery": {
     "items": [
+      {
+        "id": "reddit-lot-1y8kvht",
+        "title": "California lottery scratchers",
+        "summary": "Does anyone play the California lottery scratchers? If so which ones do you choose? Have you won which ones have the best odds( I know it’s random) what is the most that you have won?",
+        "url": "https://reddit.com/r/Lottery/comments/1y8kvht/california_lottery_scratchers/",
+        "timestamp": "2026-11-29T17:55:51.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 5,
+        "comments": 10,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "reddit-lot-1y83c00",
         "title": "Powerball Winning Numbers (Saturday)",
@@ -171,23 +174,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 6,
+        "score": 7,
         "comments": 2,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly9w",
-        "title": "ICE arrests illegal immigrant after $1m lottery win",
-        "summary": "ICE arrests lottery winner Ariel Velasquez-Morales, a Salvadoran immigrant who won $1m in the Massachusetts Lottery, and says he will be removed from the U\n\nRead More: https://punchng.com/ice-arrests-illegal-immigrant-after-1m-lottery-win/",
-        "url": "https://punchng.com/ice-arrests-illegal-immigrant-after-1m-lottery-win/",
-        "timestamp": "2026-11-26T17:08:55Z",
-        "source": "The Punch",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -535,65 +523,20 @@
         "comments": 6,
         "mood": "ANXIOUS",
         "isME": false
-      },
-      {
-        "id": "reddit-lot-1xz0jw3",
-        "title": "100 gets you 1000",
-        "summary": "Hit dm best lottery program must have PayPal",
-        "url": "https://reddit.com/r/Lottery/comments/1xz0jw3/100_gets_you_1000/",
-        "timestamp": "2026-11-18T00:04:39.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "NEUTRAL",
-        "isME": false
-      },
-      {
-        "id": "reddit-lot-1xypvh4",
-        "title": "Michigan lottery app claiming",
-        "summary": "You can now apparently cash tickets using the app 600$ and more. I just tried scanning 10 10$ silver and gold cashwords and won 0$. So i will never know. Goodbye 100$",
-        "url": "https://reddit.com/r/Lottery/comments/1xypvh4/michigan_lottery_app_claiming/",
-        "timestamp": "2026-11-17T17:03:14.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 16,
-        "comments": 4,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "reddit-lot-1xy8ibp",
-        "title": "Powerball Winning Numbers (Monday)",
-        "summary": "↑0 · 💬0",
-        "url": "https://reddit.com/r/Lottery/comments/1xy8ibp/powerball_winning_numbers_monday/",
-        "timestamp": "2026-11-17T02:20:17.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
       }
     ],
     "meta": {
-      "totalSignals": 32,
+      "totalSignals": 29,
       "meSignals": 0,
       "moodDist": {
-        "HOPEFUL": 24,
+        "HOPEFUL": 22,
         "CYNICAL": 0,
         "ANXIOUS": 3,
-        "NEUTRAL": 5
+        "NEUTRAL": 4
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 25
+      "uncertaintyScore": 24
     }
   }
 }
