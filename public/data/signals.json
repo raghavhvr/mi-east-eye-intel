@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:52:57.028Z",
+  "generated_at": "2026-12-01T19:33:04.110Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,80 +15,212 @@
     "Iran": null
   },
   "weather": {
+    "Kuwait": {
+      "temp_c": 21,
+      "wind_kmh": 7,
+      "condition": "Showers",
+      "city": "Kuwait City"
+    },
+    "Bahrain": {
+      "temp_c": 24,
+      "wind_kmh": 11,
+      "condition": "Partly Cloudy",
+      "city": "Manama"
+    },
     "Saudi Arabia": {
-      "temp_c": 26,
-      "wind_kmh": 8,
+      "temp_c": 24,
+      "wind_kmh": 13,
       "condition": "Partly Cloudy",
       "city": "Riyadh"
     },
     "Oman": {
-      "temp_c": 28,
-      "wind_kmh": 23,
-      "condition": "Clear",
+      "temp_c": 25,
+      "wind_kmh": 7,
+      "condition": "Partly Cloudy",
       "city": "Muscat"
     },
-    "Bahrain": {
-      "temp_c": 27,
-      "wind_kmh": 5,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
-    },
-    "Kuwait": {
-      "temp_c": 25,
-      "wind_kmh": 14,
-      "condition": "Partly Cloudy",
-      "city": "Kuwait City"
-    },
     "Qatar": {
-      "temp_c": 28,
-      "wind_kmh": 9,
+      "temp_c": 24,
+      "wind_kmh": 6,
       "condition": "Clear",
       "city": "Doha"
     },
     "UAE": {
-      "temp_c": 29,
-      "wind_kmh": 9,
-      "condition": "Partly Cloudy",
+      "temp_c": 25,
+      "wind_kmh": 8,
+      "condition": "Clear",
       "city": "Abu Dhabi"
     },
+    "Lebanon": {
+      "temp_c": 17,
+      "wind_kmh": 6,
+      "condition": "Partly Cloudy",
+      "city": "Beirut"
+    },
+    "Jordan": {
+      "temp_c": 10,
+      "wind_kmh": 5,
+      "condition": "Clear",
+      "city": "Amman"
+    },
+    "Iraq": {
+      "temp_c": 18,
+      "wind_kmh": 13,
+      "condition": "Partly Cloudy",
+      "city": "Baghdad"
+    },
     "Egypt": {
-      "temp_c": 23,
-      "wind_kmh": 17,
+      "temp_c": 18,
+      "wind_kmh": 8,
       "condition": "Partly Cloudy",
       "city": "Cairo"
     },
     "Yemen": {
-      "temp_c": 26,
-      "wind_kmh": 8,
+      "temp_c": 17,
+      "wind_kmh": 9,
       "condition": "Clear",
       "city": "Sanaa"
     },
     "Iran": {
-      "temp_c": 12,
-      "wind_kmh": 5,
-      "condition": "Rain",
+      "temp_c": 10,
+      "wind_kmh": 4,
+      "condition": "Partly Cloudy",
       "city": "Tehran"
-    },
-    "Iraq": {
-      "temp_c": 19,
-      "wind_kmh": 12,
-      "condition": "Showers",
-      "city": "Baghdad"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.311722,
+    "KWD": 0.312476,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 54.686418,
-    "IQD": 1514.615995
+    "EGP": 54.407195,
+    "IQD": 1514.650231
   },
   "lottery": {
     "items": [
+      {
+        "id": "reddit-lot-1ya77iv",
+        "title": "Researching Lottery Players!!!",
+        "summary": "What's up everyone! I'm a college student working on a marketing project focused on lottery games and what players look for when buying tickets. We're conducting a quick survey to better understand lottery players' preferences, habits, and ",
+        "url": "https://reddit.com/r/Lottery/comments/1ya77iv/researching_lottery_players/",
+        "timestamp": "2026-12-01T16:06:02.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 1,
+        "comments": 0,
+        "mood": "ANXIOUS",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1y9u9r8",
+        "title": "I won on a second chance website promotion. The lottery never contacted me to claim my prize",
+        "summary": "I enter my losing lottery tickets for second chance promotions, I’ve been entering for years with no luck. I was randomly browsing through the winners for the current promotion and.. MY NAME WAS RIGHT THERE. The drawing date was November 10",
+        "url": "https://reddit.com/r/Lottery/comments/1y9u9r8/i_won_on_a_second_chance_website_promotion_the/",
+        "timestamp": "2026-12-01T04:53:26.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 15,
+        "comments": 12,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1y9r5fe",
+        "title": "Powerball Winning Numbers (Monday)",
+        "summary": "↑1 · 💬0",
+        "url": "https://reddit.com/r/Lottery/comments/1y9r5fe/powerball_winning_numbers_monday/",
+        "timestamp": "2026-12-01T02:20:12.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 1,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1y9mf6o",
+        "title": "Plan on starting a YouTube channel",
+        "summary": "I plan on starting a Michigan lottery online and In store channel.   Channel name: MIlottoGamble",
+        "url": "https://reddit.com/r/Lottery/comments/1y9mf6o/plan_on_starting_a_youtube_channel/",
+        "timestamp": "2026-11-30T22:47:36.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 2,
+        "comments": 0,
+        "mood": "NEUTRAL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1y9fpzw",
+        "title": "College Student Researching Lottery Players - Would Appreciate Your Input!",
+        "summary": "What's up everyone! I'm a college student working on a marketing project focused on lottery games and what players look for when buying tickets. We're conducting a quick survey to better understand lottery players' preferences, habits, and ",
+        "url": "https://reddit.com/r/Lottery/comments/1y9fpzw/college_student_researching_lottery_players_would/",
+        "timestamp": "2026-11-30T18:28:04.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "ANXIOUS",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1y99xru",
+        "title": "Do you track what you spend on lottery tickets versus what you win?",
+        "summary": "It’s easy to remember a winning ticket. The smaller amounts spent on losing tickets are probably less memorable. Do you keep a record of both? If so, do you use a spreadsheet, an app, or something else? Has seeing the total changed how ofte",
+        "url": "https://reddit.com/r/Lottery/comments/1y99xru/do_you_track_what_you_spend_on_lottery_tickets/",
+        "timestamp": "2026-11-30T14:48:39.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 2,
+        "comments": 6,
+        "mood": "ANXIOUS",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1y96ikv",
+        "title": "How do you imagine your day-to-day life as a lottery winner?",
+        "summary": "You just won the lottery. Where do you see yourself in 5 years (less or more)? Doing what? I imagine myself in Manhattan (Penthouse or a big apartment). I work with something on internet (stream, youtube videos etc). Every day I wake up and",
+        "url": "https://reddit.com/r/Lottery/comments/1y96ikv/how_do_you_imagine_your_daytoday_life_as_a/",
+        "timestamp": "2026-11-30T12:05:45.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 21,
+        "comments": 16,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Intelligence For You: Phemex Celebrates 7th Anniversary with the Launch of AI Agent and $500,000 Price Pool",
+        "summary": "APIA, Samoa, November 30, 2026 — Phemex, a user-first crypto exchange, celebrated its 7th Anniversary by officially launching the Phemex AI Agent alongside the debut of its 500,000 USDT Lucky Draw. Entering its seventh year of uninterrupted service to over 10…",
+        "url": "https://www.newsbtc.com/news/intelligence-for-you-phemex-celebrates-7th-anniversary-with-the-launch-of-ai-agent-and-500000-price-pool/",
+        "timestamp": "2026-11-30T10:07:56Z",
+        "source": "newsBTC",
+        "sourceType": "NewsAPI",
+        "tag": "ME-LOT",
+        "country": "Regional",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": true
+      },
       {
         "id": "reddit-lot-1y8kvht",
         "title": "California lottery scratchers",
@@ -99,8 +231,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 5,
-        "comments": 10,
+        "score": 7,
+        "comments": 11,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -147,21 +279,6 @@
         "score": 0,
         "comments": 0,
         "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "hn-lot-50668765",
-        "title": "Show HN: SoundEtch, an open source podcast/media editor for the desktop browser",
-        "summary": "2 pts · 0 comments",
-        "url": "https://soundetch.org",
-        "timestamp": "2026-11-27T16:37:01.000Z",
-        "source": "Hacker News",
-        "sourceType": "HN",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 2,
-        "comments": 0,
-        "mood": "NEUTRAL",
         "isME": false
       },
       {
@@ -219,7 +336,7 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 38,
+        "score": 39,
         "comments": 0,
         "mood": "HOPEFUL",
         "isME": false
@@ -249,7 +366,7 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 51,
+        "score": 59,
         "comments": 6,
         "mood": "ANXIOUS",
         "isME": false
@@ -287,7 +404,7 @@
       {
         "id": "reddit-lot-1y3ple6",
         "title": "Gas pump malfunction leads N.C. man to $2M lottery prize",
-        "summary": "↑30 · 💬1",
+        "summary": "↑30 · 💬2",
         "url": "https://reddit.com/r/Lottery/comments/1y3ple6/gas_pump_malfunction_leads_nc_man_to_2m_lottery/",
         "timestamp": "2026-11-23T18:13:54.000Z",
         "source": "r/lottery",
@@ -295,7 +412,7 @@
         "tag": "LOT",
         "country": "Global",
         "score": 30,
-        "comments": 1,
+        "comments": 2,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -480,63 +597,33 @@
         "isME": false
       },
       {
-        "id": "reddit-lot-1xzovgl",
-        "title": "One number away from the 9/9 jackpot ($30k)... but I'll take $2,763!",
-        "summary": "↑199 · 💬10",
-        "url": "https://reddit.com/r/Lottery/comments/1xzovgl/one_number_away_from_the_99_jackpot_30k_but_ill/",
-        "timestamp": "2026-11-18T19:48:43.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
+        "id": "hn-lot-50468509",
+        "title": "Show HN: Infinity Terminal – a native macOS terminal with endless columns",
+        "summary": "2 pts · 0 comments",
+        "url": "https://github.com/bujna94/infinityTerminal",
+        "timestamp": "2026-11-12T15:03:34.000Z",
+        "source": "Hacker News",
+        "sourceType": "HN",
         "tag": "LOT",
         "country": "Global",
-        "score": 199,
-        "comments": 10,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "reddit-lot-1xzmxh7",
-        "title": "Michigan players can now cash $601 to $49,999 scratch-off prizes in the Lottery app instead of going to a claim center",
-        "summary": "More states should offer this.",
-        "url": "https://reddit.com/r/Lottery/comments/1xzmxh7/michigan_players_can_now_cash_601_to_49999/",
-        "timestamp": "2026-11-18T18:34:07.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 29,
-        "comments": 4,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "reddit-lot-1xz7nx4",
-        "title": "New Year Million Dollar Raffles",
-        "summary": "There are still 6 states (that I know of) that are still holding the million dollar raffles at the end of the year.  PA, VA, ID, MN, MT, and MD.  This year I drove to PA because I had a $100 winner from last year to cash in.     It's your b",
-        "url": "https://reddit.com/r/Lottery/comments/1xz7nx4/new_year_million_dollar_raffles/",
-        "timestamp": "2026-11-18T05:58:16.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 3,
-        "comments": 6,
-        "mood": "ANXIOUS",
+        "score": 2,
+        "comments": 0,
+        "mood": "NEUTRAL",
         "isME": false
       }
     ],
     "meta": {
-      "totalSignals": 29,
-      "meSignals": 0,
+      "totalSignals": 34,
+      "meSignals": 1,
       "moodDist": {
-        "HOPEFUL": 22,
+        "HOPEFUL": 24,
         "CYNICAL": 0,
-        "ANXIOUS": 3,
-        "NEUTRAL": 4
+        "ANXIOUS": 5,
+        "NEUTRAL": 5
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 24
+      "uncertaintyScore": 29
     }
   }
 }
