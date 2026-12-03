@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:33:04.110Z",
+  "generated_at": "2026-12-03T00:41:42.902Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,92 +15,152 @@
     "Iran": null
   },
   "weather": {
-    "Kuwait": {
-      "temp_c": 21,
-      "wind_kmh": 7,
-      "condition": "Showers",
-      "city": "Kuwait City"
-    },
-    "Bahrain": {
-      "temp_c": 24,
-      "wind_kmh": 11,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
-    },
     "Saudi Arabia": {
-      "temp_c": 24,
-      "wind_kmh": 13,
+      "temp_c": 23,
+      "wind_kmh": 11,
       "condition": "Partly Cloudy",
       "city": "Riyadh"
     },
-    "Oman": {
-      "temp_c": 25,
-      "wind_kmh": 7,
+    "UAE": {
+      "temp_c": 23,
+      "wind_kmh": 12,
       "condition": "Partly Cloudy",
-      "city": "Muscat"
+      "city": "Abu Dhabi"
     },
     "Qatar": {
-      "temp_c": 24,
-      "wind_kmh": 6,
+      "temp_c": 26,
+      "wind_kmh": 16,
       "condition": "Clear",
       "city": "Doha"
     },
-    "UAE": {
-      "temp_c": 25,
-      "wind_kmh": 8,
-      "condition": "Clear",
-      "city": "Abu Dhabi"
-    },
-    "Lebanon": {
-      "temp_c": 17,
-      "wind_kmh": 6,
+    "Kuwait": {
+      "temp_c": 21,
+      "wind_kmh": 11,
       "condition": "Partly Cloudy",
-      "city": "Beirut"
+      "city": "Kuwait City"
+    },
+    "Bahrain": {
+      "temp_c": 26,
+      "wind_kmh": 16,
+      "condition": "Partly Cloudy",
+      "city": "Manama"
     },
     "Jordan": {
       "temp_c": 10,
-      "wind_kmh": 5,
-      "condition": "Clear",
+      "wind_kmh": 15,
+      "condition": "Partly Cloudy",
       "city": "Amman"
     },
     "Iraq": {
-      "temp_c": 18,
-      "wind_kmh": 13,
-      "condition": "Partly Cloudy",
+      "temp_c": 16,
+      "wind_kmh": 9,
+      "condition": "Showers",
       "city": "Baghdad"
     },
-    "Egypt": {
-      "temp_c": 18,
-      "wind_kmh": 8,
-      "condition": "Partly Cloudy",
-      "city": "Cairo"
+    "Iran": {
+      "temp_c": 8,
+      "wind_kmh": 4,
+      "condition": "Rain",
+      "city": "Tehran"
     },
     "Yemen": {
-      "temp_c": 17,
-      "wind_kmh": 9,
+      "temp_c": 13,
+      "wind_kmh": 3,
       "condition": "Clear",
       "city": "Sanaa"
     },
-    "Iran": {
-      "temp_c": 10,
-      "wind_kmh": 4,
+    "Oman": {
+      "temp_c": 22,
+      "wind_kmh": 7,
+      "condition": "Clear",
+      "city": "Muscat"
+    },
+    "Lebanon": {
+      "temp_c": 16,
+      "wind_kmh": 24,
+      "condition": "Showers",
+      "city": "Beirut"
+    },
+    "Egypt": {
+      "temp_c": 15,
+      "wind_kmh": 3,
       "condition": "Partly Cloudy",
-      "city": "Tehran"
+      "city": "Cairo"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.312476,
+    "KWD": 0.310785,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 54.407195,
-    "IQD": 1514.650231
+    "EGP": 54.002676,
+    "IQD": 1515.33901
   },
   "lottery": {
     "items": [
+      {
+        "id": "reddit-lot-1yb03eh",
+        "title": "Florida Lottery $500 win",
+        "summary": "I always scratch right to left with the first row. After I saw the $100 and scratched the next one it was 10X. Was hoping it was $1000. lol. But hey $500 is good on a $5 ticket. Odds were 1-1000.",
+        "url": "https://reddit.com/r/Lottery/comments/1yb03eh/florida_lottery_500_win/",
+        "timestamp": "2026-12-02T14:32:31.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 32,
+        "comments": 4,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1yaya0j",
+        "title": "The survivorship bias of lottery wins — does anyone track the true net balance?",
+        "summary": "Scrolling through this sub, it feels like everyone is hitting $500, $1,000, or claimer jackpots every single day.  It’s exciting to see, but it’s also classic survivorship bias: we celebrate the $500 ticket, but nobody posts the $600 spent ",
+        "url": "https://reddit.com/r/Lottery/comments/1yaya0j/the_survivorship_bias_of_lottery_wins_does_anyone/",
+        "timestamp": "2026-12-02T13:15:15.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 2,
+        "mood": "ANXIOUS",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1yagq64",
+        "title": "LottoIQCreator",
+        "summary": "LottoIQCreator is a lottery statistics and number generating tool covering all UK major lotteries and two lotteries from the USA and Australia. Statistics are publicly accessible, generating numbers requires an account (currently free). Ple",
+        "url": "https://reddit.com/r/Lottery/comments/1yagq64/lottoiqcreator/",
+        "timestamp": "2026-12-01T22:08:26.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 2,
+        "mood": "NEUTRAL",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly90",
+        "title": "Salvadoran migrant who grinned after winning $1 million lottery cannot be deported or moved out of Massachusetts, judge grants temporary relief as he remains in ICE custody",
+        "summary": "A Salvadoran migrant who won a $1 million Massachusetts lottery prize has secured a temporary legal victory while remaining in ICE custody. A federal judge has ruled that he cannot be deported or transferred outside Massachusetts while he challenges his arres…",
+        "url": "https://timesofindia.indiatimes.com/world/us/salvadoran-migrant-who-grinned-after-winning-1-million-lottery-cannot-be-deported-or-moved-out-of-massachusetts-judge-grants-temporary-relief-as-he-remains-in-ice-custody/articleshow/136340152.cms",
+        "timestamp": "2026-12-01T16:50:34Z",
+        "source": "The Times of India",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "reddit-lot-1ya77iv",
         "title": "Researching Lottery Players!!!",
@@ -117,6 +177,36 @@
         "isME": false
       },
       {
+        "id": "newsapi-lot-aHR0cHM6Ly85",
+        "title": "Missed the Black Friday AirTag 2 deal? Land one right now for $19 (35% off)",
+        "summary": "There were a ton of big ticket deals on tap for Black Friday and Cyber Monday this year – you can still land a wild $400 price drop on M5 MacBook Air right now. But if the all-time low on Apple’s 2026 AirTag 2 slipped under the radar, Amazon is still offering…",
+        "url": "https://9to5toys.com/2026/12/01/airtag-2-deal-apple-stocking-stuffer/",
+        "timestamp": "2026-12-01T13:40:48Z",
+        "source": "9to5Toys",
+        "sourceType": "NewsAPI",
+        "tag": "ME-LOT",
+        "country": "Regional",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": true
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly9u",
+        "title": "Salvadoran illegal migrant who scooped $1M Massachusetts lotto prize scores another victory while in ICE custody",
+        "summary": "Ariel Antonio Velasquez-Morales earned a temporary reprieve Monday as a Massachusetts federal judge ruled he cannot be deported while he challenges his arrest, which his lawyers claim was unlawful,",
+        "url": "https://nypost.com/2026/12/01/us-news/salvadoran-illegal-migrant-ariel-antonio-velasquez-morales-who-scooped-1m-massachusetts-lotto-prize-scores-victory-while-in-ice-custody/",
+        "timestamp": "2026-12-01T08:40:00Z",
+        "source": "New York Post",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
         "id": "reddit-lot-1y9u9r8",
         "title": "I won on a second chance website promotion. The lottery never contacted me to claim my prize",
         "summary": "I enter my losing lottery tickets for second chance promotions, I’ve been entering for years with no luck. I was randomly browsing through the winners for the current promotion and.. MY NAME WAS RIGHT THERE. The drawing date was November 10",
@@ -126,8 +216,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 15,
-        "comments": 12,
+        "score": 38,
+        "comments": 17,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -156,8 +246,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 2,
-        "comments": 0,
+        "score": 1,
+        "comments": 3,
         "mood": "NEUTRAL",
         "isME": false
       },
@@ -171,8 +261,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 0,
-        "comments": 0,
+        "score": 1,
+        "comments": 1,
         "mood": "ANXIOUS",
         "isME": false
       },
@@ -187,7 +277,7 @@
         "tag": "LOT",
         "country": "Global",
         "score": 2,
-        "comments": 6,
+        "comments": 8,
         "mood": "ANXIOUS",
         "isME": false
       },
@@ -201,8 +291,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 21,
-        "comments": 16,
+        "score": 23,
+        "comments": 17,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -321,8 +411,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 14,
-        "comments": 25,
+        "score": 20,
+        "comments": 30,
         "mood": "ANXIOUS",
         "isME": false
       },
@@ -550,80 +640,20 @@
         "comments": 9,
         "mood": "HOPEFUL",
         "isME": false
-      },
-      {
-        "id": "reddit-lot-1y01gec",
-        "title": "Is this a winner?",
-        "summary": "Scanned into Idaho Lottery and it says it is not a winner but there are 6 words uncovered, two of which include a free space. Am I the stupidest person ever or is the website wrong? I’ve never done scratchers before and now I’m stressed lol",
-        "url": "https://reddit.com/r/Lottery/comments/1y01gec/is_this_a_winner/",
-        "timestamp": "2026-11-19T05:26:27.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 1,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "reddit-lot-1xzvm8i",
-        "title": "FL scratch-offs that still have their top prizes — and the ones already picked clean",
-        "summary": "Spent some time going through the Florida Lottery’s official remaining-prize numbers this week. Which games still have their big prizes live vs. which are already drained: **Still holding their top prizes:** * $15,000,000 Platinum Payout ($",
-        "url": "https://reddit.com/r/Lottery/comments/1xzvm8i/fl_scratchoffs_that_still_have_their_top_prizes/",
-        "timestamp": "2026-11-19T00:31:04.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 2,
-        "comments": 1,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "reddit-lot-1xztvzo",
-        "title": "Lottery Lawyer",
-        "summary": "Those who have won in Georgia, what lawyer did you go to? What investments to make?",
-        "url": "https://reddit.com/r/Lottery/comments/1xztvzo/lottery_lawyer/",
-        "timestamp": "2026-11-18T23:14:37.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 1,
-        "comments": 8,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "hn-lot-50468509",
-        "title": "Show HN: Infinity Terminal – a native macOS terminal with endless columns",
-        "summary": "2 pts · 0 comments",
-        "url": "https://github.com/bujna94/infinityTerminal",
-        "timestamp": "2026-11-12T15:03:34.000Z",
-        "source": "Hacker News",
-        "sourceType": "HN",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 2,
-        "comments": 0,
-        "mood": "NEUTRAL",
-        "isME": false
       }
     ],
     "meta": {
-      "totalSignals": 34,
-      "meSignals": 1,
+      "totalSignals": 36,
+      "meSignals": 2,
       "moodDist": {
-        "HOPEFUL": 24,
+        "HOPEFUL": 25,
         "CYNICAL": 0,
-        "ANXIOUS": 5,
+        "ANXIOUS": 6,
         "NEUTRAL": 5
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 29
+      "uncertaintyScore": 31
     }
   }
 }
