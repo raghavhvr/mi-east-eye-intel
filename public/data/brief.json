@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T03:34:02.784Z",
+  "generated_at": "2026-12-05T11:09:37.806Z",
   "model": "keyword-fallback",
   "threatLevel": "MODERATE",
-  "topTheme": "Economic Activity",
-  "summary": "Regional signals indicate moderate activity with focus on economic activity. Monitoring 12 open-source data points.",
+  "topTheme": "Political Developments",
+  "summary": "Regional signals indicate moderate activity with focus on political developments. Monitoring 12 open-source data points.",
   "keyTrends": [
     "Ongoing monitoring",
     "Signal analysis active",
