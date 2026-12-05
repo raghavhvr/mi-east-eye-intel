@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:19:34.587Z",
+  "generated_at": "2026-12-05T10:54:29.231Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -17,90 +17,120 @@
   "weather": {
     "UAE": {
       "temp_c": 26,
-      "wind_kmh": 18,
-      "condition": "Clear",
+      "wind_kmh": 16,
+      "condition": "Partly Cloudy",
       "city": "Abu Dhabi"
     },
     "Saudi Arabia": {
-      "temp_c": 14,
-      "wind_kmh": 7,
-      "condition": "Partly Cloudy",
+      "temp_c": 25,
+      "wind_kmh": 12,
+      "condition": "Clear",
       "city": "Riyadh"
     },
     "Qatar": {
-      "temp_c": 20,
-      "wind_kmh": 15,
+      "temp_c": 28,
+      "wind_kmh": 13,
       "condition": "Clear",
       "city": "Doha"
     },
-    "Oman": {
-      "temp_c": 24,
-      "wind_kmh": 14,
-      "condition": "Clear",
-      "city": "Muscat"
-    },
     "Kuwait": {
-      "temp_c": 16,
-      "wind_kmh": 6,
+      "temp_c": 22,
+      "wind_kmh": 10,
       "condition": "Partly Cloudy",
       "city": "Kuwait City"
     },
-    "Jordan": {
-      "temp_c": 9,
-      "wind_kmh": 7,
+    "Oman": {
+      "temp_c": 28,
+      "wind_kmh": 19,
       "condition": "Partly Cloudy",
-      "city": "Amman"
+      "city": "Muscat"
     },
-    "Egypt": {
-      "temp_c": 12,
-      "wind_kmh": 3,
+    "Bahrain": {
+      "temp_c": 24,
+      "wind_kmh": 13,
       "condition": "Partly Cloudy",
-      "city": "Cairo"
-    },
-    "Yemen": {
-      "temp_c": 12,
-      "wind_kmh": 2,
-      "condition": "Clear",
-      "city": "Sanaa"
+      "city": "Manama"
     },
     "Lebanon": {
       "temp_c": 16,
-      "wind_kmh": 6,
+      "wind_kmh": 13,
       "condition": "Partly Cloudy",
       "city": "Beirut"
     },
+    "Jordan": {
+      "temp_c": 12,
+      "wind_kmh": 18,
+      "condition": "Partly Cloudy",
+      "city": "Amman"
+    },
     "Iraq": {
-      "temp_c": 13,
-      "wind_kmh": 2,
+      "temp_c": 19,
+      "wind_kmh": 12,
       "condition": "Partly Cloudy",
       "city": "Baghdad"
     },
+    "Yemen": {
+      "temp_c": 25,
+      "wind_kmh": 10,
+      "condition": "Clear",
+      "city": "Sanaa"
+    },
     "Iran": {
-      "temp_c": 3,
-      "wind_kmh": 2,
+      "temp_c": 12,
+      "wind_kmh": 13,
       "condition": "Partly Cloudy",
       "city": "Tehran"
     },
-    "Bahrain": {
-      "temp_c": 20,
-      "wind_kmh": 23,
+    "Egypt": {
+      "temp_c": 19,
+      "wind_kmh": 10,
       "condition": "Partly Cloudy",
-      "city": "Manama"
+      "city": "Cairo"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.311179,
+    "KWD": 0.30673,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 53.886006,
-    "IQD": 1516.127004
+    "EGP": 53.921966,
+    "IQD": 1516.143242
   },
   "lottery": {
     "items": [
+      {
+        "id": "reddit-lot-1ycz9qb",
+        "title": "Lottery Office Pool",
+        "summary": "Been running an office pool for a few years now. Always have around 10 people, and people come and go from week to week or month to month. Sometimes it’s annoying to keep track of who’s in and out. Started looking for a way to keep better t",
+        "url": "https://reddit.com/r/Lottery/comments/1ycz9qb/lottery_office_pool/",
+        "timestamp": "2026-12-04T21:00:22.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 1,
+        "comments": 2,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly90",
+        "title": "Keralam woman Aparna Devanand wins Rs 63.34 crore in UAE's December Big Ticket draw after 10 years of trying her luck; she abandons her usual lucky numbers and wins with a random selection",
+        "summary": "In a stunning turn of fate, 37-year-old Aparna Devanand from Kerala struck gold, winning Dh25 million in the Big Ticket draw. She received the life-changing news while on a family outing, having just dropped her parents off. Opting for an unexpected ticket nu…",
+        "url": "https://timesofindia.indiatimes.com/city/kochi/keralam-woman-aparna-devanand-wins-rs-63-34-crore-in-uaes-december-big-ticket-draw-after-10-years-of-trying-her-luck-she-abandons-her-usual-lucky-numbers-and-wins-with-a-random-selection/articleshow/136446601.cms",
+        "timestamp": "2026-12-04T08:51:34Z",
+        "source": "The Times of India",
+        "sourceType": "NewsAPI",
+        "tag": "ME-LOT",
+        "country": "Regional",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": true
+      },
       {
         "id": "reddit-lot-1yc7ozj",
         "title": "UPDATE to ActualWinnings.com: Built a free map of which stores actually sell winning lottery tickets (TX, CO, WA, NJ), with Texas ranked by wins per $1M sold https://actualwinnings.com/lucky-locations",
@@ -112,8 +142,23 @@
         "tag": "LOT",
         "country": "Global",
         "score": 0,
-        "comments": 0,
+        "comments": 1,
         "mood": "ANXIOUS",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Brisbane mum comes forward to claim huge Powerball prize and reveals that she will continue working despite her new riches",
+        "summary": "A Brisbane family's life has changed forever.",
+        "url": "https://www.dailymail.com/news/article-16343429/powerball-winner-brisbane.html",
+        "timestamp": "2026-12-03T20:37:27Z",
+        "source": "Dailymail.com",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
         "isME": false
       },
       {
@@ -132,6 +177,21 @@
         "isME": false
       },
       {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Obama-Appointed Judge Blocks ICE from Deporting $1M Lottery-Winning Illegal Alien After He Posed with Giant Check and Ran From Agents",
+        "summary": "A federal judge has temporarily blocked ICE from deporting a Salvadoran national who ignored a final removal order for more than a decade, won a $1 million Massachusetts Lottery prize, and was arrested days after the state lottery posted his photo with an ove…",
+        "url": "https://www.thegatewaypundit.com/2026/12/obama-appointed-judge-blocks-ice-deporting-1m-lottery/",
+        "timestamp": "2026-12-03T18:20:46Z",
+        "source": "Thegatewaypundit.com",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
         "id": "reddit-lot-1ybznhf",
         "title": "My hypothesis is that playing the lottery is extremely unhealthy for your psychology",
         "summary": "It has nothing to do with money. The constant day dreaming about leaving your job and having all the things you want. I know people say that's where the real value is. The \"fun\" of fantasizing and the hope. But its just false hope. My usele",
@@ -141,8 +201,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 8,
-        "comments": 10,
+        "score": 22,
+        "comments": 18,
         "mood": "ANXIOUS",
         "isME": false
       },
@@ -156,8 +216,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 4,
-        "comments": 12,
+        "score": 5,
+        "comments": 17,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -387,21 +447,6 @@
         "isME": false
       },
       {
-        "id": "newsapi-lot-aHR0cHM6Ly93",
-        "title": "Intelligence For You: Phemex Celebrates 7th Anniversary with the Launch of AI Agent and $500,000 Price Pool",
-        "summary": "APIA, Samoa, November 30, 2026 — Phemex, a user-first crypto exchange, celebrated its 7th Anniversary by officially launching the Phemex AI Agent alongside the debut of its 500,000 USDT Lucky Draw. Entering its seventh year of uninterrupted service to over 10…",
-        "url": "https://www.newsbtc.com/news/intelligence-for-you-phemex-celebrates-7th-anniversary-with-the-launch-of-ai-agent-and-500000-price-pool/",
-        "timestamp": "2026-11-30T10:07:56Z",
-        "source": "newsBTC",
-        "sourceType": "NewsAPI",
-        "tag": "ME-LOT",
-        "country": "Regional",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": true
-      },
-      {
         "id": "reddit-lot-1y8kvht",
         "title": "California lottery scratchers",
         "summary": "Does anyone play the California lottery scratchers? If so which ones do you choose? Have you won which ones have the best odds( I know it’s random) what is the most that you have won?",
@@ -595,65 +640,20 @@
         "comments": 2,
         "mood": "HOPEFUL",
         "isME": false
-      },
-      {
-        "id": "reddit-lot-1y2e6zo",
-        "title": "Powerball Winning Numbers (Saturday)",
-        "summary": "↑3 · 💬4",
-        "url": "https://reddit.com/r/Lottery/comments/1y2e6zo/powerball_winning_numbers_saturday/",
-        "timestamp": "2026-11-22T02:30:16.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 3,
-        "comments": 4,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "reddit-lot-1y2e03d",
-        "title": "Powerball",
-        "summary": "Good luck guys",
-        "url": "https://reddit.com/r/Lottery/comments/1y2e03d/powerball/",
-        "timestamp": "2026-11-22T02:20:02.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 17,
-        "comments": 12,
-        "mood": "NEUTRAL",
-        "isME": false
-      },
-      {
-        "id": "hn-lot-50468509",
-        "title": "Show HN: Infinity Terminal – a native macOS terminal with endless columns",
-        "summary": "2 pts · 0 comments",
-        "url": "https://github.com/bujna94/infinityTerminal",
-        "timestamp": "2026-11-12T15:03:34.000Z",
-        "source": "Hacker News",
-        "sourceType": "HN",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 2,
-        "comments": 0,
-        "mood": "NEUTRAL",
-        "isME": false
       }
     ],
     "meta": {
       "totalSignals": 36,
       "meSignals": 2,
       "moodDist": {
-        "HOPEFUL": 22,
+        "HOPEFUL": 24,
         "CYNICAL": 0,
         "ANXIOUS": 9,
-        "NEUTRAL": 5
+        "NEUTRAL": 3
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 39
+      "uncertaintyScore": 33
     }
   }
 }
