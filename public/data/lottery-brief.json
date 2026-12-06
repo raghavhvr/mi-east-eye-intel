@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T11:09:37.899Z",
+  "generated_at": "2026-12-06T10:51:57.720Z",
   "model": "keyword-fallback",
   "overallMood": "HOPEFUL",
   "sentimentSplit": {
-    "positive": 83,
+    "positive": 80,
     "neutral": 40,
     "negative": 0
   },
