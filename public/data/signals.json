@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:54:29.231Z",
+  "generated_at": "2026-12-06T10:33:33.369Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,92 +15,137 @@
     "Iran": null
   },
   "weather": {
-    "UAE": {
-      "temp_c": 26,
-      "wind_kmh": 16,
-      "condition": "Partly Cloudy",
-      "city": "Abu Dhabi"
-    },
-    "Saudi Arabia": {
-      "temp_c": 25,
-      "wind_kmh": 12,
-      "condition": "Clear",
-      "city": "Riyadh"
-    },
-    "Qatar": {
-      "temp_c": 28,
-      "wind_kmh": 13,
-      "condition": "Clear",
-      "city": "Doha"
-    },
-    "Kuwait": {
-      "temp_c": 22,
-      "wind_kmh": 10,
-      "condition": "Partly Cloudy",
-      "city": "Kuwait City"
-    },
-    "Oman": {
-      "temp_c": 28,
-      "wind_kmh": 19,
-      "condition": "Partly Cloudy",
-      "city": "Muscat"
-    },
-    "Bahrain": {
-      "temp_c": 24,
-      "wind_kmh": 13,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
-    },
-    "Lebanon": {
-      "temp_c": 16,
-      "wind_kmh": 13,
-      "condition": "Partly Cloudy",
-      "city": "Beirut"
-    },
-    "Jordan": {
-      "temp_c": 12,
-      "wind_kmh": 18,
-      "condition": "Partly Cloudy",
-      "city": "Amman"
-    },
-    "Iraq": {
-      "temp_c": 19,
-      "wind_kmh": 12,
-      "condition": "Partly Cloudy",
-      "city": "Baghdad"
-    },
     "Yemen": {
       "temp_c": 25,
-      "wind_kmh": 10,
+      "wind_kmh": 9,
       "condition": "Clear",
       "city": "Sanaa"
     },
-    "Iran": {
-      "temp_c": 12,
-      "wind_kmh": 13,
+    "Jordan": {
+      "temp_c": 11,
+      "wind_kmh": 24,
       "condition": "Partly Cloudy",
-      "city": "Tehran"
+      "city": "Amman"
+    },
+    "Qatar": {
+      "temp_c": 31,
+      "wind_kmh": 7,
+      "condition": "Clear",
+      "city": "Doha"
+    },
+    "UAE": {
+      "temp_c": 27,
+      "wind_kmh": 10,
+      "condition": "Clear",
+      "city": "Abu Dhabi"
+    },
+    "Lebanon": {
+      "temp_c": 16,
+      "wind_kmh": 33,
+      "condition": "Partly Cloudy",
+      "city": "Beirut"
+    },
+    "Saudi Arabia": {
+      "temp_c": 29,
+      "wind_kmh": 12,
+      "condition": "Partly Cloudy",
+      "city": "Riyadh"
+    },
+    "Kuwait": {
+      "temp_c": 23,
+      "wind_kmh": 8,
+      "condition": "Partly Cloudy",
+      "city": "Kuwait City"
+    },
+    "Iraq": {
+      "temp_c": 19,
+      "wind_kmh": 7,
+      "condition": "Partly Cloudy",
+      "city": "Baghdad"
     },
     "Egypt": {
       "temp_c": 19,
-      "wind_kmh": 10,
+      "wind_kmh": 11,
       "condition": "Partly Cloudy",
       "city": "Cairo"
+    },
+    "Bahrain": {
+      "temp_c": 28,
+      "wind_kmh": 11,
+      "condition": "Partly Cloudy",
+      "city": "Manama"
+    },
+    "Oman": {
+      "temp_c": 28,
+      "wind_kmh": 13,
+      "condition": "Clear",
+      "city": "Muscat"
+    },
+    "Iran": {
+      "temp_c": 9,
+      "wind_kmh": 9,
+      "condition": "Partly Cloudy",
+      "city": "Tehran"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.30673,
+    "KWD": 0.307063,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 53.921966,
-    "IQD": 1516.143242
+    "EGP": 53.9218,
+    "IQD": 1516.167806
   },
   "lottery": {
     "items": [
+      {
+        "id": "reddit-lot-1ye3pld",
+        "title": "Why the \"due number\" fallacy is so persistent in lottery games (and what the math actually says)",
+        "summary": "Whenever a lottery jackpot climbs into nine figures, the same discussions pop up in communities and forums: \\*\"Number 17 hasn't been drawn in 42 weeks, so it's bound to come up soon!\"\\* In probability, this is the classic \\*\\*Gambler's Fall",
+        "url": "https://reddit.com/r/Lottery/comments/1ye3pld/why_the_due_number_fallacy_is_so_persistent_in/",
+        "timestamp": "2026-12-06T06:59:36.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 2,
+        "comments": 2,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1ydyvcy",
+        "title": "Powerball Winning Numbers (Saturday)",
+        "summary": "↑1 · 💬0",
+        "url": "https://reddit.com/r/Lottery/comments/1ydyvcy/powerball_winning_numbers_saturday/",
+        "timestamp": "2026-12-06T02:30:13.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 1,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1ydpxmp",
+        "title": "Second Chance Lottery Scratch Offs. Using points to be able to get free new scratch offs rather than wasting on drawings you never win.",
+        "summary": "Anyone else think second chance lottery offerings should offer the ability to use your points towards being able to cash in for new scratch offs instead of only being able to use towards second chance drawings that you have even less of a c",
+        "url": "https://reddit.com/r/Lottery/comments/1ydpxmp/second_chance_lottery_scratch_offs_using_points/",
+        "timestamp": "2026-12-05T19:25:32.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 1,
+        "comments": 5,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "reddit-lot-1ycz9qb",
         "title": "Lottery Office Pool",
@@ -111,7 +156,7 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 1,
+        "score": 3,
         "comments": 2,
         "mood": "HOPEFUL",
         "isME": false
@@ -627,29 +672,29 @@
         "isME": false
       },
       {
-        "id": "reddit-lot-1y3ple6",
-        "title": "Gas pump malfunction leads N.C. man to $2M lottery prize",
-        "summary": "↑30 · 💬2",
-        "url": "https://reddit.com/r/Lottery/comments/1y3ple6/gas_pump_malfunction_leads_nc_man_to_2m_lottery/",
-        "timestamp": "2026-11-23T18:13:54.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
+        "id": "hn-lot-50468509",
+        "title": "Show HN: Infinity Terminal – a native macOS terminal with endless columns",
+        "summary": "2 pts · 0 comments",
+        "url": "https://github.com/bujna94/infinityTerminal",
+        "timestamp": "2026-11-12T15:03:34.000Z",
+        "source": "Hacker News",
+        "sourceType": "HN",
         "tag": "LOT",
         "country": "Global",
-        "score": 30,
-        "comments": 2,
-        "mood": "HOPEFUL",
+        "score": 2,
+        "comments": 0,
+        "mood": "NEUTRAL",
         "isME": false
       }
     ],
     "meta": {
-      "totalSignals": 36,
+      "totalSignals": 39,
       "meSignals": 2,
       "moodDist": {
-        "HOPEFUL": 24,
+        "HOPEFUL": 26,
         "CYNICAL": 0,
         "ANXIOUS": 9,
-        "NEUTRAL": 3
+        "NEUTRAL": 4
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
