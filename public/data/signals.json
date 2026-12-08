@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:45:26.397Z",
+  "generated_at": "2026-12-08T13:25:23.434Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,65 +15,17 @@
     "Iran": null
   },
   "weather": {
-    "UAE": {
-      "temp_c": 29,
-      "wind_kmh": 10,
-      "condition": "Partly Cloudy",
-      "city": "Abu Dhabi"
-    },
-    "Saudi Arabia": {
-      "temp_c": 26,
-      "wind_kmh": 7,
-      "condition": "Clear",
-      "city": "Riyadh"
-    },
-    "Qatar": {
-      "temp_c": 30,
-      "wind_kmh": 12,
-      "condition": "Clear",
-      "city": "Doha"
-    },
-    "Kuwait": {
-      "temp_c": 22,
-      "wind_kmh": 13,
-      "condition": "Clear",
-      "city": "Kuwait City"
-    },
-    "Bahrain": {
-      "temp_c": 24,
-      "wind_kmh": 20,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
-    },
     "Oman": {
       "temp_c": 27,
-      "wind_kmh": 12,
-      "condition": "Partly Cloudy",
+      "wind_kmh": 17,
+      "condition": "Clear",
       "city": "Muscat"
     },
-    "Jordan": {
-      "temp_c": 9,
-      "wind_kmh": 31,
-      "condition": "Rain",
-      "city": "Amman"
-    },
-    "Lebanon": {
-      "temp_c": 13,
-      "wind_kmh": 11,
-      "condition": "Showers",
-      "city": "Beirut"
-    },
-    "Egypt": {
-      "temp_c": 18,
-      "wind_kmh": 13,
-      "condition": "Partly Cloudy",
-      "city": "Cairo"
-    },
-    "Iraq": {
+    "Kuwait": {
       "temp_c": 20,
-      "wind_kmh": 11,
+      "wind_kmh": 5,
       "condition": "Partly Cloudy",
-      "city": "Baghdad"
+      "city": "Kuwait City"
     },
     "Iran": {
       "temp_c": 10,
@@ -81,26 +33,149 @@
       "condition": "Partly Cloudy",
       "city": "Tehran"
     },
+    "Iraq": {
+      "temp_c": 13,
+      "wind_kmh": 15,
+      "condition": "Partly Cloudy",
+      "city": "Baghdad"
+    },
+    "Egypt": {
+      "temp_c": 17,
+      "wind_kmh": 12,
+      "condition": "Partly Cloudy",
+      "city": "Cairo"
+    },
     "Yemen": {
-      "temp_c": 26,
-      "wind_kmh": 2,
+      "temp_c": 25,
+      "wind_kmh": 5,
       "condition": "Partly Cloudy",
       "city": "Sanaa"
+    },
+    "Saudi Arabia": {
+      "temp_c": 27,
+      "wind_kmh": 10,
+      "condition": "Clear",
+      "city": "Riyadh"
+    },
+    "UAE": {
+      "temp_c": 27,
+      "wind_kmh": 12,
+      "condition": "Partly Cloudy",
+      "city": "Abu Dhabi"
+    },
+    "Qatar": {
+      "temp_c": 26,
+      "wind_kmh": 9,
+      "condition": "Clear",
+      "city": "Doha"
+    },
+    "Bahrain": {
+      "temp_c": 24,
+      "wind_kmh": 10,
+      "condition": "Partly Cloudy",
+      "city": "Manama"
+    },
+    "Lebanon": {
+      "temp_c": 11,
+      "wind_kmh": 9,
+      "condition": "Partly Cloudy",
+      "city": "Beirut"
+    },
+    "Jordan": {
+      "temp_c": 7,
+      "wind_kmh": 22,
+      "condition": "Partly Cloudy",
+      "city": "Amman"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.309415,
+    "KWD": 0.309205,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 53.922479,
-    "IQD": 1516.969645
+    "EGP": 54.000586,
+    "IQD": 1517.041674
   },
   "lottery": {
     "items": [
+      {
+        "id": "reddit-lot-1yft320",
+        "title": "The $1 Billion Illusion: The exact math of when a lottery ticket breaks even (and why it almost never does)",
+        "summary": "&#x200B; When a Powerball or Mega Millions jackpot crosses $1,000,000,000, casual players rush to buy tickets thinking: \"Odds are 1 in 292 million, ticket costs $2, so at a billion dollars the math must be in my favor.\" Mathematically, that",
+        "url": "https://reddit.com/r/Lottery/comments/1yft320/the_1_billion_illusion_the_exact_math_of_when_a/",
+        "timestamp": "2026-12-08T09:18:55.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1yfodl3",
+        "title": "Do you play the same lottery numbers every draw? I built an Android app to keep track of them.",
+        "summary": "Quick picks or the same numbers every time? I built **LottoVerse** for both. You can save your numbers with the date you played, then open that draw to see what matched. If you’ve got an old ticket handy, try it with a draw you already know",
+        "url": "https://reddit.com/r/Lottery/comments/1yfodl3/do_you_play_the_same_lottery_numbers_every_draw_i/",
+        "timestamp": "2026-12-08T04:40:45.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 1,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1yflkns",
+        "title": "Powerball Winning Numbers (Monday)",
+        "summary": "↑1 · 💬0",
+        "url": "https://reddit.com/r/Lottery/comments/1yflkns/powerball_winning_numbers_monday/",
+        "timestamp": "2026-12-08T02:20:12.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 1,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1yfdlor",
+        "title": "Personal lottery experience",
+        "summary": "It’s always interesting seeing how lottery stories bring people together. Every ticket has a story, and sometimes the experience is just as memorable as the numbers themselves. What’s been your most unforgettable lottery experience?",
+        "url": "https://reddit.com/r/Lottery/comments/1yfdlor/personal_lottery_experience/",
+        "timestamp": "2026-12-07T20:22:48.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Housing Minister says homes up for raffle 'prey on people's hope' and issue needs addressing",
+        "summary": "It follows controversy around plans to raffle a home in Co Waterford.",
+        "url": "https://www.thejournal.ie/tramore-house-raffle-7248074-Dec2026/",
+        "timestamp": "2026-12-06T21:00:20Z",
+        "source": "TheJournal.ie",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "reddit-lot-1ye3pld",
         "title": "Why the \"due number\" fallacy is so persistent in lottery games (and what the math actually says)",
@@ -111,7 +186,7 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 5,
+        "score": 4,
         "comments": 22,
         "mood": "HOPEFUL",
         "isME": false
@@ -441,8 +516,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 38,
-        "comments": 17,
+        "score": 47,
+        "comments": 18,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -502,7 +577,7 @@
         "tag": "LOT",
         "country": "Global",
         "score": 2,
-        "comments": 8,
+        "comments": 12,
         "mood": "ANXIOUS",
         "isME": false
       },
@@ -516,8 +591,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 23,
-        "comments": 17,
+        "score": 26,
+        "comments": 20,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -582,21 +657,6 @@
         "isME": false
       },
       {
-        "id": "hn-lot-50668765",
-        "title": "Show HN: SoundEtch, an open source podcast/media editor for the desktop browser",
-        "summary": "2 pts · 0 comments",
-        "url": "https://soundetch.org",
-        "timestamp": "2026-11-27T16:37:01.000Z",
-        "source": "Hacker News",
-        "sourceType": "HN",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 2,
-        "comments": 0,
-        "mood": "NEUTRAL",
-        "isME": false
-      },
-      {
         "id": "reddit-lot-1y6qlc0",
         "title": "I'm in the right path? What's the probability now?",
         "summary": "To give some context: I'm from Brazil and the lottery in here are 6 numbers. I'm always playing the same numbers since 2025. I got 3 numbers right yesterday (I didn't win anything lol you need to get 4 to win at least something small) Did t",
@@ -640,50 +700,20 @@
         "comments": 30,
         "mood": "ANXIOUS",
         "isME": false
-      },
-      {
-        "id": "reddit-lot-1y437v6",
-        "title": "$400 win - NY Lottery",
-        "summary": "1 ticket purchased",
-        "url": "https://reddit.com/r/Lottery/comments/1y437v6/400_win_ny_lottery/",
-        "timestamp": "2026-11-24T03:53:25.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 39,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "reddit-lot-1y41ch5",
-        "title": "Powerball Winning Numbers (Monday)",
-        "summary": "↑2 · 💬0",
-        "url": "https://reddit.com/r/Lottery/comments/1y41ch5/powerball_winning_numbers_monday/",
-        "timestamp": "2026-11-24T02:20:06.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 2,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
       }
     ],
     "meta": {
-      "totalSignals": 38,
+      "totalSignals": 40,
       "meSignals": 2,
       "moodDist": {
-        "HOPEFUL": 26,
+        "HOPEFUL": 29,
         "CYNICAL": 0,
         "ANXIOUS": 8,
-        "NEUTRAL": 4
+        "NEUTRAL": 3
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 32
+      "uncertaintyScore": 28
     }
   }
 }
