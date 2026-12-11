@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:58:22.143Z",
+  "generated_at": "2026-12-11T18:22:20.032Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -14,93 +14,50 @@
     "Yemen": null,
     "Iran": null
   },
-  "weather": {
-    "Saudi Arabia": {
-      "temp_c": 12,
-      "wind_kmh": 9,
-      "condition": "Partly Cloudy",
-      "city": "Riyadh"
-    },
-    "UAE": {
-      "temp_c": 22,
-      "wind_kmh": 24,
-      "condition": "Partly Cloudy",
-      "city": "Abu Dhabi"
-    },
-    "Kuwait": {
-      "temp_c": 14,
-      "wind_kmh": 15,
-      "condition": "Clear",
-      "city": "Kuwait City"
-    },
-    "Qatar": {
-      "temp_c": 16,
-      "wind_kmh": 19,
-      "condition": "Clear",
-      "city": "Doha"
-    },
-    "Bahrain": {
-      "temp_c": 17,
-      "wind_kmh": 27,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
-    },
-    "Oman": {
-      "temp_c": 25,
-      "wind_kmh": 16,
-      "condition": "Partly Cloudy",
-      "city": "Muscat"
-    },
-    "Jordan": {
-      "temp_c": 7,
-      "wind_kmh": 4,
-      "condition": "Partly Cloudy",
-      "city": "Amman"
-    },
-    "Lebanon": {
-      "temp_c": 15,
-      "wind_kmh": 9,
-      "condition": "Partly Cloudy",
-      "city": "Beirut"
-    },
-    "Iraq": {
-      "temp_c": 8,
-      "wind_kmh": 4,
-      "condition": "Partly Cloudy",
-      "city": "Baghdad"
-    },
-    "Egypt": {
-      "temp_c": 16,
-      "wind_kmh": 2,
-      "condition": "Clear",
-      "city": "Cairo"
-    },
-    "Iran": {
-      "temp_c": 2,
-      "wind_kmh": 3,
-      "condition": "Clear",
-      "city": "Tehran"
-    },
-    "Yemen": {
-      "temp_c": 17,
-      "wind_kmh": 2,
-      "condition": "Partly Cloudy",
-      "city": "Sanaa"
-    }
-  },
+  "weather": {},
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.30892,
+    "KWD": 0.31267,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 54.072342,
-    "IQD": 1515.945212
+    "EGP": 54.250799,
+    "IQD": 1526.623092
   },
   "lottery": {
     "items": [
+      {
+        "id": "reddit-lot-1yi5tm0",
+        "title": "What do you call scratcher lottery tickets where you're from?",
+        "summary": "All I know is in California they are called scratchers, and when I moved to Oregon I found out they are called \"scratch-it's\". Made me wonder if they have any other names in different states.",
+        "url": "https://reddit.com/r/Lottery/comments/1yi5tm0/what_do_you_call_scratcher_lottery_tickets_where/",
+        "timestamp": "2026-12-11T07:38:45.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 1,
+        "comments": 2,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1yi0lw0",
+        "title": "Found BEE 🐝 LUCKY scratches in drawer from around 2023, ugh?!",
+        "summary": "On the front side these were never winners, so I put them in a drawer ( just thought they were cute and I would look into it later but I think I definitely waited too long) bc I learned about the second chance lottery, but I had never looke",
+        "url": "https://reddit.com/r/Lottery/comments/1yi0lw0/found_bee_lucky_scratches_in_drawer_from_around/",
+        "timestamp": "2026-12-11T02:40:33.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 2,
+        "comments": 1,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "reddit-lot-1yhnbqe",
         "title": "Lottery Tickets for Christmas presents",
@@ -111,8 +68,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 1,
-        "comments": 0,
+        "score": 18,
+        "comments": 25,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -126,8 +83,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 1,
-        "comments": 0,
+        "score": 3,
+        "comments": 4,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -141,9 +98,39 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 44,
-        "comments": 7,
+        "score": 119,
+        "comments": 32,
         "mood": "ANXIOUS",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly9u",
+        "title": "Oregon Powerball player wins $128M jackpot, day after Mega Millions $783M winner",
+        "summary": "The odds of matching all six numbers are a whopping 1 in 292,201,338.",
+        "url": "https://nypost.com/2026/12/10/us-news/128m-powerball-jackpot-won-day-after-783m-mega/",
+        "timestamp": "2026-12-10T12:33:42Z",
+        "source": "New York Post",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Research: Exploring customer perceptions of incentivising HMRC app use",
+        "summary": "Quantitative research exploring customer perceptions of a hypothetical cash prize draw to encourage engagement with the HMRC app.",
+        "url": "https://www.gov.uk/government/publications/exploring-customer-perceptions-of-incentivising-hmrc-app-use",
+        "timestamp": "2026-12-10T11:00:03Z",
+        "source": "Www.gov.uk",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
         "isME": false
       },
       {
@@ -156,8 +143,53 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 11,
-        "comments": 6,
+        "score": 31,
+        "comments": 8,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1ygwl0c",
+        "title": "Illinois accounts for nearly half of all Powerball and Mega Millions jackpot money won in 2026",
+        "summary": "Illinois is very lucky in 2026.",
+        "url": "https://reddit.com/r/Lottery/comments/1ygwl0c/illinois_accounts_for_nearly_half_of_all/",
+        "timestamp": "2026-12-09T18:05:46.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 24,
+        "comments": 4,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1ygvexz",
+        "title": "New Ca Lottery Scratchers Now Arriving January 25th 2026",
+        "summary": "\"NEW PLAYS ON THE WAY / Now Arriving January 25!\" \"POWER SHOT,\"  ($5) \"$200 or $500,\" ($30) \"DISCO DOLLARS,\" ($10) and \"XO Tic Tac Toe\" ($2)",
+        "url": "https://reddit.com/r/Lottery/comments/1ygvexz/new_ca_lottery_scratchers_now_arriving_january/",
+        "timestamp": "2026-12-09T17:18:52.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 3,
+        "comments": 1,
+        "mood": "NEUTRAL",
+        "isME": false
+      },
+      {
+        "id": "reddit-lot-1ygi5fd",
+        "title": "Mega Millions Jackpot Won In Illinois",
+        "summary": "Ever since I started playing the draw games again heavily back in 2022, seems like Illinois wins the Mega Millions a lot.",
+        "url": "https://reddit.com/r/Lottery/comments/1ygi5fd/mega_millions_jackpot_won_in_illinois/",
+        "timestamp": "2026-12-09T05:13:33.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 69,
+        "comments": 36,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -501,8 +533,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 22,
-        "comments": 18,
+        "score": 26,
+        "comments": 20,
         "mood": "ANXIOUS",
         "isME": false
       },
@@ -642,21 +674,6 @@
         "isME": true
       },
       {
-        "id": "newsapi-lot-aHR0cHM6Ly9u",
-        "title": "Salvadoran illegal migrant who scooped $1M Massachusetts lotto prize scores another victory while in ICE custody",
-        "summary": "Ariel Antonio Velasquez-Morales earned a temporary reprieve Monday as a Massachusetts federal judge ruled he cannot be deported while he challenges his arrest, which his lawyers claim was unlawful,",
-        "url": "https://nypost.com/2026/12/01/us-news/salvadoran-illegal-migrant-ariel-antonio-velasquez-morales-who-scooped-1m-massachusetts-lotto-prize-scores-victory-while-in-ice-custody/",
-        "timestamp": "2026-12-01T08:40:00Z",
-        "source": "New York Post",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
         "id": "reddit-lot-1y9u9r8",
         "title": "I won on a second chance website promotion. The lottery never contacted me to claim my prize",
         "summary": "I enter my losing lottery tickets for second chance promotions, I’ve been entering for years with no luck. I was randomly browsing through the winners for the current promotion and.. MY NAME WAS RIGHT THERE. The drawing date was November 10",
@@ -777,36 +794,6 @@
         "isME": false
       },
       {
-        "id": "reddit-lot-1y7u79c",
-        "title": "“The $298.3 Million Powerball Jackpot: How Much Does a Winner Really Take Home?”",
-        "summary": "I recently came across the story of the person who won the $298.3 million Powerball jackpot in New York on December 26, 2018, and something about the payout really caught my attention. According to reports, the winner received approximately",
-        "url": "https://reddit.com/r/Lottery/comments/1y7u79c/the_2983_million_powerball_jackpot_how_much_does/",
-        "timestamp": "2026-11-28T19:23:43.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 4,
-        "comments": 2,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "reddit-lot-1y7rp65",
-        "title": "Winning the Lottery Changed My Perspective on Money, Taxes, and Life”",
-        "summary": "# [](https://www.reddit.com/r/Rich/?f=flair_name%3A%22Question%22)I've been reflecting a lot on my lottery experience, and honestly, it has left me with mixed feelings. Winning $298.3 million in the New York Powerball on December 26, 2018, ",
-        "url": "https://reddit.com/r/Lottery/comments/1y7rp65/winning_the_lottery_changed_my_perspective_on/",
-        "timestamp": "2026-11-28T17:37:45.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
         "id": "hn-lot-50468509",
         "title": "Show HN: Infinity Terminal – a native macOS terminal with endless columns",
         "summary": "2 pts · 0 comments",
@@ -823,13 +810,13 @@
       }
     ],
     "meta": {
-      "totalSignals": 48,
+      "totalSignals": 52,
       "meSignals": 3,
       "moodDist": {
-        "HOPEFUL": 34,
+        "HOPEFUL": 37,
         "CYNICAL": 0,
         "ANXIOUS": 10,
-        "NEUTRAL": 4
+        "NEUTRAL": 5
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
