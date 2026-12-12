@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T18:39:26.878Z",
+  "generated_at": "2026-12-12T17:18:49.231Z",
   "model": "keyword-fallback",
   "overallMood": "HOPEFUL",
   "sentimentSplit": {
-    "positive": 67,
+    "positive": 83,
     "neutral": 40,
-    "negative": 17
+    "negative": 0
   },
   "dominantNarrative": "Mixed lottery sentiment MENA",
   "keyEmotions": [
