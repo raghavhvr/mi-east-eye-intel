@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:00:58.334Z",
+  "generated_at": "2026-12-13T16:12:23.849Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -16,88 +16,88 @@
   },
   "weather": {
     "Saudi Arabia": {
-      "temp_c": 17,
-      "wind_kmh": 7,
+      "temp_c": 20,
+      "wind_kmh": 10,
       "condition": "Clear",
       "city": "Riyadh"
     },
-    "Oman": {
+    "UAE": {
       "temp_c": 22,
+      "wind_kmh": 5,
+      "condition": "Clear",
+      "city": "Abu Dhabi"
+    },
+    "Qatar": {
+      "temp_c": 20,
+      "wind_kmh": 7,
+      "condition": "Clear",
+      "city": "Doha"
+    },
+    "Kuwait": {
+      "temp_c": 16,
+      "wind_kmh": 7,
+      "condition": "Partly Cloudy",
+      "city": "Kuwait City"
+    },
+    "Oman": {
+      "temp_c": 24,
       "wind_kmh": 9,
       "condition": "Clear",
       "city": "Muscat"
     },
-    "Kuwait": {
-      "temp_c": 16,
-      "wind_kmh": 5,
-      "condition": "Partly Cloudy",
-      "city": "Kuwait City"
-    },
-    "Qatar": {
-      "temp_c": 18,
-      "wind_kmh": 9,
-      "condition": "Clear",
-      "city": "Doha"
-    },
-    "Jordan": {
-      "temp_c": 12,
-      "wind_kmh": 2,
-      "condition": "Partly Cloudy",
-      "city": "Amman"
-    },
-    "Egypt": {
-      "temp_c": 16,
-      "wind_kmh": 3,
-      "condition": "Clear",
-      "city": "Cairo"
-    },
     "Bahrain": {
-      "temp_c": 19,
-      "wind_kmh": 18,
-      "condition": "Partly Cloudy",
+      "temp_c": 20,
+      "wind_kmh": 6,
+      "condition": "Clear",
       "city": "Manama"
     },
+    "Jordan": {
+      "temp_c": 10,
+      "wind_kmh": 7,
+      "condition": "Clear",
+      "city": "Amman"
+    },
     "Lebanon": {
-      "temp_c": 17,
-      "wind_kmh": 5,
+      "temp_c": 16,
+      "wind_kmh": 22,
       "condition": "Partly Cloudy",
       "city": "Beirut"
     },
+    "Egypt": {
+      "temp_c": 17,
+      "wind_kmh": 6,
+      "condition": "Clear",
+      "city": "Cairo"
+    },
+    "Iraq": {
+      "temp_c": 12,
+      "wind_kmh": 6,
+      "condition": "Showers",
+      "city": "Baghdad"
+    },
     "Yemen": {
-      "temp_c": 16,
-      "wind_kmh": 0,
+      "temp_c": 17,
+      "wind_kmh": 3,
       "condition": "Clear",
       "city": "Sanaa"
     },
     "Iran": {
-      "temp_c": 4,
-      "wind_kmh": 6,
-      "condition": "Clear",
-      "city": "Tehran"
-    },
-    "UAE": {
-      "temp_c": 22,
-      "wind_kmh": 16,
-      "condition": "Clear",
-      "city": "Abu Dhabi"
-    },
-    "Iraq": {
-      "temp_c": 12,
+      "temp_c": 5,
       "wind_kmh": 4,
       "condition": "Partly Cloudy",
-      "city": "Baghdad"
+      "city": "Tehran"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.313635,
+    "KWD": 0.313434,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 54.239745,
-    "IQD": 1524.633731
+    "EGP": 54.242194,
+    "IQD": 1524.715381
   },
   "lottery": {
     "items": [
@@ -250,35 +250,20 @@
         "comments": 0,
         "mood": "HOPEFUL",
         "isME": false
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly93",
-        "title": "Do Your Dream Of Yerushalayim? Win A $1.3M Yerushalayim Apartment!",
-        "summary": "Please note: This is a sponsored post. Do Your Dream Of Yerushalayim? Win A $1.3M Yerushalayim Apartment! Last Year’s Dream Raffle Winner Almost Didn’t Buy a Ticket. Imagine getting a phone call telling you that you’ve just won a $1.3 million apartment in Yer…",
-        "url": "https://www.dansdeals.com/advertisement/do-your-dream-of-yerushalayim-win-a-1-3m-yerushalayim-apartment-2/",
-        "timestamp": "2026-12-02T17:05:10Z",
-        "source": "Dansdeals.com",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "ANXIOUS",
-        "isME": false
       }
     ],
     "meta": {
-      "totalSignals": 11,
+      "totalSignals": 10,
       "meSignals": 1,
       "moodDist": {
         "HOPEFUL": 10,
         "CYNICAL": 0,
-        "ANXIOUS": 1,
+        "ANXIOUS": 0,
         "NEUTRAL": 0
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 9
+      "uncertaintyScore": 0
     }
   }
 }
