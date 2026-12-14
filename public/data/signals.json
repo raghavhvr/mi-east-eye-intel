@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:12:23.849Z",
+  "generated_at": "2026-12-14T17:41:19.605Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,92 +15,65 @@
     "Iran": null
   },
   "weather": {
-    "Saudi Arabia": {
-      "temp_c": 20,
-      "wind_kmh": 10,
-      "condition": "Clear",
-      "city": "Riyadh"
-    },
-    "UAE": {
-      "temp_c": 22,
-      "wind_kmh": 5,
-      "condition": "Clear",
-      "city": "Abu Dhabi"
-    },
     "Qatar": {
       "temp_c": 20,
-      "wind_kmh": 7,
+      "wind_kmh": 6,
       "condition": "Clear",
       "city": "Doha"
     },
+    "Saudi Arabia": {
+      "temp_c": 24,
+      "wind_kmh": 5,
+      "condition": "Clear",
+      "city": "Riyadh"
+    },
     "Kuwait": {
       "temp_c": 16,
-      "wind_kmh": 7,
-      "condition": "Partly Cloudy",
+      "wind_kmh": 5,
+      "condition": "Clear",
       "city": "Kuwait City"
     },
     "Oman": {
-      "temp_c": 24,
-      "wind_kmh": 9,
+      "temp_c": 23,
+      "wind_kmh": 11,
       "condition": "Clear",
       "city": "Muscat"
     },
-    "Bahrain": {
-      "temp_c": 20,
-      "wind_kmh": 6,
-      "condition": "Clear",
-      "city": "Manama"
-    },
-    "Jordan": {
-      "temp_c": 10,
-      "wind_kmh": 7,
-      "condition": "Clear",
-      "city": "Amman"
-    },
-    "Lebanon": {
-      "temp_c": 16,
-      "wind_kmh": 22,
+    "UAE": {
+      "temp_c": 21,
+      "wind_kmh": 5,
       "condition": "Partly Cloudy",
-      "city": "Beirut"
-    },
-    "Egypt": {
-      "temp_c": 17,
-      "wind_kmh": 6,
-      "condition": "Clear",
-      "city": "Cairo"
-    },
-    "Iraq": {
-      "temp_c": 12,
-      "wind_kmh": 6,
-      "condition": "Showers",
-      "city": "Baghdad"
-    },
-    "Yemen": {
-      "temp_c": 17,
-      "wind_kmh": 3,
-      "condition": "Clear",
-      "city": "Sanaa"
-    },
-    "Iran": {
-      "temp_c": 5,
-      "wind_kmh": 4,
-      "condition": "Partly Cloudy",
-      "city": "Tehran"
+      "city": "Abu Dhabi"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.313434,
+    "KWD": 0.311754,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 54.242194,
-    "IQD": 1524.715381
+    "EGP": 54.091842,
+    "IQD": 1519.601417
   },
   "lottery": {
     "items": [
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Tearful mother-of-two and jubilant digger driver celebrate as residents in town share £18.5million record Postcode Lottery win",
+        "summary": "More than 500 winners within the MK43 7 postcode across several villages in Bedford won prizes ranging from almost £25,000 to more than £149,000 in the Postcode Lottery.",
+        "url": "https://www.dailymail.com/news/article-16364913/mother-digger-driver-celebrate-Postcode-Lottery-74K-win.html",
+        "timestamp": "2026-12-13T14:08:50Z",
+        "source": "Dailymail.com",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "newsapi-lot-aHR0cHM6Ly9u",
         "title": "Oregon Powerball player wins $128M jackpot, day after Mega Millions $783M winner",
@@ -253,10 +226,10 @@
       }
     ],
     "meta": {
-      "totalSignals": 10,
+      "totalSignals": 11,
       "meSignals": 1,
       "moodDist": {
-        "HOPEFUL": 10,
+        "HOPEFUL": 11,
         "CYNICAL": 0,
         "ANXIOUS": 0,
         "NEUTRAL": 0
