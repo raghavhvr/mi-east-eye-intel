@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:50:48.066Z",
+  "generated_at": "2026-12-16T13:34:36.812Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,92 +15,107 @@
     "Iran": null
   },
   "weather": {
+    "Iraq": {
+      "temp_c": 13,
+      "wind_kmh": 3,
+      "condition": "Partly Cloudy",
+      "city": "Baghdad"
+    },
+    "Kuwait": {
+      "temp_c": 19,
+      "wind_kmh": 9,
+      "condition": "Partly Cloudy",
+      "city": "Kuwait City"
+    },
     "Qatar": {
-      "temp_c": 18,
-      "wind_kmh": 4,
+      "temp_c": 23,
+      "wind_kmh": 10,
       "condition": "Clear",
       "city": "Doha"
     },
     "UAE": {
-      "temp_c": 21,
-      "wind_kmh": 0,
-      "condition": "Clear",
+      "temp_c": 24,
+      "wind_kmh": 10,
+      "condition": "Partly Cloudy",
       "city": "Abu Dhabi"
     },
     "Saudi Arabia": {
-      "temp_c": 16,
-      "wind_kmh": 6,
-      "condition": "Clear",
+      "temp_c": 26,
+      "wind_kmh": 13,
+      "condition": "Partly Cloudy",
       "city": "Riyadh"
     },
-    "Kuwait": {
+    "Lebanon": {
       "temp_c": 15,
-      "wind_kmh": 5,
+      "wind_kmh": 7,
       "condition": "Partly Cloudy",
-      "city": "Kuwait City"
-    },
-    "Bahrain": {
-      "temp_c": 19,
-      "wind_kmh": 4,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
+      "city": "Beirut"
     },
     "Oman": {
-      "temp_c": 20,
-      "wind_kmh": 5,
-      "condition": "Partly Cloudy",
+      "temp_c": 25,
+      "wind_kmh": 7,
+      "condition": "Clear",
       "city": "Muscat"
     },
+    "Bahrain": {
+      "temp_c": 24,
+      "wind_kmh": 9,
+      "condition": "Clear",
+      "city": "Manama"
+    },
+    "Egypt": {
+      "temp_c": 15,
+      "wind_kmh": 2,
+      "condition": "Partly Cloudy",
+      "city": "Cairo"
+    },
     "Jordan": {
-      "temp_c": 7,
-      "wind_kmh": 5,
+      "temp_c": 10,
+      "wind_kmh": 12,
       "condition": "Partly Cloudy",
       "city": "Amman"
     },
-    "Lebanon": {
-      "temp_c": 13,
-      "wind_kmh": 7,
-      "condition": "Thunderstorm",
-      "city": "Beirut"
-    },
-    "Yemen": {
-      "temp_c": 12,
-      "wind_kmh": 4,
-      "condition": "Partly Cloudy",
-      "city": "Sanaa"
-    },
     "Iran": {
-      "temp_c": 2,
-      "wind_kmh": 6,
-      "condition": "Clear",
-      "city": "Tehran"
-    },
-    "Iraq": {
       "temp_c": 9,
-      "wind_kmh": 3,
-      "condition": "Clear",
-      "city": "Baghdad"
-    },
-    "Egypt": {
-      "temp_c": 12,
       "wind_kmh": 5,
       "condition": "Partly Cloudy",
-      "city": "Cairo"
+      "city": "Tehran"
+    },
+    "Yemen": {
+      "temp_c": 23,
+      "wind_kmh": 17,
+      "condition": "Clear",
+      "city": "Sanaa"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.313981,
+    "KWD": 0.313308,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 54.257702,
-    "IQD": 1519.328237
+    "EGP": 54.243576,
+    "IQD": 1519.946046
   },
   "lottery": {
     "items": [
+      {
+        "id": "reddit-lot-1ym9dt9",
+        "title": "If you win the lottery & want to move states for tax purposes should move 1st then claim?",
+        "summary": "For example if you win in a high tax state like California and want to move to no state income tax jurisdiction like Nevada. Would you have to move there, establish residency such driver's license, voter registration and then claim your pri",
+        "url": "https://reddit.com/r/Lottery/comments/1ym9dt9/if_you_win_the_lottery_want_to_move_states_for/",
+        "timestamp": "2026-12-16T13:16:59.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 1,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "reddit-lot-1yldj7x",
         "title": "First time playing scratch offs with the French lottery advent calendar",
@@ -111,10 +126,25 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 11,
+        "score": 14,
         "comments": 0,
         "mood": "HOPEFUL",
         "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly90",
+        "title": "‘I thought someone was playing a joke’: 39-year-old Mumbai-origin Indian man wins ₹25 lakh in Dubai Big Ticket draw after using family birthdays",
+        "summary": "Santosh Chawre, an Indian expatriate in Dubai, won Dh100,000 in Big Ticket's Series 293 draw. He selected numbers from birthdays of his wife, daughter and brother after participating for six months. Chawre initially suspected the winning call was a prank, the…",
+        "url": "https://timesofindia.indiatimes.com/life-style/people/i-thought-someone-was-playing-a-joke-39-year-old-mumbai-origin-indian-man-wins-25-lakh-in-dubai-big-ticket-draw-after-using-family-birthdays/articleshow/136723551.cms",
+        "timestamp": "2026-12-15T09:05:00Z",
+        "source": "The Times of India",
+        "sourceType": "NewsAPI",
+        "tag": "ME-LOT",
+        "country": "Regional",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": true
       },
       {
         "id": "reddit-lot-1ylarqz",
@@ -381,8 +411,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 69,
-        "comments": 36,
+        "score": 71,
+        "comments": 42,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -597,36 +627,6 @@
         "isME": false
       },
       {
-        "id": "newsapi-lot-aHR0cHM6Ly90",
-        "title": "Over 33 lakh apply for 1.6 lakh Vaikuntha Dwara darshan tokens at Tirumala",
-        "summary": "33 lakh devotees applied for 1.6 lakh free Vaikuntha Dwara darshan tokens at Tirumala; TTD to hold a computerized lucky draw on Dec 7 and post results online.",
-        "url": "https://timesofindia.indiatimes.com/city/vijayawada/over-33-lakh-apply-for-1-6-lakh-vaikuntha-dwara-darshan-tokens-at-tirumala/articleshow/136485785.cms",
-        "timestamp": "2026-12-05T16:57:58Z",
-        "source": "The Times of India",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly93",
-        "title": "Powerball Jackpot Hits $95 Million for Saturday Drawing Months After Illinois Player Claimed $1 Billion Prize",
-        "summary": "The Powerball jackpot has reached an estimated $95 million for Saturday's drawing after no winning ticket matched all six numbers in Wednesday's draw.",
-        "url": "https://www.ibtimes.com.au/powerball-jackpot-95-million-saturday-drawing-1879838",
-        "timestamp": "2026-12-05T15:11:11Z",
-        "source": "Ibtimes.com.au",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
         "id": "reddit-lot-1ycz9qb",
         "title": "Lottery Office Pool",
         "summary": "Been running an office pool for a few years now. Always have around 10 people, and people come and go from week to week or month to month. Sometimes it’s annoying to keep track of who’s in and out. Started looking for a way to keep better t",
@@ -719,7 +719,7 @@
     ],
     "meta": {
       "totalSignals": 41,
-      "meSignals": 1,
+      "meSignals": 2,
       "moodDist": {
         "HOPEFUL": 34,
         "CYNICAL": 0,
