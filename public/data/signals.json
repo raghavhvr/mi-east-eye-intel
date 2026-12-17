@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:34:36.812Z",
+  "generated_at": "2026-12-17T08:36:14.353Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,75 +15,75 @@
     "Iran": null
   },
   "weather": {
-    "Iraq": {
-      "temp_c": 13,
-      "wind_kmh": 3,
+    "Saudi Arabia": {
+      "temp_c": 23,
+      "wind_kmh": 4,
       "condition": "Partly Cloudy",
-      "city": "Baghdad"
+      "city": "Riyadh"
+    },
+    "UAE": {
+      "temp_c": 28,
+      "wind_kmh": 16,
+      "condition": "Partly Cloudy",
+      "city": "Abu Dhabi"
     },
     "Kuwait": {
       "temp_c": 19,
-      "wind_kmh": 9,
+      "wind_kmh": 13,
       "condition": "Partly Cloudy",
       "city": "Kuwait City"
     },
     "Qatar": {
-      "temp_c": 23,
-      "wind_kmh": 10,
+      "temp_c": 27,
+      "wind_kmh": 15,
       "condition": "Clear",
       "city": "Doha"
     },
-    "UAE": {
-      "temp_c": 24,
-      "wind_kmh": 10,
-      "condition": "Partly Cloudy",
-      "city": "Abu Dhabi"
-    },
-    "Saudi Arabia": {
-      "temp_c": 26,
-      "wind_kmh": 13,
-      "condition": "Partly Cloudy",
-      "city": "Riyadh"
-    },
-    "Lebanon": {
-      "temp_c": 15,
-      "wind_kmh": 7,
-      "condition": "Partly Cloudy",
-      "city": "Beirut"
-    },
-    "Oman": {
-      "temp_c": 25,
-      "wind_kmh": 7,
-      "condition": "Clear",
-      "city": "Muscat"
-    },
     "Bahrain": {
-      "temp_c": 24,
-      "wind_kmh": 9,
-      "condition": "Clear",
+      "temp_c": 25,
+      "wind_kmh": 15,
+      "condition": "Partly Cloudy",
       "city": "Manama"
     },
-    "Egypt": {
-      "temp_c": 15,
-      "wind_kmh": 2,
+    "Oman": {
+      "temp_c": 29,
+      "wind_kmh": 24,
       "condition": "Partly Cloudy",
-      "city": "Cairo"
+      "city": "Muscat"
     },
     "Jordan": {
-      "temp_c": 10,
-      "wind_kmh": 12,
+      "temp_c": 9,
+      "wind_kmh": 18,
       "condition": "Partly Cloudy",
       "city": "Amman"
     },
+    "Lebanon": {
+      "temp_c": 14,
+      "wind_kmh": 6,
+      "condition": "Partly Cloudy",
+      "city": "Beirut"
+    },
+    "Iraq": {
+      "temp_c": 14,
+      "wind_kmh": 10,
+      "condition": "Partly Cloudy",
+      "city": "Baghdad"
+    },
+    "Egypt": {
+      "temp_c": 16,
+      "wind_kmh": 7,
+      "condition": "Partly Cloudy",
+      "city": "Cairo"
+    },
     "Iran": {
-      "temp_c": 9,
-      "wind_kmh": 5,
+      "temp_c": 8,
+      "wind_kmh": 4,
       "condition": "Partly Cloudy",
       "city": "Tehran"
     },
     "Yemen": {
-      "temp_c": 23,
-      "wind_kmh": 17,
+      "temp_c": 26,
+      "wind_kmh": 13,
       "condition": "Clear",
       "city": "Sanaa"
     }
@@ -92,12 +92,12 @@
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.313308,
+    "KWD": 0.310951,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 54.243576,
-    "IQD": 1519.946046
+    "EGP": 54.201924,
+    "IQD": 1516.51562
   },
   "lottery": {
     "items": [
@@ -111,8 +111,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 1,
-        "comments": 0,
+        "score": 3,
+        "comments": 5,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -126,7 +126,7 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 14,
+        "score": 15,
         "comments": 0,
         "mood": "HOPEFUL",
         "isME": false
@@ -381,7 +381,7 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 24,
+        "score": 29,
         "comments": 4,
         "mood": "HOPEFUL",
         "isME": false
@@ -396,8 +396,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 3,
-        "comments": 1,
+        "score": 4,
+        "comments": 8,
         "mood": "NEUTRAL",
         "isME": false
       },
@@ -567,21 +567,6 @@
         "isME": false
       },
       {
-        "id": "newsapi-lot-aHR0cHM6Ly93",
-        "title": "Housing Minister says homes up for raffle 'prey on people's hope' and issue needs addressing",
-        "summary": "It follows controversy around plans to raffle a home in Co Waterford.",
-        "url": "https://www.thejournal.ie/tramore-house-raffle-7248074-Dec2026/",
-        "timestamp": "2026-12-06T21:00:20Z",
-        "source": "TheJournal.ie",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
         "id": "reddit-lot-1ye3pld",
         "title": "Why the \"due number\" fallacy is so persistent in lottery games (and what the math actually says)",
         "summary": "Whenever a lottery jackpot climbs into nine figures, the same discussions pop up in communities and forums: \\*\"Number 17 hasn't been drawn in 42 weeks, so it's bound to come up soon!\"\\* In probability, this is the classic \\*\\*Gambler's Fall",
@@ -718,17 +703,17 @@
       }
     ],
     "meta": {
-      "totalSignals": 41,
+      "totalSignals": 40,
       "meSignals": 2,
       "moodDist": {
-        "HOPEFUL": 34,
+        "HOPEFUL": 33,
         "CYNICAL": 0,
         "ANXIOUS": 5,
         "NEUTRAL": 2
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 17
+      "uncertaintyScore": 18
     }
   }
 }
