@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:36:14.353Z",
+  "generated_at": "2026-12-18T08:28:43.199Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,92 +15,107 @@
     "Iran": null
   },
   "weather": {
-    "Saudi Arabia": {
-      "temp_c": 23,
-      "wind_kmh": 4,
-      "condition": "Partly Cloudy",
-      "city": "Riyadh"
-    },
-    "UAE": {
-      "temp_c": 28,
-      "wind_kmh": 16,
-      "condition": "Partly Cloudy",
-      "city": "Abu Dhabi"
-    },
-    "Kuwait": {
-      "temp_c": 19,
-      "wind_kmh": 13,
-      "condition": "Partly Cloudy",
-      "city": "Kuwait City"
-    },
-    "Qatar": {
-      "temp_c": 27,
-      "wind_kmh": 15,
-      "condition": "Clear",
-      "city": "Doha"
-    },
-    "Bahrain": {
-      "temp_c": 25,
-      "wind_kmh": 15,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
-    },
     "Oman": {
       "temp_c": 29,
-      "wind_kmh": 24,
-      "condition": "Partly Cloudy",
+      "wind_kmh": 12,
+      "condition": "Clear",
       "city": "Muscat"
     },
-    "Jordan": {
-      "temp_c": 9,
-      "wind_kmh": 18,
-      "condition": "Partly Cloudy",
-      "city": "Amman"
-    },
     "Lebanon": {
-      "temp_c": 14,
-      "wind_kmh": 6,
+      "temp_c": 15,
+      "wind_kmh": 12,
       "condition": "Partly Cloudy",
       "city": "Beirut"
     },
+    "Kuwait": {
+      "temp_c": 17,
+      "wind_kmh": 14,
+      "condition": "Partly Cloudy",
+      "city": "Kuwait City"
+    },
+    "Saudi Arabia": {
+      "temp_c": 19,
+      "wind_kmh": 9,
+      "condition": "Clear",
+      "city": "Riyadh"
+    },
+    "Bahrain": {
+      "temp_c": 21,
+      "wind_kmh": 20,
+      "condition": "Partly Cloudy",
+      "city": "Manama"
+    },
+    "UAE": {
+      "temp_c": 27,
+      "wind_kmh": 11,
+      "condition": "Partly Cloudy",
+      "city": "Abu Dhabi"
+    },
+    "Qatar": {
+      "temp_c": 23,
+      "wind_kmh": 19,
+      "condition": "Clear",
+      "city": "Doha"
+    },
+    "Jordan": {
+      "temp_c": 9,
+      "wind_kmh": 14,
+      "condition": "Partly Cloudy",
+      "city": "Amman"
+    },
     "Iraq": {
-      "temp_c": 14,
+      "temp_c": 12,
       "wind_kmh": 10,
       "condition": "Partly Cloudy",
       "city": "Baghdad"
     },
     "Egypt": {
-      "temp_c": 16,
-      "wind_kmh": 7,
+      "temp_c": 15,
+      "wind_kmh": 5,
       "condition": "Partly Cloudy",
       "city": "Cairo"
     },
-    "Iran": {
-      "temp_c": 8,
-      "wind_kmh": 4,
-      "condition": "Partly Cloudy",
-      "city": "Tehran"
-    },
     "Yemen": {
-      "temp_c": 26,
-      "wind_kmh": 13,
+      "temp_c": 24,
+      "wind_kmh": 7,
       "condition": "Clear",
       "city": "Sanaa"
+    },
+    "Iran": {
+      "temp_c": 5,
+      "wind_kmh": 3,
+      "condition": "Partly Cloudy",
+      "city": "Tehran"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.310951,
+    "KWD": 0.311829,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 54.201924,
-    "IQD": 1516.51562
+    "EGP": 54.156937,
+    "IQD": 1513.893681
   },
   "lottery": {
     "items": [
+      {
+        "id": "reddit-lot-1yn72uh",
+        "title": "What Would You Do If You Won? (Weekly Discussion)",
+        "summary": "We have a Mega Millions tomorrow night and Powerball on Saturday. Call your shot now! If you win either drawing, how are you going to spend your new fortune?",
+        "url": "https://reddit.com/r/Lottery/comments/1yn72uh/what_would_you_do_if_you_won_weekly_discussion/",
+        "timestamp": "2026-12-17T16:38:13.000Z",
+        "source": "r/lottery",
+        "sourceType": "Reddit",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 1,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "reddit-lot-1ym9dt9",
         "title": "If you win the lottery & want to move states for tax purposes should move 1st then claim?",
@@ -291,8 +306,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 20,
-        "comments": 26,
+        "score": 23,
+        "comments": 27,
         "mood": "HOPEFUL",
         "isME": false
       },
@@ -306,7 +321,7 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 4,
+        "score": 5,
         "comments": 4,
         "mood": "HOPEFUL",
         "isME": false
@@ -321,8 +336,8 @@
         "sourceType": "Reddit",
         "tag": "LOT",
         "country": "Global",
-        "score": 130,
-        "comments": 34,
+        "score": 149,
+        "comments": 44,
         "mood": "ANXIOUS",
         "isME": false
       },
@@ -459,36 +474,6 @@
         "score": 1,
         "comments": 7,
         "mood": "ANXIOUS",
-        "isME": false
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly90",
-        "title": "78 farmers selected in Uphar scheme lucky draws",
-        "summary": "Kanpur: 78 farmers chosen via lucky draw under CM Krishak Uphar scheme at Naveen Foodgrain Mandi; quarterly and bumper prizes for 2025-26.",
-        "url": "https://timesofindia.indiatimes.com/city/kanpur/78-farmers-selected-in-uphar-scheme-lucky-draws/articleshow/136570557.cms",
-        "timestamp": "2026-12-08T17:48:10Z",
-        "source": "The Times of India",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly85",
-        "title": "EcoFlow Xmas Holiday Sale drops TITAN Classic 500W solar bundle + FREE Power Hat to $2,849 low ($1,378 off), more from $229",
-        "summary": "EcoFlow has begun its Christmas Holiday power station sale, complete with a bonus extra savings code, FREE gifts on orders over $800, and Lucky Draw spins for gift cards with orders over $1,500. One notable, well-rounded bundle is the TITAN Classic 5,017.6Wh …",
-        "url": "https://9to5toys.com/2026/12/08/ecoflow-christmas-holiday-sale-titan-classic-power-station/",
-        "timestamp": "2026-12-08T15:40:47Z",
-        "source": "9to5Toys",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
         "isME": false
       },
       {
@@ -655,65 +640,20 @@
         "comments": 0,
         "mood": "HOPEFUL",
         "isME": false
-      },
-      {
-        "id": "reddit-lot-1ybznhf",
-        "title": "My hypothesis is that playing the lottery is extremely unhealthy for your psychology",
-        "summary": "It has nothing to do with money. The constant day dreaming about leaving your job and having all the things you want. I know people say that's where the real value is. The \"fun\" of fantasizing and the hope. But its just false hope. My usele",
-        "url": "https://reddit.com/r/Lottery/comments/1ybznhf/my_hypothesis_is_that_playing_the_lottery_is/",
-        "timestamp": "2026-12-03T17:18:23.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 26,
-        "comments": 20,
-        "mood": "ANXIOUS",
-        "isME": false
-      },
-      {
-        "id": "reddit-lot-1ybymfm",
-        "title": "What Would You Do If You Won? (Weekly Discussion)",
-        "summary": "We have a Mega Millions tomorrow night and Powerball on Saturday. Call your shot now! If you win either drawing, how are you going to spend your new fortune?",
-        "url": "https://reddit.com/r/Lottery/comments/1ybymfm/what_would_you_do_if_you_won_weekly_discussion/",
-        "timestamp": "2026-12-03T16:38:20.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 7,
-        "comments": 18,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "reddit-lot-1ybw1d5",
-        "title": "Would you play lottery prediction market games",
-        "summary": "Would you play prediction market syle lottery games?",
-        "url": "https://reddit.com/r/Lottery/comments/1ybw1d5/would_you_play_lottery_prediction_market_games/",
-        "timestamp": "2026-12-03T14:54:29.000Z",
-        "source": "r/lottery",
-        "sourceType": "Reddit",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "NEUTRAL",
-        "isME": false
       }
     ],
     "meta": {
-      "totalSignals": 40,
+      "totalSignals": 36,
       "meSignals": 2,
       "moodDist": {
-        "HOPEFUL": 33,
+        "HOPEFUL": 31,
         "CYNICAL": 0,
-        "ANXIOUS": 5,
-        "NEUTRAL": 2
+        "ANXIOUS": 4,
+        "NEUTRAL": 1
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 18
+      "uncertaintyScore": 14
     }
   }
 }
