@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:28:43.199Z",
+  "generated_at": "2026-12-19T08:06:27.829Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,75 +15,75 @@
     "Iran": null
   },
   "weather": {
-    "Oman": {
-      "temp_c": 29,
-      "wind_kmh": 12,
-      "condition": "Clear",
-      "city": "Muscat"
-    },
-    "Lebanon": {
-      "temp_c": 15,
-      "wind_kmh": 12,
-      "condition": "Partly Cloudy",
-      "city": "Beirut"
-    },
-    "Kuwait": {
-      "temp_c": 17,
-      "wind_kmh": 14,
-      "condition": "Partly Cloudy",
-      "city": "Kuwait City"
-    },
     "Saudi Arabia": {
-      "temp_c": 19,
+      "temp_c": 15,
       "wind_kmh": 9,
       "condition": "Clear",
       "city": "Riyadh"
     },
-    "Bahrain": {
-      "temp_c": 21,
-      "wind_kmh": 20,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
-    },
     "UAE": {
-      "temp_c": 27,
-      "wind_kmh": 11,
+      "temp_c": 24,
+      "wind_kmh": 17,
       "condition": "Partly Cloudy",
       "city": "Abu Dhabi"
     },
     "Qatar": {
-      "temp_c": 23,
-      "wind_kmh": 19,
+      "temp_c": 21,
+      "wind_kmh": 22,
       "condition": "Clear",
       "city": "Doha"
     },
+    "Kuwait": {
+      "temp_c": 14,
+      "wind_kmh": 18,
+      "condition": "Partly Cloudy",
+      "city": "Kuwait City"
+    },
+    "Bahrain": {
+      "temp_c": 17,
+      "wind_kmh": 25,
+      "condition": "Clear",
+      "city": "Manama"
+    },
+    "Oman": {
+      "temp_c": 29,
+      "wind_kmh": 18,
+      "condition": "Partly Cloudy",
+      "city": "Muscat"
+    },
+    "Lebanon": {
+      "temp_c": 15,
+      "wind_kmh": 7,
+      "condition": "Partly Cloudy",
+      "city": "Beirut"
+    },
     "Jordan": {
-      "temp_c": 9,
-      "wind_kmh": 14,
+      "temp_c": 8,
+      "wind_kmh": 11,
       "condition": "Partly Cloudy",
       "city": "Amman"
     },
     "Iraq": {
       "temp_c": 12,
-      "wind_kmh": 10,
+      "wind_kmh": 8,
       "condition": "Partly Cloudy",
       "city": "Baghdad"
     },
     "Egypt": {
       "temp_c": 15,
-      "wind_kmh": 5,
-      "condition": "Partly Cloudy",
+      "wind_kmh": 7,
+      "condition": "Clear",
       "city": "Cairo"
     },
     "Yemen": {
-      "temp_c": 24,
-      "wind_kmh": 7,
+      "temp_c": 23,
+      "wind_kmh": 11,
       "condition": "Clear",
       "city": "Sanaa"
     },
     "Iran": {
       "temp_c": 5,
-      "wind_kmh": 3,
+      "wind_kmh": 10,
       "condition": "Partly Cloudy",
       "city": "Tehran"
     }
@@ -92,15 +92,45 @@
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.311829,
+    "KWD": 0.312418,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 54.156937,
-    "IQD": 1513.893681
+    "EGP": 54.145128,
+    "IQD": 1513.882845
   },
   "lottery": {
     "items": [
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly9r",
+        "title": "Promo J.Chicken Grand Opening Whole Chicken Rp30.000",
+        "summary": "Promo J.Chicken Grand Opening Whole Chicken Rp30.000 untuk 30 orang pertama, diskon 50% dan lucky draw di Tasikmalaya, 20–23 Desember 2026. SAMPURASUN, WARGI TASIKMALAYA!  Kabar gembira buat para pencinta ayam crispy! J.Chicken resmi membuka - [ baca lebi…",
+        "url": "https://katalogpromosi.com/promo-j-chicken-grand-opening-whole-chicken-rp30-000/",
+        "timestamp": "2026-12-18T07:00:07Z",
+        "source": "Katalogpromosi.com",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Dubai Duty Free to open distribution hub in Dubai South",
+        "summary": "Dubai Duty Free is building a \"bigger and more sophisticated (distribution) facility\" in Dubai South to support the demands of the Al Maktoum International Airport.",
+        "url": "https://www.dubai92.com/news/business/dubai-duty-free-to-open-distribution-hub-in-dubai-south/",
+        "timestamp": "2026-12-17T17:23:27Z",
+        "source": "Dubai92.com",
+        "sourceType": "NewsAPI",
+        "tag": "ME-LOT",
+        "country": "Regional",
+        "score": 0,
+        "comments": 0,
+        "mood": "NEUTRAL",
+        "isME": true
+      },
       {
         "id": "reddit-lot-1yn72uh",
         "title": "What Would You Do If You Won? (Weekly Discussion)",
@@ -643,17 +673,17 @@
       }
     ],
     "meta": {
-      "totalSignals": 36,
-      "meSignals": 2,
+      "totalSignals": 38,
+      "meSignals": 3,
       "moodDist": {
-        "HOPEFUL": 31,
+        "HOPEFUL": 32,
         "CYNICAL": 0,
         "ANXIOUS": 4,
-        "NEUTRAL": 1
+        "NEUTRAL": 2
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 14
+      "uncertaintyScore": 16
     }
   }
 }
