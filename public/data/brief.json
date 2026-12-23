@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T09:31:56.905Z",
+  "generated_at": "2026-12-23T09:04:32.550Z",
   "model": "keyword-fallback",
-  "threatLevel": "ELEVATED",
+  "threatLevel": "MODERATE",
   "topTheme": "Regional Security",
-  "summary": "Regional signals indicate elevated activity with focus on regional security. Monitoring 12 open-source data points.",
+  "summary": "Regional signals indicate moderate activity with focus on regional security. Monitoring 12 open-source data points.",
   "keyTrends": [
     "Ongoing monitoring",
     "Signal analysis active",
