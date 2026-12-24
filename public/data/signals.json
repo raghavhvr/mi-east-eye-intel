@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:54:27.192Z",
+  "generated_at": "2026-12-24T08:59:34.731Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,92 +15,122 @@
     "Iran": null
   },
   "weather": {
-    "Iraq": {
-      "temp_c": 13,
-      "wind_kmh": 7,
+    "Saudi Arabia": {
+      "temp_c": 17,
+      "wind_kmh": 4,
       "condition": "Clear",
-      "city": "Baghdad"
-    },
-    "Oman": {
-      "temp_c": 23,
-      "wind_kmh": 16,
-      "condition": "Clear",
-      "city": "Muscat"
+      "city": "Riyadh"
     },
     "UAE": {
-      "temp_c": 24,
-      "wind_kmh": 9,
-      "condition": "Clear",
+      "temp_c": 22,
+      "wind_kmh": 8,
+      "condition": "Rain",
       "city": "Abu Dhabi"
     },
-    "Qatar": {
-      "temp_c": 20,
-      "wind_kmh": 15,
-      "condition": "Clear",
-      "city": "Doha"
-    },
-    "Egypt": {
-      "temp_c": 16,
-      "wind_kmh": 4,
-      "condition": "Partly Cloudy",
-      "city": "Cairo"
-    },
     "Kuwait": {
-      "temp_c": 15,
-      "wind_kmh": 11,
+      "temp_c": 16,
+      "wind_kmh": 10,
       "condition": "Clear",
       "city": "Kuwait City"
     },
     "Bahrain": {
-      "temp_c": 17,
-      "wind_kmh": 19,
+      "temp_c": 18,
+      "wind_kmh": 18,
       "condition": "Partly Cloudy",
       "city": "Manama"
     },
-    "Iran": {
-      "temp_c": 5,
-      "wind_kmh": 3,
-      "condition": "Partly Cloudy",
-      "city": "Tehran"
+    "Qatar": {
+      "temp_c": 21,
+      "wind_kmh": 15,
+      "condition": "Clear",
+      "city": "Doha"
     },
     "Lebanon": {
-      "temp_c": 21,
-      "wind_kmh": 3,
-      "condition": "Clear",
+      "temp_c": 22,
+      "wind_kmh": 2,
+      "condition": "Partly Cloudy",
       "city": "Beirut"
     },
+    "Oman": {
+      "temp_c": 23,
+      "wind_kmh": 17,
+      "condition": "Clear",
+      "city": "Muscat"
+    },
     "Jordan": {
-      "temp_c": 12,
-      "wind_kmh": 7,
+      "temp_c": 15,
+      "wind_kmh": 9,
       "condition": "Partly Cloudy",
       "city": "Amman"
     },
-    "Saudi Arabia": {
-      "temp_c": 17,
-      "wind_kmh": 7,
+    "Egypt": {
+      "temp_c": 21,
+      "wind_kmh": 6,
+      "condition": "Partly Cloudy",
+      "city": "Cairo"
+    },
+    "Iran": {
+      "temp_c": 6,
+      "wind_kmh": 4,
       "condition": "Clear",
-      "city": "Riyadh"
+      "city": "Tehran"
     },
     "Yemen": {
-      "temp_c": 22,
-      "wind_kmh": 9,
+      "temp_c": 20,
+      "wind_kmh": 14,
       "condition": "Clear",
       "city": "Sanaa"
+    },
+    "Iraq": {
+      "temp_c": 15,
+      "wind_kmh": 9,
+      "condition": "Clear",
+      "city": "Baghdad"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.312186,
+    "KWD": 0.311861,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 53.82674,
-    "IQD": 1512.71748
+    "EGP": 53.897434,
+    "IQD": 1514.398061
   },
   "lottery": {
     "items": [
+      {
+        "id": "hn-lot-51031674",
+        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+        "summary": "2 pts · 0 comments",
+        "url": "https://news.ycombinator.com/item?id=51031674",
+        "timestamp": "2026-12-24T01:23:05.000Z",
+        "source": "Hacker News",
+        "sourceType": "HN",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 2,
+        "comments": 0,
+        "mood": "NEUTRAL",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "National lottery player wins over €4m in Co Kerry",
+        "summary": "A national lottery player in Co Kerry has won over €4m in Monday night's draw.",
+        "url": "https://www.rte.ie/news/regional/2026/1223/1603869-lottery-win-kerry/",
+        "timestamp": "2026-12-23T07:04:30Z",
+        "source": "RTE",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "newsapi-lot-aHR0cHM6Ly9u",
         "title": "Maryland lottery winner lands in ER with ‘heart attack’ fearing someone took his $30K prize",
@@ -205,50 +235,20 @@
         "comments": 0,
         "mood": "HOPEFUL",
         "isME": true
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly93",
-        "title": "From lottery winner to world pool title champion",
-        "summary": "Neil Jones won £2.4m in 2010 and now has a world pool title, after buying a table with his winnings.",
-        "url": "https://www.bbc.com/news/articles/c63egqwk8vedo",
-        "timestamp": "2026-12-14T13:44:10Z",
-        "source": "BBC News",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly93",
-        "title": "Tearful mother-of-two and jubilant digger driver celebrate as residents in town share £18.5million record Postcode Lottery win",
-        "summary": "More than 500 winners within the MK43 7 postcode across several villages in Bedford won prizes ranging from almost £25,000 to more than £149,000 in the Postcode Lottery.",
-        "url": "https://www.dailymail.com/news/article-16364913/mother-digger-driver-celebrate-Postcode-Lottery-74K-win.html",
-        "timestamp": "2026-12-13T14:08:50Z",
-        "source": "Dailymail.com",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
       }
     ],
     "meta": {
       "totalSignals": 9,
       "meSignals": 4,
       "moodDist": {
-        "HOPEFUL": 6,
+        "HOPEFUL": 5,
         "CYNICAL": 0,
         "ANXIOUS": 2,
-        "NEUTRAL": 1
+        "NEUTRAL": 2
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 33
+      "uncertaintyScore": 44
     }
   }
 }
