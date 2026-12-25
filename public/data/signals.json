@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:59:34.731Z",
+  "generated_at": "2026-12-25T09:11:53.483Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -16,104 +16,119 @@
   },
   "weather": {
     "Saudi Arabia": {
-      "temp_c": 17,
-      "wind_kmh": 4,
+      "temp_c": 19,
+      "wind_kmh": 2,
       "condition": "Clear",
       "city": "Riyadh"
     },
     "UAE": {
-      "temp_c": 22,
-      "wind_kmh": 8,
-      "condition": "Rain",
+      "temp_c": 24,
+      "wind_kmh": 15,
+      "condition": "Clear",
       "city": "Abu Dhabi"
     },
     "Kuwait": {
       "temp_c": 16,
-      "wind_kmh": 10,
+      "wind_kmh": 6,
       "condition": "Clear",
       "city": "Kuwait City"
     },
-    "Bahrain": {
-      "temp_c": 18,
-      "wind_kmh": 18,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
-    },
     "Qatar": {
-      "temp_c": 21,
-      "wind_kmh": 15,
+      "temp_c": 22,
+      "wind_kmh": 7,
       "condition": "Clear",
       "city": "Doha"
     },
-    "Lebanon": {
-      "temp_c": 22,
-      "wind_kmh": 2,
-      "condition": "Partly Cloudy",
-      "city": "Beirut"
-    },
     "Oman": {
       "temp_c": 23,
-      "wind_kmh": 17,
+      "wind_kmh": 20,
       "condition": "Clear",
       "city": "Muscat"
     },
-    "Jordan": {
-      "temp_c": 15,
-      "wind_kmh": 9,
+    "Bahrain": {
+      "temp_c": 19,
+      "wind_kmh": 11,
       "condition": "Partly Cloudy",
-      "city": "Amman"
+      "city": "Manama"
+    },
+    "Lebanon": {
+      "temp_c": 23,
+      "wind_kmh": 9,
+      "condition": "Clear",
+      "city": "Beirut"
     },
     "Egypt": {
       "temp_c": 21,
-      "wind_kmh": 6,
+      "wind_kmh": 7,
       "condition": "Partly Cloudy",
       "city": "Cairo"
     },
-    "Iran": {
-      "temp_c": 6,
-      "wind_kmh": 4,
+    "Jordan": {
+      "temp_c": 17,
+      "wind_kmh": 8,
       "condition": "Clear",
-      "city": "Tehran"
+      "city": "Amman"
+    },
+    "Iraq": {
+      "temp_c": 16,
+      "wind_kmh": 2,
+      "condition": "Partly Cloudy",
+      "city": "Baghdad"
     },
     "Yemen": {
       "temp_c": 20,
-      "wind_kmh": 14,
+      "wind_kmh": 6,
       "condition": "Clear",
       "city": "Sanaa"
     },
-    "Iraq": {
-      "temp_c": 15,
-      "wind_kmh": 9,
+    "Iran": {
+      "temp_c": 6,
+      "wind_kmh": 6,
       "condition": "Clear",
-      "city": "Baghdad"
+      "city": "Tehran"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.311861,
+    "KWD": 0.311477,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 53.897434,
-    "IQD": 1514.398061
+    "EGP": 53.884546,
+    "IQD": 1513.827424
   },
   "lottery": {
     "items": [
       {
         "id": "hn-lot-51031674",
         "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
-        "summary": "2 pts · 0 comments",
+        "summary": "3 pts · 1 comments",
         "url": "https://news.ycombinator.com/item?id=51031674",
         "timestamp": "2026-12-24T01:23:05.000Z",
         "source": "Hacker News",
         "sourceType": "HN",
         "tag": "LOT",
         "country": "Global",
-        "score": 2,
-        "comments": 0,
+        "score": 3,
+        "comments": 1,
         "mood": "NEUTRAL",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly85",
+        "title": "EcoFlow Xmas Holiday Sale drops TITAN Classic 500W solar bundle + FREE Power Hat to $2,849 low ($1,378 off), more from $229",
+        "summary": "EcoFlow has begun its Christmas Holiday power station sale, complete with a bonus extra savings code, FREE gifts on orders over $800, and Lucky Draw spins for gift cards with orders over $1,500. One notable, well-rounded bundle is the TITAN Classic 5,017.6Wh …",
+        "url": "https://9to5toys.com/2026/12/23/ecoflow-christmas-holiday-sale-titan-classic-power-station/",
+        "timestamp": "2026-12-23T16:57:00Z",
+        "source": "9to5Toys",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
         "isME": false
       },
       {
@@ -220,26 +235,11 @@
         "comments": 0,
         "mood": "NEUTRAL",
         "isME": true
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly90",
-        "title": "‘I thought someone was playing a joke’: 39-year-old Mumbai-origin Indian man wins ₹25 lakh in Dubai Big Ticket draw after using family birthdays",
-        "summary": "Santosh Chawre, an Indian expatriate in Dubai, won Dh100,000 in Big Ticket's Series 293 draw. He selected numbers from birthdays of his wife, daughter and brother after participating for six months. Chawre initially suspected the winning call was a prank, the…",
-        "url": "https://timesofindia.indiatimes.com/life-style/people/i-thought-someone-was-playing-a-joke-39-year-old-mumbai-origin-indian-man-wins-25-lakh-in-dubai-big-ticket-draw-after-using-family-birthdays/articleshow/136723551.cms",
-        "timestamp": "2026-12-15T09:05:00Z",
-        "source": "The Times of India",
-        "sourceType": "NewsAPI",
-        "tag": "ME-LOT",
-        "country": "Regional",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": true
       }
     ],
     "meta": {
       "totalSignals": 9,
-      "meSignals": 4,
+      "meSignals": 3,
       "moodDist": {
         "HOPEFUL": 5,
         "CYNICAL": 0,
