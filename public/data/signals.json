@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:11:53.483Z",
+  "generated_at": "2026-12-26T08:48:08.750Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -17,72 +17,72 @@
   "weather": {
     "Saudi Arabia": {
       "temp_c": 19,
-      "wind_kmh": 2,
-      "condition": "Clear",
+      "wind_kmh": 7,
+      "condition": "Partly Cloudy",
       "city": "Riyadh"
     },
     "UAE": {
-      "temp_c": 24,
-      "wind_kmh": 15,
-      "condition": "Clear",
+      "temp_c": 23,
+      "wind_kmh": 14,
+      "condition": "Partly Cloudy",
       "city": "Abu Dhabi"
     },
-    "Kuwait": {
-      "temp_c": 16,
-      "wind_kmh": 6,
-      "condition": "Clear",
-      "city": "Kuwait City"
-    },
     "Qatar": {
-      "temp_c": 22,
+      "temp_c": 23,
       "wind_kmh": 7,
       "condition": "Clear",
       "city": "Doha"
     },
     "Oman": {
-      "temp_c": 23,
-      "wind_kmh": 20,
+      "temp_c": 22,
+      "wind_kmh": 19,
       "condition": "Clear",
       "city": "Muscat"
     },
     "Bahrain": {
-      "temp_c": 19,
-      "wind_kmh": 11,
+      "temp_c": 21,
+      "wind_kmh": 0,
       "condition": "Partly Cloudy",
       "city": "Manama"
     },
-    "Lebanon": {
-      "temp_c": 23,
-      "wind_kmh": 9,
-      "condition": "Clear",
-      "city": "Beirut"
-    },
-    "Egypt": {
-      "temp_c": 21,
-      "wind_kmh": 7,
+    "Kuwait": {
+      "temp_c": 19,
+      "wind_kmh": 2,
       "condition": "Partly Cloudy",
-      "city": "Cairo"
+      "city": "Kuwait City"
+    },
+    "Lebanon": {
+      "temp_c": 19,
+      "wind_kmh": 16,
+      "condition": "Partly Cloudy",
+      "city": "Beirut"
     },
     "Jordan": {
       "temp_c": 17,
-      "wind_kmh": 8,
+      "wind_kmh": 6,
       "condition": "Clear",
       "city": "Amman"
     },
     "Iraq": {
       "temp_c": 16,
-      "wind_kmh": 2,
+      "wind_kmh": 7,
       "condition": "Partly Cloudy",
       "city": "Baghdad"
     },
+    "Egypt": {
+      "temp_c": 18,
+      "wind_kmh": 7,
+      "condition": "Clear",
+      "city": "Cairo"
+    },
     "Yemen": {
-      "temp_c": 20,
-      "wind_kmh": 6,
+      "temp_c": 22,
+      "wind_kmh": 3,
       "condition": "Clear",
       "city": "Sanaa"
     },
     "Iran": {
-      "temp_c": 6,
+      "temp_c": 5,
       "wind_kmh": 6,
       "condition": "Clear",
       "city": "Tehran"
@@ -92,12 +92,12 @@
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.311477,
+    "KWD": 0.311779,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 53.884546,
-    "IQD": 1513.827424
+    "EGP": 53.877406,
+    "IQD": 1513.81027
   },
   "lottery": {
     "items": [
