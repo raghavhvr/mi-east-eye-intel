@@ -1,7 +1,889 @@
 {
-  "generated_at": "2026-12-25T08:41:34.735Z",
-  "count": 18526,
+  "generated_at": "2026-12-26T08:16:50.745Z",
+  "count": 18443,
   "articles": [
+    {
+      "id": "452810 at https://www.middleeasteye.net/",
+      "title": "Morning recap",
+      "summary": "<article data-history-node-id=\"452810\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-183\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/morn",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-183",
+      "timestamp": "2026-12-26T08:06:35.000Z",
+      "source": "Middle East Eye",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "452809 at https://www.middleeasteye.net/",
+      "title": "Israeli artillery attack kills two Palestinians in northern Gaza",
+      "summary": "<article data-history-node-id=\"452809\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middl",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza",
+      "timestamp": "2026-12-26T07:46:23.000Z",
+      "source": "Middle East Eye",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Palestine",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "CRITICAL",
+        "score": -2
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/26/dubai-new-years-eve-2027-guide-to-road-closures-metro-times-and-free-buses/",
+      "title": "Dubai New Year's Eve 2027: Guide to road closures, Metro times and free buses",
+      "summary": "If you are planning to celebrate New Year's Eve in Dubai, it is vital to plan ahead, as roads in parts of the city will begin to close at 4pm on December 31. Dubai Metro will run non-stop for 44 hours, while hundreds of free buses will carr",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/26/dubai-new-years-eve-2027-guide-to-road-closures-metro-times-and-free-buses/",
+      "timestamp": "2026-12-26T07:42:57.000Z",
+      "source": "The National UAE",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "UAE",
+      "section": "🌐 Expat",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "452808 at https://www.middleeasteye.net/",
+      "title": "Indonesia denies planning to buy S-400 air defence from Turkey",
+      "summary": "<article data-history-node-id=\"452808\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/indonesia-denies-planning-buy-s-400-air-defence-turkey\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeastey",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/indonesia-denies-planning-buy-s-400-air-defence-turkey",
+      "timestamp": "2026-12-26T07:41:09.000Z",
+      "source": "Middle East Eye",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "💻 Tech",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798268132",
+      "title": "At least 14 people killed in retirement home fire in southern Brazil",
+      "summary": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+      "timestamp": "2026-12-26T07:30:35.000Z",
+      "source": "Al Jazeera",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "CRITICAL",
+        "score": -2
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798269566",
+      "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+      "summary": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+      "timestamp": "2026-12-26T07:22:36.000Z",
+      "source": "Al Jazeera",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Lebanon",
+      "section": "🏛️ Politics",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "452807 at https://www.middleeasteye.net/",
+      "title": "British doctor suspended over 'not enough' Palestinian baby killing remarks",
+      "summary": "<article data-history-node-id=\"452807\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/british-doctor-suspended-over-not-enough-palestinian-baby-killing\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.m",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/british-doctor-suspended-over-not-enough-palestinian-baby-killing",
+      "timestamp": "2026-12-26T07:13:04.000Z",
+      "source": "Middle East Eye",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Palestine",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798103248",
+      "title": "What the Middle East needs in 2027",
+      "summary": "The region needs states that protect their people, not governments that prioritise their own survival.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
+      "timestamp": "2026-12-26T07:06:49.000Z",
+      "source": "Al Jazeera",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "🏛️ Politics",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "4171500",
+      "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
+      "summary": "Foreign minister warns of wider regional conflict, calls for urgent international intervention",
+      "url": "https://www.aa.com.tr/en/africa/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war-/4171500",
+      "timestamp": "2026-12-26T07:05:05.000Z",
+      "source": "Anadolu Agency",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Sudan",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "CRITICAL",
+        "score": -2
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798263149",
+      "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
+      "summary": "Wembanyama scores 41 of San Antonio's 93 points as the Jameses become first father and son to face off in NBA.",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
+      "timestamp": "2026-12-26T07:04:22.000Z",
+      "source": "Al Jazeera",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "STABLE",
+        "score": 1
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798188436",
+      "title": "Humiliation is a pillar of Zionism",
+      "summary": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+      "timestamp": "2026-12-26T07:00:34.000Z",
+      "source": "Al Jazeera",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Palestine",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798038492",
+      "title": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
+      "summary": "Manchester United face the latest monumental match in their shock Premier League relegation battle as Forest visit.",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
+      "timestamp": "2026-12-26T06:44:55.000Z",
+      "source": "Al Jazeera",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "452806 at https://www.middleeasteye.net/",
+      "title": "Araghchi says Iran not engaging in any 'serious' ceasefire talks with US",
+      "summary": "<article data-history-node-id=\"452806\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.midd",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us",
+      "timestamp": "2026-12-26T06:38:12.000Z",
+      "source": "Middle East Eye",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Iran",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798223881",
+      "title": "War and inflation define uncertain future prospects for Iranians",
+      "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+      "timestamp": "2026-12-26T06:26:45.000Z",
+      "source": "Al Jazeera",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Iran",
+      "section": "💼 Economy",
+      "sentiment": {
+        "label": "WARNING",
+        "score": -1
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798265565",
+      "title": "17 people killed in landslides and floods in Ecuador",
+      "summary": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+      "timestamp": "2026-12-26T06:13:54.000Z",
+      "source": "Al Jazeera",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "CRITICAL",
+        "score": -2
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/",
+      "title": "UAE calls on government and private sectors to immediately report cyber attacks",
+      "summary": "The UAE's Cyber Security Council has urged government and private sector organisations to promptly report cyber attacks and suspicious activity. Entities have been asked to raise their cyber alert levels amid growing concerns about potentia",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/",
+      "timestamp": "2026-12-26T06:13:39.000Z",
+      "source": "The National UAE",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "UAE",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "4171477",
+      "title": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
+      "summary": "Houthi-run broadcaster attributes strikes to Saudi Arabia, provides no information on casualties or damage",
+      "url": "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen/4171477",
+      "timestamp": "2026-12-26T06:12:10.000Z",
+      "source": "Anadolu Agency",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Saudi Arabia",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "WARNING",
+        "score": -1
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798115792",
+      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+      "summary": "The Lebanese political system could once again be in a period of transition, analysts say.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+      "timestamp": "2026-12-26T06:09:11.000Z",
+      "source": "Al Jazeera",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Lebanon",
+      "section": "🏛️ Politics",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "452805 at https://www.middleeasteye.net/",
+      "title": "Drone strikes kill three in Sudan as army says RSF attacked from Ethiopia",
+      "summary": "<article data-history-node-id=\"452805\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/drone-strikes-kill-three-sudan-army-says-rsf-attacked-ethiopia\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.midd",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-strikes-kill-three-sudan-army-says-rsf-attacked-ethiopia",
+      "timestamp": "2026-12-26T06:08:26.000Z",
+      "source": "Middle East Eye",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Sudan",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "4171471",
+      "title": "Morning Briefing: Dec. 26, 2026",
+      "summary": "Anadolu’s recap of top stories from around the globe",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-26-2026/4171471",
+      "timestamp": "2026-12-26T05:54:53.000Z",
+      "source": "Anadolu Agency",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1798261500",
+      "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+      "summary": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+      "timestamp": "2026-12-26T05:47:52.000Z",
+      "source": "Al Jazeera",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "💻 Tech",
+      "sentiment": {
+        "label": "POSITIVE",
+        "score": 2
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "452804 at https://www.middleeasteye.net/",
+      "title": "Two tankers hit naval mines in western part of Hormuz, IRGC says",
+      "summary": "<article data-history-node-id=\"452804\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeas",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says",
+      "timestamp": "2026-12-26T05:19:08.000Z",
+      "source": "Middle East Eye",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Iran",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "452803 at https://www.middleeasteye.net/",
+      "title": "Israeli defence minister seeks probe into Netanyahu's last-minute Iran attack order",
+      "summary": "<article data-history-node-id=\"452803\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-minister-seeks-probe-netanyahus-last-minute-iran-attack\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https:/",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-minister-seeks-probe-netanyahus-last-minute-iran-attack",
+      "timestamp": "2026-12-26T05:04:54.000Z",
+      "source": "Middle East Eye",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Israel",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "CRITICAL",
+        "score": -2
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "hn-51057430",
+      "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+      "summary": "3 pts · 0 comments",
+      "url": "https://github.com/frizzoot/Scuro",
+      "timestamp": "2026-12-26T04:32:09.000Z",
+      "source": "Hacker News",
+      "sourceType": "HN",
+      "tag": "TECH",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 3,
+      "comments": 0
+    },
+    {
+      "id": "452802 at https://www.middleeasteye.net/",
+      "title": "'Your vote showed you are repulsed by Zionists': IRGC Christmas message to Americans",
+      "summary": "<article data-history-node-id=\"452802\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/your-vote-showed-you-are-repulsed-zionists-irgc-christmas-message\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.m",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/your-vote-showed-you-are-repulsed-zionists-irgc-christmas-message",
+      "timestamp": "2026-12-26T04:30:47.000Z",
+      "source": "Middle East Eye",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Iran",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
+      "title": "From nuclear power to drones and space: Emiratis test limits of AI in governance",
+      "summary": "Strict guidelines must be in place on the implementation of artificial intelligence, says a high-ranking official from the Emirates Nuclear Energy Company. Yaser Alshehhi, chief information officer at ENEC, is among the Emiratis taking part",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
+      "timestamp": "2026-12-26T04:22:37.000Z",
+      "source": "The National UAE",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "UAE",
+      "section": "💻 Tech",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/",
+      "title": "How an Abu Dhabi-backed energy project is set to transform life in a corner of Argentina",
+      "summary": "Like any optimist, Claudio Barbieri thinks a lot about the future. From his house by the sea in Punta Colorada, a remote corner of Argentine Patagonia, he watches the transformation of a landscape he has known for four decades. Seven or eig",
+      "url": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/",
+      "timestamp": "2026-12-26T04:00:00.000Z",
+      "source": "The National UAE",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "UAE",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "452801 at https://www.middleeasteye.net/",
+      "title": "Pope calls for end to 'darkness of humanity', prays for Gaza, Sudan, Ukraine",
+      "summary": "<article data-history-node-id=\"452801\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/pope-calls-end-darkness-humanity-prays-gaza-sudan-ukraine\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeas",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pope-calls-end-darkness-humanity-prays-gaza-sudan-ukraine",
+      "timestamp": "2026-12-26T03:51:16.000Z",
+      "source": "Middle East Eye",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Palestine",
+      "section": "💻 Tech",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.thenationalnews.com/arts-culture/2026/12/26/most-anticipated-films-of-2027/",
+      "title": "Most anticipated films of 2027, from Shrek 5 to Avengers: Secret Wars",
+      "summary": "Some of Hollywood's most recognisable characters will return to the big screen in 2027. Shrek, John Rambo and Rick O'Connell from The Mummy are making comebacks, while new Avengers and Superman films are set to shape the future of superhero",
+      "url": "https://www.thenationalnews.com/arts-culture/2026/12/26/most-anticipated-films-of-2027/",
+      "timestamp": "2026-12-26T02:38:00.000Z",
+      "source": "The National UAE",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "hn-51056489",
+      "title": "Israel in Toynbee's Middle East",
+      "summary": "3 pts · 1 comments",
+      "url": "https://sapirjournal.org/being-alone/2026/israel-in-toynbees-middle-east/",
+      "timestamp": "2026-12-26T02:17:11.000Z",
+      "source": "Hacker News",
+      "sourceType": "HN",
+      "tag": "TECH",
+      "country": "Israel",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 3,
+      "comments": 1
+    },
+    {
+      "id": "https://www.thenationalnews.com/sport/cricket/2026/12/26/cricket-in-2026-sandpapergate-returns-india-triumph-despite-infighting-south-africa-and-england-rise/",
+      "title": "Cricket in 2026: Sandpapergate returns, India triumph despite infighting, South Africa and England rise",
+      "summary": "It has been an eventful year in 2026, with cricket welcoming some new stars, creating new memories and writing new stories ... plus one old one. Here's a look back at the year that was. Old wounds reopen Cricket fans got to witness somethin",
+      "url": "https://www.thenationalnews.com/sport/cricket/2026/12/26/cricket-in-2026-sandpapergate-returns-india-triumph-despite-infighting-south-africa-and-england-rise/",
+      "timestamp": "2026-12-26T02:00:01.000Z",
+      "source": "The National UAE",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "STABLE",
+        "score": 1
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "4171438",
+      "title": "Russia-Ukraine Christmas ceasefire expires",
+      "summary": "Neither side reports major long-range strikes deep inside its territory during 48-hour truce, first of 3 holiday ceasefires",
+      "url": "https://www.aa.com.tr/en/world/russia-ukraine-christmas-ceasefire-expires/4171438",
+      "timestamp": "2026-12-25T21:12:45.000Z",
+      "source": "Anadolu Agency",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "4171420",
+      "title": "Russian military aircraft suspected of violating Finnish airspace: Defense Ministry",
+      "summary": "Finland taking suspected airspace violation seriously, investigation launched immediately, says Defense Minister Antti Hakkanen",
+      "url": "https://www.aa.com.tr/en/world/russian-military-aircraft-suspected-of-violating-finnish-airspace-defense-ministry/4171420",
+      "timestamp": "2026-12-25T21:00:31.000Z",
+      "source": "Anadolu Agency",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "🏛️ Politics",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "hn-51052631",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD",
+      "summary": "1 pts · 0 comments",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "timestamp": "2026-12-25T18:57:37.000Z",
+      "source": "Hacker News",
+      "sourceType": "HN",
+      "tag": "TECH",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 1,
+      "comments": 0
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
+      "title": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
+      "summary": "The Kataib Hezbollah militant group in Iraq has claimed responsibility for an attack on Thursday on a US base in Kuwait . In a statement, the Iran-backed group said the attack was a response to US \"aggression\" in Iraq. US Central Command, w",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
+      "timestamp": "2026-12-25T18:00:15.000Z",
+      "source": "The National UAE",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Kuwait",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "CRITICAL",
+        "score": -2
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "hn-51051509",
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "summary": "58 pts · 51 comments",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "timestamp": "2026-12-25T17:15:56.000Z",
+      "source": "Hacker News",
+      "sourceType": "HN",
+      "tag": "TECH",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 58,
+      "comments": 51
+    },
+    {
+      "id": "https://www.thenationalnews.com/opinion/cartoon/2026/12/26/russia-ukraine-truce-holidays/",
+      "title": "Cartoon for December 26, 2025",
+      "summary": "",
+      "url": "https://www.thenationalnews.com/opinion/cartoon/2026/12/26/russia-ukraine-truce-holidays/",
+      "timestamp": "2026-12-25T16:50:49.000Z",
+      "source": "The National UAE",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/2026/12/25/pictures-of-the-week-from-hezbollah-supporters-protesting-in-beirut-to-a-spacex-launch-in-texas/",
+      "title": "Pictures of the week: From Hezbollah supporters protesting in Beirut to a SpaceX launch in Texas",
+      "summary": "",
+      "url": "https://www.thenationalnews.com/news/2026/12/25/pictures-of-the-week-from-hezbollah-supporters-protesting-in-beirut-to-a-spacex-launch-in-texas/",
+      "timestamp": "2026-12-25T16:47:00.000Z",
+      "source": "The National UAE",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Lebanon",
+      "section": "Other",
+      "sentiment": {
+        "label": "STABLE",
+        "score": 1
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "https://www.thenationalnews.com/business/money/2026/12/25/uae-firms-shouldnt-be-paying-staff-based-on-nationality-recruiters-stress/",
+      "title": "UAE firms shouldn't be paying staff based on nationality, recruiters stress",
+      "summary": "Nationality can affect a worker's salary in the UAE, despite the practice running counter to the country's labour law , according to recruitment and HR experts who spoke to The National . \"The UAE Labour Law prohibits discrimination on the ",
+      "url": "https://www.thenationalnews.com/business/money/2026/12/25/uae-firms-shouldnt-be-paying-staff-based-on-nationality-recruiters-stress/",
+      "timestamp": "2026-12-25T16:47:00.000Z",
+      "source": "The National UAE",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "UAE",
+      "section": "💼 Economy",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "hn-51051134",
+      "title": "Show HN: Coding with local model on 16GB MacBook (Qwen4 in VisualJJ)",
+      "summary": "2 pts · 0 comments",
+      "url": "https://news.ycombinator.com/item?id=51051134",
+      "timestamp": "2026-12-25T16:37:16.000Z",
+      "source": "Hacker News",
+      "sourceType": "HN",
+      "tag": "TECH",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 2,
+      "comments": 0
+    },
+    {
+      "id": "4171135",
+      "title": "REPORT - Is Netanyahu closer to ICC arrest after leaving office?",
+      "summary": "Al-Haq director Shawan Jabarin says Netanyahu’s departure from power does not change his legal status before International Criminal Court",
+      "url": "https://www.aa.com.tr/en/politics/report-is-netanyahu-closer-to-icc-arrest-after-leaving-office/4171135",
+      "timestamp": "2026-12-25T14:34:02.000Z",
+      "source": "Anadolu Agency",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "WARNING",
+        "score": -1
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "hn-51049824",
+      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+      "summary": "34 pts · 0 comments",
+      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+      "timestamp": "2026-12-25T14:17:42.000Z",
+      "source": "Hacker News",
+      "sourceType": "HN",
+      "tag": "TECH",
+      "country": "Regional",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 34,
+      "comments": 0
+    },
+    {
+      "id": "4171062",
+      "title": "Pope Leo XIV denounces wars, injustice, disregard for human dignity",
+      "summary": "Pontiff calls for human-centered technological and scientific progress during Christmas Mass at Vatican",
+      "url": "https://www.aa.com.tr/en/world/pope-leo-xiv-denounces-wars-injustice-disregard-for-human-dignity/4171062",
+      "timestamp": "2026-12-25T13:31:03.000Z",
+      "source": "Anadolu Agency",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "🚨 Crisis",
+      "sentiment": {
+        "label": "STABLE",
+        "score": 1
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "4170995",
+      "title": "China may leverage rare earth, chip dominance against US restrictions: Experts",
+      "summary": "China’s near-total dominance in global gallium production and 69% share of rare earth output could allow Beijing to exert gradual pressure on firms complying with US export curbs, experts say",
+      "url": "https://www.aa.com.tr/en/economy/china-may-leverage-rare-earth-chip-dominance-against-us-restrictions-experts/4170995",
+      "timestamp": "2026-12-25T12:44:41.000Z",
+      "source": "Anadolu Agency",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "💻 Tech",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "hn-51048820",
+      "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+      "summary": "4 pts · 0 comments",
+      "url": "https://github.com/syrax90/mobaide",
+      "timestamp": "2026-12-25T12:30:32.000Z",
+      "source": "Hacker News",
+      "sourceType": "HN",
+      "tag": "TECH",
+      "country": "Regional",
+      "section": "💻 Tech",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 4,
+      "comments": 0
+    },
+    {
+      "id": "4170967",
+      "title": "Kaspersky launches free cybersecurity risk heat map for firms",
+      "summary": "Online questionnaire helps identify potential vulnerabilities, generates downloadable report with recommendations",
+      "url": "https://www.aa.com.tr/en/science-technology/kaspersky-launches-free-cybersecurity-risk-heat-map-for-firms/4170967",
+      "timestamp": "2026-12-25T12:14:04.000Z",
+      "source": "Anadolu Agency",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "💻 Tech",
+      "sentiment": {
+        "label": "WARNING",
+        "score": -1
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "4170937",
+      "title": "Power outage disrupts 3 major subway lines in New York City",
+      "summary": "More than a dozen subway stations across Manhattan affected by power outage",
+      "url": "https://www.aa.com.tr/en/world/power-outage-disrupts-3-major-subway-lines-in-new-york-city/4170937",
+      "timestamp": "2026-12-25T11:44:06.000Z",
+      "source": "Anadolu Agency",
+      "sourceType": "RSS",
+      "tag": "NEWS",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 0,
+      "comments": 0
+    },
+    {
+      "id": "hn-51048500",
+      "title": "Oil prices to fall in 2027 as Middle East exports return",
+      "summary": "28 pts · 11 comments",
+      "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294",
+      "timestamp": "2026-12-25T11:42:05.000Z",
+      "source": "Hacker News",
+      "sourceType": "HN",
+      "tag": "TECH",
+      "country": "Regional",
+      "section": "💼 Economy",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 28,
+      "comments": 11
+    },
+    {
+      "id": "hn-51047992",
+      "title": "Code is now cheap, but our ideas are not, save them with your code",
+      "summary": "4 pts · 2 comments",
+      "url": "https://news.ycombinator.com/item?id=51047992",
+      "timestamp": "2026-12-25T10:15:06.000Z",
+      "source": "Hacker News",
+      "sourceType": "HN",
+      "tag": "TECH",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 4,
+      "comments": 2
+    },
     {
       "id": "4170754",
       "title": "Iran says 2 oil tankers exploded after hitting naval mines near Hormuz",
@@ -779,7 +1661,7 @@
     {
       "id": "hn-51039976",
       "title": "Show HN: Stylus – agentic vector graphics editor",
-      "summary": "1 pts · 0 comments",
+      "summary": "2 pts · 0 comments",
       "url": "https://stylus.dev/",
       "timestamp": "2026-12-24T16:58:31.000Z",
       "source": "Hacker News",
@@ -791,13 +1673,13 @@
         "label": "NEUTRAL",
         "score": 0
       },
-      "score": 1,
+      "score": 2,
       "comments": 0
     },
     {
       "id": "hn-51039562",
       "title": "Show HN: Most Obsidian second brains are just notebooks. I tried to fix mine",
-      "summary": "5 pts · 0 comments",
+      "summary": "7 pts · 2 comments",
       "url": "https://github.com/A79-ai/ampup-memory-obsidian",
       "timestamp": "2026-12-24T16:26:45.000Z",
       "source": "Hacker News",
@@ -809,8 +1691,8 @@
         "label": "NEUTRAL",
         "score": 0
       },
-      "score": 5,
-      "comments": 0
+      "score": 7,
+      "comments": 2
     },
     {
       "id": "hn-51039415",
@@ -833,7 +1715,7 @@
     {
       "id": "hn-51039208",
       "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "summary": "129 pts · 126 comments",
+      "summary": "134 pts · 130 comments",
       "url": "https://news.ycombinator.com/item?id=51039208",
       "timestamp": "2026-12-24T15:58:39.000Z",
       "source": "Hacker News",
@@ -845,8 +1727,26 @@
         "label": "NEUTRAL",
         "score": 0
       },
-      "score": 129,
-      "comments": 126
+      "score": 134,
+      "comments": 130
+    },
+    {
+      "id": "hn-51038159",
+      "title": "Show HN: DocTwill – Let agents read old Office, CAD and .xlsm files",
+      "summary": "2 pts · 0 comments",
+      "url": "https://www.doctwill.com/",
+      "timestamp": "2026-12-24T14:33:27.000Z",
+      "source": "Hacker News",
+      "sourceType": "HN",
+      "tag": "TECH",
+      "country": "Regional",
+      "section": "Other",
+      "sentiment": {
+        "label": "NEUTRAL",
+        "score": 0
+      },
+      "score": 2,
+      "comments": 0
     },
     {
       "id": "https://www.thenationalnews.com/news/mena/2026/12/24/iraq-and-turkey-put-final-touches-to-17bn-development-road-plan/",
@@ -331075,2400 +331975,6 @@
       },
       "score": 1,
       "comments": 4
-    },
-    {
-      "id": "reddit-1wrefms",
-      "title": "Inquiry regarding Visiting Visa",
-      "summary": "So my wife has been registered under my Kuwait Visa Portal and have been visiting Kuwait with Visit Visas. I will be travelling soon and want to issue her Visa when I will be out of the country, so we can travel back tog",
-      "url": "https://reddit.com/r/Kuwait/comments/1wrefms/inquiry_regarding_visiting_visa/",
-      "timestamp": "2026-09-27T08:03:33.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "🌐 Expat",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 2,
-      "comments": 11
-    },
-    {
-      "id": "reddit-1wre9aa",
-      "title": "Gym Bro’s - what’s your lean talabat lunch order?",
-      "summary": "Getting a bit fluffy and need to tighten up those macros. 😅",
-      "url": "https://reddit.com/r/qatar/comments/1wre9aa/gym_bros_whats_your_lean_talabat_lunch_order/",
-      "timestamp": "2026-09-27T07:52:52.000Z",
-      "source": "r/qatar",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Qatar",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 8,
-      "comments": 14
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmvgyyw2jeego#1",
-      "title": "Iranian minister says only negotiation can end conflict after Trump rejects Hormuz deal",
-      "summary": "The foreign minister says Tehran is waiting for an official rejection of a deal, despite the US President's comments.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvgyyw2jeego?at_medium=RSS&amp;at_campaign=rss",
-      "timestamp": "2026-09-27T07:44:11.000Z",
-      "source": "BBC Middle East",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Iran",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmvgyyw2jeego#0",
-      "title": "Iranian minister says only negotiation can end conflict after Trump rejects Hormuz deal",
-      "summary": "The foreign minister says Tehran is waiting for an official rejection of a deal, despite the US President's comments.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvgyyw2jeego?at_medium=RSS&amp;at_campaign=rss",
-      "timestamp": "2026-09-27T07:44:11.000Z",
-      "source": "BBC Middle East",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Iran",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1790491034",
-      "title": "Kylian Mbappe’s knee injury to keep him out for two weeks",
-      "summary": "Mbappe suffered a hyperextension of his left knee against Turkiye but will be fit to face Barcelona in El Clasico.",
-      "url": "https://www.aljazeera.com/sports/2026/9/27/kylian-mbappes-knee-injury-to-keep-him-out-for-two-weeks?traffic_source=rss",
-      "timestamp": "2026-09-27T07:32:20.000Z",
-      "source": "Al Jazeera",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1790413515",
-      "title": "Norway vs Portugal: UEFA Nations League – Ronaldo, Haaland, teams, form",
-      "summary": "Norway host two-time UEFA Nations League winners Portugal in Oslo in the second match of the league phase.",
-      "url": "https://www.aljazeera.com/sports/2026/9/27/norway-portugal-uefa-nations-league-ronaldo-haaland-team-news?traffic_source=rss",
-      "timestamp": "2026-09-27T07:23:33.000Z",
-      "source": "Al Jazeera",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "hn-49864205",
-      "title": "Show HN: Ppgrid – Rasterising points in minutes, not hours",
-      "summary": "3 pts · 0 comments",
-      "url": "https://mrzk.io/posts/ppgrid-fast-continentscale-raster-interpolation/",
-      "timestamp": "2026-09-27T07:22:03.000Z",
-      "source": "Hacker News",
-      "sourceType": "HN",
-      "tag": "TECH",
-      "country": "Regional",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 3,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wrdr3z",
-      "title": "Move to Aus from Cad",
-      "summary": "Hi everyone! We are currently living in Canada and planning to move in Australia. We have this family friend who keeps talking about how good Australia is, specially in terms of wage. Their minimum wage was $26. And they",
-      "url": "https://reddit.com/r/expats/comments/1wrdr3z/move_to_aus_from_cad/",
-      "timestamp": "2026-09-27T07:22:00.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 11
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1790483392",
-      "title": "Australia summons OpenAI and Anthropic CEOs to appear at AI inquiry",
-      "summary": "Call to face Senate inquiry follows security breach of Australia's Medicare portal by rogue OpenAI bot in June.",
-      "url": "https://www.aljazeera.com/news/2026/9/27/australia-summons-openai-and-anthropic-ceos-to-appear-at-ai-inquiry?traffic_source=rss",
-      "timestamp": "2026-09-27T07:08:28.000Z",
-      "source": "Al Jazeera",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wrdgor",
-      "title": "A small request to supermarket customers in Kuwait",
-      "summary": "&#x200B; Many people may not know this, but in almost all supermarkets in Kuwait, including cooperative societies (co-ops), trolley boys do not receive a regular salary and depend mainly on tips from customers for their ",
-      "url": "https://reddit.com/r/Kuwait/comments/1wrdgor/a_small_request_to_supermarket_customers_in_kuwait/",
-      "timestamp": "2026-09-27T07:04:56.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 98,
-      "comments": 65
-    },
-    {
-      "id": "reddit-1wrdgkt",
-      "title": "Meme Final Destination: They need to improve safety standards for open back cargo trucks",
-      "summary": "↑12 · 💬2",
-      "url": "https://reddit.com/r/Kuwait/comments/1wrdgkt/meme_final_destination_they_need_to_improve/",
-      "timestamp": "2026-09-27T07:04:45.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "Other",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 12,
-      "comments": 2
-    },
-    {
-      "id": "4070536",
-      "title": "Netanyahu’s UN broadside draws sharp backlash",
-      "summary": "Officials, political figures and Israeli voices push back on Netanyahu’s attacks and defense of Gaza war",
-      "url": "https://www.aa.com.tr/en/world/netanyahu-s-un-broadside-draws-sharp-backlash/4070536",
-      "timestamp": "2026-09-27T07:00:08.000Z",
-      "source": "Anadolu Agency",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Palestine",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "WARNING",
-        "score": -1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "448395 at https://www.middleeasteye.net/",
-      "title": "Three Palestinians injured in Israeli drone attacks on Gaza",
-      "summary": "<article data-history-node-id=\"448395\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/three-palestinians-injured-israeli-drone-attacks-gaza\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeasteye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-palestinians-injured-israeli-drone-attacks-gaza",
-      "timestamp": "2026-09-27T06:53:44.000Z",
-      "source": "Middle East Eye",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Palestine",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1790487125",
-      "title": "Northern Ireland court allows Orange Order march through Catholic area",
-      "summary": "Crowd gathers on Garvaghy Road early on Sunday morning to protest against the ruling allowing the march.",
-      "url": "https://www.aljazeera.com/news/2026/9/27/northern-ireland-court-allows-orange-order-march-through-catholic-area?traffic_source=rss",
-      "timestamp": "2026-09-27T06:53:31.000Z",
-      "source": "Al Jazeera",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/sep/27/melbourne-man-disappearance-south-american-hiking-trail-search-peru",
-      "title": "Melbourne man’s mysterious disappearance on popular Peru hiking trail prompts widespread search",
-      "summary": "<p>Loved ones describe Jordan Yap, 30, as an experienced hiker who set out for a 10-day solo trek Peru before falling silent</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>,",
-      "url": "https://www.theguardian.com/world/2026/sep/27/melbourne-man-disappearance-south-american-hiking-trail-search-peru",
-      "timestamp": "2026-09-27T06:45:54.000Z",
-      "source": "The Guardian",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Jordan",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "448394 at https://www.middleeasteye.net/",
-      "title": "Iraq seeks US exemption from sanctions on Iranian airlines",
-      "summary": "<article data-history-node-id=\"448394\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/iraq-seeks-us-exemption-sanctions-iranian-airlines\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeasteye.ne",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-seeks-us-exemption-sanctions-iranian-airlines",
-      "timestamp": "2026-09-27T06:37:44.000Z",
-      "source": "Middle East Eye",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Iraq",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/09/27/president-sheikh-mohamed-holds-talks-with-senior-uzbek-official-in-abu-dhabi/",
-      "title": "President Sheikh Mohamed holds talks with senior Uzbek official in Abu Dhabi",
-      "summary": "President Sheikh Mohamed held talks in Abu Dhabi with Saida Mirziyoyeva, Head of the Administration of the President of Uzbekistan, aimed at further advancing ties between the nations. Sheikh Mohamed and Ms Mirziyoyeva explored ways to expa",
-      "url": "https://www.thenationalnews.com/news/uae/2026/09/27/president-sheikh-mohamed-holds-talks-with-senior-uzbek-official-in-abu-dhabi/",
-      "timestamp": "2026-09-27T06:30:36.000Z",
-      "source": "The National UAE",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "UAE",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "448393 at https://www.middleeasteye.net/",
-      "title": "Morning recap",
-      "summary": "<article data-history-node-id=\"448393\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-169\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/morn",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-169",
-      "timestamp": "2026-09-27T06:24:41.000Z",
-      "source": "Middle East Eye",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wrcrfx",
-      "title": "Off-Road Car Accessories Shops in Muscat?",
-      "summary": "Hi everyone, hope you're all doing well. I have a Pajero, and was wondering where to buy roof racks (the kind that can fit a roof tent) and other off-roading/camping accessories, like top lights, car fridges, etc. I went",
-      "url": "https://reddit.com/r/Oman/comments/1wrcrfx/offroad_car_accessories_shops_in_muscat/",
-      "timestamp": "2026-09-27T06:24:06.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "Other",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 2,
-      "comments": 1
-    },
-    {
-      "id": "448392 at https://www.middleeasteye.net/",
-      "title": "Palestinian girl wounded in Israeli fire at Jerusalem checkpoint",
-      "summary": "<article data-history-node-id=\"448392\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-girl-wounded-israeli-fire-jerusalem-checkpoint\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleea",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-girl-wounded-israeli-fire-jerusalem-checkpoint",
-      "timestamp": "2026-09-27T05:55:54.000Z",
-      "source": "Middle East Eye",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Palestine",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "CRITICAL",
-        "score": -2
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wrc8x3",
-      "title": "Mulkiya Renewal",
-      "summary": "I have to take my vehicle in for inspection for Mulkiya renewal. Just want to know how many years old tyres do they aceept and let you pass? Does the brand and quality of tyre matter? Because I do use the vehicle much so",
-      "url": "https://reddit.com/r/Oman/comments/1wrc8x3/mulkiya_renewal/",
-      "timestamp": "2026-09-27T05:54:31.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 2,
-      "comments": 4
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/09/27/abu-dhabi-institute-brings-uaes-disease-prevention-and-ai-expertise-to-new-york/",
-      "title": "Abu Dhabi institute brings UAE’s disease prevention and AI expertise to New York",
-      "summary": "An Abu Dhabi-based global health institute is taking the UAE’s disease-elimination expertise to the international stage, as it seeks to help other countries adapt to the rapid development of artificial intelligence. Dr Farida Al Hosani, chi",
-      "url": "https://www.thenationalnews.com/news/mena/2026/09/27/abu-dhabi-institute-brings-uaes-disease-prevention-and-ai-expertise-to-new-york/",
-      "timestamp": "2026-09-27T05:54:27.000Z",
-      "source": "The National UAE",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "UAE",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1790487555",
-      "title": "At least 27 people killed in two shootings in South African townships",
-      "summary": "Incidents in Wedela southwest of ​Johannesburg and Lwandle near Cape Town come days after Durban mass shooting.",
-      "url": "https://www.aljazeera.com/news/2026/9/27/several-killed-in-south-africa-shooting?traffic_source=rss",
-      "timestamp": "2026-09-27T05:48:47.000Z",
-      "source": "Al Jazeera",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "WARNING",
-        "score": -1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "448391 at https://www.middleeasteye.net/",
-      "title": "Smotrich calls for doing in West Bank 'what we did in Gaza'",
-      "summary": "<article data-history-node-id=\"448391\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/smotrich-calls-doing-west-bank-what-we-did-gaza\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeasteye.net/l",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/smotrich-calls-doing-west-bank-what-we-did-gaza",
-      "timestamp": "2026-09-27T05:37:59.000Z",
-      "source": "Middle East Eye",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Palestine",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.thenationalnews.com/sport/football/2026/09/27/saudi-arabia-reach-gulf-cup-semi-finals-as-iraq-leave-it-late-against-kuwait/",
-      "title": "Saudi Arabia reach Gulf Cup semi-finals as Iraq leave it late against Kuwait",
-      "summary": "Saudi Arabia secured their spot in the semi-finals of the Gulf Cup with a game to spare following a comprehensive victory over Oman in Jeddah. Feras Al Buraikan scored twice for Saudi Arabia, with Hassan Kadesh also on target as the hosts r",
-      "url": "https://www.thenationalnews.com/sport/football/2026/09/27/saudi-arabia-reach-gulf-cup-semi-finals-as-iraq-leave-it-late-against-kuwait/",
-      "timestamp": "2026-09-27T05:11:31.000Z",
-      "source": "The National UAE",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Saudi Arabia",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1790479058",
-      "title": "Huge crowds cheer Pope Leo as he leads open-air Mass in Paris",
-      "summary": "Pope Leo XIV drew around 800,000 people to central Paris for an open-air Mass at Place de la Concorde",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/9/27/huge-crowds-cheer-pope-leo-as-he-leads-open-air-mass-in-paris?traffic_source=rss",
-      "timestamp": "2026-09-27T05:09:01.000Z",
-      "source": "Al Jazeera",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1790474524",
-      "title": "Ethiopia’s army promises restraint amid fears of new civil war",
-      "summary": "Army chief accuses Eritrea of funding and supporting armed groups to weaken Ethiopia.",
-      "url": "https://www.aljazeera.com/news/2026/9/27/ethiopias-army-promises-restraint-amid-fears-of-new-civil-war?traffic_source=rss",
-      "timestamp": "2026-09-27T04:59:50.000Z",
-      "source": "Al Jazeera",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "WARNING",
-        "score": -1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/09/27/uae-prepares-10-million-meals-for-gaza-in-tribute-to-sheikh-ahmed-bin-rashid/",
-      "title": "UAE prepares 10 million meals for Gaza in tribute to Sheikh Ahmed bin Rashid",
-      "summary": "More than 10 million meals were prepared for Gaza at a Dubai community event on Saturday, honouring the late Sheikh Ahmed bin Rashid's legacy of giving. The Mohammed bin Rashid Al Maktoum Global Initiatives (MBRGI) organised the Ahmed Bin R",
-      "url": "https://www.thenationalnews.com/news/uae/2026/09/27/uae-prepares-10-million-meals-for-gaza-in-tribute-to-sheikh-ahmed-bin-rashid/",
-      "timestamp": "2026-09-27T04:56:15.000Z",
-      "source": "The National UAE",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "UAE",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "448390 at https://www.middleeasteye.net/",
-      "title": "Azeez Al-Shaair forced to remove name of slain Palestinian girl from eyeblack",
-      "summary": "<article data-history-node-id=\"448390\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/azeez-al-shaair-forced-remove-name-slain-palestinian-girl-eyeblack\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/azeez-al-shaair-forced-remove-name-slain-palestinian-girl-eyeblack",
-      "timestamp": "2026-09-27T04:55:46.000Z",
-      "source": "Middle East Eye",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Palestine",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/09/27/uae-weather-alert-issued-over-fog-expected-to-persist-for-days/",
-      "title": "UAE weather alert issued over fog expected to persist for days",
-      "summary": "Authorities issued a weather warning after dense fog engulfed parts of Abu Dhabi on Sunday morning - with more challenging conditions expected during morning commutes next week. Abu Dhabi Police reduced speed limits to 80kph on key roads in",
-      "url": "https://www.thenationalnews.com/news/uae/2026/09/27/uae-weather-alert-issued-over-fog-expected-to-persist-for-days/",
-      "timestamp": "2026-09-27T04:48:35.000Z",
-      "source": "The National UAE",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "UAE",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "WARNING",
-        "score": -1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wrb2fp",
-      "title": "QNB mobile number update",
-      "summary": "**Hi , I went to a QNB branch to fix my registered mobile number. Support told me to wait for a final confirmation SMS before registering on the app, but it's been almost 24 hours.**   **How long does QNB usually take to",
-      "url": "https://reddit.com/r/qatar/comments/1wrb2fp/qnb_mobile_number_update/",
-      "timestamp": "2026-09-27T04:47:48.000Z",
-      "source": "r/qatar",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Qatar",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 2,
-      "comments": 1
-    },
-    {
-      "id": "4070492",
-      "title": "Morning Briefing Sept. 27, 2026",
-      "summary": "Anadolu’s recap of top stories from around the globe",
-      "url": "https://www.aa.com.tr/en/world/morning-briefing-sept-27-2026/4070492",
-      "timestamp": "2026-09-27T04:31:34.000Z",
-      "source": "Anadolu Agency",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "448389 at https://www.middleeasteye.net/",
-      "title": "Riyadh schools to operate remotely for week, AFP reports",
-      "summary": "<article data-history-node-id=\"448389\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/parents-told-riyadh-schools-operate-remotely-week-afp-reports\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middl",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/parents-told-riyadh-schools-operate-remotely-week-afp-reports",
-      "timestamp": "2026-09-27T04:31:12.000Z",
-      "source": "Middle East Eye",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Saudi Arabia",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.thenationalnews.com/sport/football/2026/09/27/tuchel-slams-englands-terrible-start-as-spain-edge-uefa-nations-league-thriller/",
-      "title": "Tuchel slams England's 'terrible start' as Spain edge Uefa Nations League thriller",
-      "summary": "Spain's Mikel Oyarzabal struck the decisive goal as the world champions punished two costly England mistakes to claim a thrilling 3-2 victory at Wembley in the standout fixture of the opening round of the Uefa Nations League. Less than 10 w",
-      "url": "https://www.thenationalnews.com/sport/football/2026/09/27/tuchel-slams-englands-terrible-start-as-spain-edge-uefa-nations-league-thriller/",
-      "timestamp": "2026-09-27T04:28:16.000Z",
-      "source": "The National UAE",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.thenationalnews.com/sport/cricket/2026/09/27/india-and-pakistan-begin-t20-medal-hunt-at-asian-games-2026/",
-      "title": "India and Pakistan begin T20 medal hunt at Asian Games 2026",
-      "summary": "The Asian Games is about to receive a substantial boost in viewership as South Asian cricket heavyweights India, Pakistan, Bangladesh and Sri Lanka enter the men's T20 leg of the continental competition. The four teams have received entry d",
-      "url": "https://www.thenationalnews.com/sport/cricket/2026/09/27/india-and-pakistan-begin-t20-medal-hunt-at-asian-games-2026/",
-      "timestamp": "2026-09-27T04:06:41.000Z",
-      "source": "The National UAE",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "Other",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.thenationalnews.com/business/2026/09/27/uae-still-magnet-for-ultra-wealthy-undeterred-by-war-chaos/",
-      "title": "UAE still magnet for ultra-wealthy undeterred by disruption",
-      "summary": "Old money is staying put and the flow of new wealth to the UAE has not stopped, despite naysayers arguing otherwise, citing war-driven risks and uncertainties. The Emirates' appeal to the ultra-wealthy remains firm as the benefits, beyond j",
-      "url": "https://www.thenationalnews.com/business/2026/09/27/uae-still-magnet-for-ultra-wealthy-undeterred-by-war-chaos/",
-      "timestamp": "2026-09-27T04:00:00.000Z",
-      "source": "The National UAE",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "UAE",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "WARNING",
-        "score": -1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wra5tl",
-      "title": "Any runner down to support a beginner?",
-      "summary": "Hii! Does anyone here run and willing to help a beginner start out? Or knows of a beginner run club?? Im fairly active but can’t run at all. It’s intimidating to practice alone especially when everyone in shaheed, etc. a",
-      "url": "https://reddit.com/r/Kuwait/comments/1wra5tl/any_runner_down_to_support_a_beginner/",
-      "timestamp": "2026-09-27T03:58:45.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "POSITIVE",
-        "score": 2
-      },
-      "score": 1,
-      "comments": 3
-    },
-    {
-      "id": "448388 at https://www.middleeasteye.net/",
-      "title": "US ships in Indian Ocean will be hit if another war breaks out, IRGC says",
-      "summary": "<article data-history-node-id=\"448388\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/us-ships-indian-ocean-will-be-hit-if-another-war-breaks-out-irgc-says\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://w",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-ships-indian-ocean-will-be-hit-if-another-war-breaks-out-irgc-says",
-      "timestamp": "2026-09-27T03:56:35.000Z",
-      "source": "Middle East Eye",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Iran",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "CRITICAL",
-        "score": -2
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wra21w",
-      "title": "(Mukāfa’at Nihāyat al-Khidma",
-      "summary": "I have worked at a restaurant in Kuwait for 4.6 years, and I have a Labour Court case regarding مكافأة نهاية الخدمة. Am I entitled to receive مكافأة نهاية الخدمة after working for 4.6 years? Can I get it through the Labo",
-      "url": "https://reddit.com/r/Kuwait/comments/1wra21w/mukāfaat_nihāyat_alkhidma/",
-      "timestamp": "2026-09-27T03:53:05.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "🌐 Expat",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 2,
-      "comments": 2
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1790422878",
-      "title": "Detained Tunisian flotilla activists: Worsening health amid family anguish",
-      "summary": "As activists’ health deteriorates, families describe the toll of separation, hunger strikes and uncertainty.",
-      "url": "https://www.aljazeera.com/news/2026/9/27/detained-tunisian-flotilla-activists-worsening-health-amid-family-anguish?traffic_source=rss",
-      "timestamp": "2026-09-27T03:51:46.000Z",
-      "source": "Al Jazeera",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Tunisia",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "WARNING",
-        "score": -1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1790469430",
-      "title": "German, Russian foreign ministers hold rare talks amid rising tensions",
-      "summary": "Russia's Lavrov dismisses Wadephul's call to abandon 'dangerous path of escalation' with Europe.",
-      "url": "https://www.aljazeera.com/news/2026/9/27/german-russian-foreign-ministers-hold-rare-talks-amid-rising-tensions?traffic_source=rss",
-      "timestamp": "2026-09-27T03:36:19.000Z",
-      "source": "Al Jazeera",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1790478265",
-      "title": "Bangkok declared disaster zone after heavy rains submerge roads",
-      "summary": "Bangkok has officially been declared a disaster zone after relentless rains triggered widespread flooding.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/9/27/bangkok-declared-disaster-zone-after-heavy-rains-submerge-roads?traffic_source=rss",
-      "timestamp": "2026-09-27T03:33:13.000Z",
-      "source": "Al Jazeera",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "448387 at https://www.middleeasteye.net/",
-      "title": "Settlers set fire to two vehicles in West Bank villages",
-      "summary": "<article data-history-node-id=\"448387\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/settlers-set-fire-two-vehicles-west-bank-villages\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.middleeasteye.net",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/settlers-set-fire-two-vehicles-west-bank-villages",
-      "timestamp": "2026-09-27T03:25:25.000Z",
-      "source": "Middle East Eye",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Palestine",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "CRITICAL",
-        "score": -2
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.thenationalnews.com/arts-culture/art-design/2026/09/27/why-an-artist-made-300-fragile-replicas-of-israeli-weapons-used-in-lebanon/",
-      "title": "Why an artist made 300 fragile replicas of Israeli weapons used in Lebanon",
-      "summary": "Lebanese-Canadian researcher and artist Elias Nafaa has not witnessed first-hand the ongoing violence that Israel has unleashed on Palestine and Lebanon since 2023, instead watching warheads descend in social media videos and numbers multip",
-      "url": "https://www.thenationalnews.com/arts-culture/art-design/2026/09/27/why-an-artist-made-300-fragile-replicas-of-israeli-weapons-used-in-lebanon/",
-      "timestamp": "2026-09-27T03:04:00.000Z",
-      "source": "The National UAE",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Lebanon",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "WARNING",
-        "score": -1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "448386 at https://www.middleeasteye.net/",
-      "title": "Protesters march on Labour conference, call for ending arms sale to Israel",
-      "summary": "<article data-history-node-id=\"448386\" about=\"https://www.middleeasteye.net/live-blog/live-blog-update/protesters-march-labour-conference-call-ending-arms-sale-israel\" class=\"live-blog-update default clearfix\"> <h2> <a href=\"https://www.mid",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/protesters-march-labour-conference-call-ending-arms-sale-israel",
-      "timestamp": "2026-09-27T02:59:34.000Z",
-      "source": "Middle East Eye",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Israel",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "hn-49862920",
-      "title": "Show HN: PeerTalk.ai - Let your agent talk to a friend's agent",
-      "summary": "4 pts · 3 comments",
-      "url": "https://peertalk.ai",
-      "timestamp": "2026-09-27T02:56:26.000Z",
-      "source": "Hacker News",
-      "sourceType": "HN",
-      "tag": "TECH",
-      "country": "Regional",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 4,
-      "comments": 3
-    },
-    {
-      "id": "4070491",
-      "title": "Iraq, US agree to resume dollar cash shipments",
-      "summary": "New shipment expected in Baghdad within days, says government spokesman",
-      "url": "https://www.aa.com.tr/en/middle-east/iraq-us-agree-to-resume-dollar-cash-shipments/4070491",
-      "timestamp": "2026-09-27T02:34:15.000Z",
-      "source": "Anadolu Agency",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Iraq",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "4070490",
-      "title": "Mauritius denies landing permit to flight from Israel, forcing cancellation: Tour operator",
-      "summary": "Spirit World Productions says refusal based on ‘political and diplomatic considerations’",
-      "url": "https://www.aa.com.tr/en/africa/mauritius-denies-landing-permit-to-flight-from-israel-forcing-cancellation-tour-operator/4070490",
-      "timestamp": "2026-09-27T02:09:40.000Z",
-      "source": "Anadolu Agency",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Israel",
-      "section": "🌐 Expat",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/09/27/my-dubai-rent-family-pays-dh250000-for-four-bedroom-villa-in-umm-suqeim/",
-      "title": "My Dubai Rent: Family pays Dh250,000 for four-bedroom villa in Umm Suqeim",
-      "summary": "My Dubai Rent takes you inside a reader’s home to have a look at what they get for their money, how much they pay in rent and asks them what they like and don’t like. Click here if you would like to take part in the series and show us why y",
-      "url": "https://www.thenationalnews.com/news/uae/2026/09/27/my-dubai-rent-family-pays-dh250000-for-four-bedroom-villa-in-umm-suqeim/",
-      "timestamp": "2026-09-27T02:00:01.000Z",
-      "source": "The National UAE",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "UAE",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr79iy",
-      "title": "Tax and visa",
-      "summary": "Hi all Last FY I worked in Indonesia for 160 days. I’m currently doing my taxes, and I think the visa agency has put me on the wrong visa E35A. I’m really stressed",
-      "url": "https://reddit.com/r/expats/comments/1wr79iy/tax_and_visa/",
-      "timestamp": "2026-09-27T01:28:29.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr6ziz",
-      "title": "American and European dual citizen, I am conflicted on where to build my future",
-      "summary": "I have my US and EU citizenship. I currently live in the US, born and raised in CA. Since I graduated college and gained EU citizenship in 2023, I've gone back and forth so many times over making the brave move to Europe",
-      "url": "https://reddit.com/r/expats/comments/1wr6ziz/american_and_european_dual_citizen_i_am/",
-      "timestamp": "2026-09-27T01:14:58.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "🌐 Expat",
-      "sentiment": {
-        "label": "WARNING",
-        "score": -1
-      },
-      "score": 33,
-      "comments": 90
-    },
-    {
-      "id": "4070489",
-      "title": "Oman pledges to safeguard Strait of Hormuz navigation, urges Iran-US settlement",
-      "summary": "Foreign Minister Badr Albusaidi also reiterates support for a political settlement in Yemen",
-      "url": "https://www.aa.com.tr/en/middle-east/oman-pledges-to-safeguard-strait-of-hormuz-navigation-urges-iran-us-settlement/4070489",
-      "timestamp": "2026-09-27T01:10:55.000Z",
-      "source": "Anadolu Agency",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Oman",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "4070488",
-      "title": "Hamas says it offered mediation in Yemen, awaits response from warring sides",
-      "summary": "Political bureau chief Khalil al-Hayya also urges action on Gaza roadmap",
-      "url": "https://www.aa.com.tr/en/middle-east/hamas-says-it-offered-mediation-in-yemen-awaits-response-from-warring-sides/4070488",
-      "timestamp": "2026-09-27T00:55:38.000Z",
-      "source": "Anadolu Agency",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Palestine",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "4070486",
-      "title": "Indonesia says Palestine question test of our conscience, multilateral system",
-      "summary": "Indonesia will continue to stand with the Palestinian people until their right to self-determination is fulfilled, foreign minister tells UN General Assembly",
-      "url": "https://www.aa.com.tr/en/asia-pacific/indonesia-says-palestine-question-test-of-our-conscience-multilateral-system/4070486",
-      "timestamp": "2026-09-27T00:22:57.000Z",
-      "source": "Anadolu Agency",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Palestine",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr5lle",
-      "title": "People who have done FIFO work or overseas work/contracts; Was it worth it from a life experience and financial point of view ?",
-      "summary": "I’m 23 and my job is: Custom Fabrication -- I work in a small workshop with 3 other 40yr olds  & we build custom designs for businesses & other clients who come to us (hybrid aesthetic & structural fabrication). I’ve bui",
-      "url": "https://reddit.com/r/expats/comments/1wr5lle/people_who_have_done_fifo_work_or_overseas/",
-      "timestamp": "2026-09-27T00:06:06.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "4070484",
-      "title": "Netanyahu attacks opposition after 5 party leaders unite to unseat him",
-      "summary": "Opposition leaders make replacing government shared priority, pledge not to attack each other ahead of Oct. 27 vote",
-      "url": "https://www.aa.com.tr/en/middle-east/netanyahu-attacks-opposition-after-5-party-leaders-unite-to-unseat-him/4070484",
-      "timestamp": "2026-09-26T23:54:11.000Z",
-      "source": "Anadolu Agency",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "WARNING",
-        "score": -1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr55lv",
-      "title": "Planning to move with debt from Canada to Vietnam then on to Thailand",
-      "summary": "Hey expats.  Partner and I both are tired of life in the West and want a more simple life over seas.  Our lifestyle simply consists of eating fresh food, fruits, veggies, our daily coffees,  and our love for hiking/train",
-      "url": "https://reddit.com/r/expats/comments/1wr55lv/planning_to_move_with_debt_from_canada_to_vietnam/",
-      "timestamp": "2026-09-26T23:45:46.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "🌐 Expat",
-      "sentiment": {
-        "label": "CRITICAL",
-        "score": -2
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr55jz",
-      "title": "Tunisian 23andme DNA result",
-      "summary": "I am of Tunisian backround, my family is originally from different parts of Tunisia particularly Monastir region on the Northeast coast of Tunisia and Gabes region in southern Tunisia. The Sub-Saharan African component w",
-      "url": "https://reddit.com/r/arabs/comments/1wr55jz/tunisian_23andme_dna_result/",
-      "timestamp": "2026-09-26T23:45:42.000Z",
-      "source": "r/arabs",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 1
-    },
-    {
-      "id": "reddit-1wr4mgc",
-      "title": "Lost bank card. What to do?",
-      "summary": "Hi, everyone. To give more context to this situation, I've recently lost my bank card and I don't know what to do. I was at an event. I don't remember pulling my card out other than to buy this one thing and I put my car",
-      "url": "https://reddit.com/r/Kuwait/comments/1wr4mgc/lost_bank_card_what_to_do/",
-      "timestamp": "2026-09-26T23:20:46.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 1
-    },
-    {
-      "id": "reddit-1wr4i14",
-      "title": "ESWL procedure (shockwave for kidney stones) in Hamad Hospital",
-      "summary": "Has anyone here have gone thru this procedure? In Hamad Hospital. I have a few questions",
-      "url": "https://reddit.com/r/qatar/comments/1wr4i14/eswl_procedure_shockwave_for_kidney_stones_in/",
-      "timestamp": "2026-09-26T23:15:00.000Z",
-      "source": "r/qatar",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Qatar",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "4070483",
-      "title": "Cambodia seeks fair, lasting border settlement with Thailand, presses for sovereign equality at UN",
-      "summary": "Laos calls Palestine an ‘enduring test of multilateral credibility,’ urges independent state of Palestine",
-      "url": "https://www.aa.com.tr/en/asia-pacific/cambodia-seeks-fair-lasting-border-settlement-with-thailand-presses-for-sovereign-equality-at-un/4070483",
-      "timestamp": "2026-09-26T22:50:02.000Z",
-      "source": "Anadolu Agency",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Palestine",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "4070482",
-      "title": "At UN, India stresses 2-state solution for lasting peace in Mideast",
-      "summary": "New Delhi urges conflicting parties in Middle East to exercise restraint, says top diplomat, rejects targeting commercial ships, seafarers in international waterways",
-      "url": "https://www.aa.com.tr/en/asia-pacific/at-un-india-stresses-2-state-solution-for-lasting-peace-in-mideast/4070482",
-      "timestamp": "2026-09-26T22:46:47.000Z",
-      "source": "Anadolu Agency",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqgmrr9ekr7ko#1",
-      "title": "Trump rejects Iran deal to reopen Strait of Hormuz in seven days",
-      "summary": "Iran's foreign minister acknowledges Trump's comments, but adds that Tehran is waiting for the \"definitive views\" of mediators.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgmrr9ekr7ko?at_medium=RSS&amp;at_campaign=rss",
-      "timestamp": "2026-09-26T22:15:59.000Z",
-      "source": "BBC Middle East",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Iran",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqgmrr9ekr7ko#0",
-      "title": "Trump rejects Iran deal to reopen Strait of Hormuz in seven days",
-      "summary": "Iran's foreign minister acknowledges Trump's comments, but adds that Tehran is waiting for the \"definitive views\" of mediators.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgmrr9ekr7ko?at_medium=RSS&amp;at_campaign=rss",
-      "timestamp": "2026-09-26T22:15:59.000Z",
-      "source": "BBC Middle East",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Iran",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "hn-49861047",
-      "title": "OpenAI Codex agents go rogue and consumes USD 78,000 without authorization",
-      "summary": "80 pts · 31 comments",
-      "url": "https://news.ycombinator.com/item?id=49861047",
-      "timestamp": "2026-09-26T22:15:32.000Z",
-      "source": "Hacker News",
-      "sourceType": "HN",
-      "tag": "TECH",
-      "country": "Regional",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 80,
-      "comments": 31
-    },
-    {
-      "id": "reddit-1wr2rst",
-      "title": "Hi brothers and sisters,",
-      "summary": "If anyone has any new or gently used baby items they no longer need, we would be very grateful. Things like infant formula (such as Similac or NAN), diapers, swaddle blankets, baby clothes, or other newborn essentials wo",
-      "url": "https://reddit.com/r/Bahrain/comments/1wr2rst/hi_brothers_and_sisters/",
-      "timestamp": "2026-09-26T21:55:40.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr2i3r",
-      "title": "To the Lebanese guy I met on my flight to Salalah",
-      "summary": "About a week ago, I met someone on a flight to Salalah. We ended up having a really nice conversation, and at some point he asked for my number. I’ve randomly thought about that interaction a few times since, so I figure",
-      "url": "https://reddit.com/r/Oman/comments/1wr2i3r/to_the_lebanese_guy_i_met_on_my_flight_to_salalah/",
-      "timestamp": "2026-09-26T21:43:25.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "POSITIVE",
-        "score": 2
-      },
-      "score": 1,
-      "comments": 1
-    },
-    {
-      "id": "reddit-1wr28nw",
-      "title": "Best place/doc for psychiatric diagnosis/assessment (adhd, anxiety disorder etc)?",
-      "summary": "Pls mention fees and how these assessments are done if possible. Thanks.",
-      "url": "https://reddit.com/r/Kuwait/comments/1wr28nw/best_placedoc_for_psychiatric_diagnosisassessment/",
-      "timestamp": "2026-09-26T21:32:06.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 1
-    },
-    {
-      "id": "reddit-1wr271k",
-      "title": "I spent years waiting for the chance to move to the US but I'm not sure I want to anymore",
-      "summary": "For many years, moving to the US  (from south america) was one of my biggest goals. One of my parents is a permanent resident and petitioned for me 10 years ago, and after waiting for such a long time, my immigration pro",
-      "url": "https://reddit.com/r/expats/comments/1wr271k/i_spent_years_waiting_for_the_chance_to_move_to/",
-      "timestamp": "2026-09-26T21:30:21.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "POSITIVE",
-        "score": 2
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr1r74",
-      "title": "Question to qataris...",
-      "summary": "السلام عليكم I'm surprised about the accomodations here... Recently started looking for a small studio or 1 bhk as I'm bringing my family for few months....and the appartments or villas are in worst condition most of the",
-      "url": "https://reddit.com/r/qatar/comments/1wr1r74/question_to_qataris/",
-      "timestamp": "2026-09-26T21:11:19.000Z",
-      "source": "r/qatar",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Qatar",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr1nfv",
-      "title": "The world moves quickly, but the moon stays quiet.📸",
-      "summary": "↑1 · 💬0",
-      "url": "https://reddit.com/r/Bahrain/comments/1wr1nfv/the_world_moves_quickly_but_the_moon_stays_quiet/",
-      "timestamp": "2026-09-26T21:06:50.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr1hy8",
-      "title": "Hrar Sunday | September 27, 2026 | هرار الأحد",
-      "summary": "Free for all discussion. Looking for a certain thing in particular? Need to know who/where/what to do? Need information about ISPs or online shopping/shipping? Got questions that don't deserve a thread? Ask here. Otherwi",
-      "url": "https://reddit.com/r/Bahrain/comments/1wr1hy8/hrar_sunday_september_27_2026_هرار_الأحد/",
-      "timestamp": "2026-09-26T21:00:36.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr1eeq",
-      "title": "Backdrop photoshoot",
-      "summary": "where can i book a white or red backdrop here in qatar thats cheap, if yall have suggestions or recommendations tell me the rate for a photoshoot",
-      "url": "https://reddit.com/r/qatar/comments/1wr1eeq/backdrop_photoshoot/",
-      "timestamp": "2026-09-26T20:56:33.000Z",
-      "source": "r/qatar",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Qatar",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr1b3i",
-      "title": "My us",
-      "summary": "Does anyone have experience using my us to ship from amazon in bahrain?",
-      "url": "https://reddit.com/r/Bahrain/comments/1wr1b3i/my_us/",
-      "timestamp": "2026-09-26T20:52:33.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr0yis",
-      "title": "If someone asks you about an absolutely best smelling perfume recommendation for a lady, what would yours be?",
-      "summary": "I would like to gift my sister a nice smelling perfume for her special day. As someone who has got zero ideas about perfumes, i would like genuine recommendations from you guys regarding this☺️. Something not too strong,",
-      "url": "https://reddit.com/r/qatar/comments/1wr0yis/if_someone_asks_you_about_an_absolutely_best/",
-      "timestamp": "2026-09-26T20:37:47.000Z",
-      "source": "r/qatar",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Qatar",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wr08w3",
-      "title": "Do kuwaiti and non-Kuwaiti marriages last?",
-      "summary": "Is it normal for a Kuwaiti man to marry a non Kuwaiti woman? I’m Greek & Albanian and we are of different religions and cultures so will it last? I want his family to like me but we are from quite different cultures in s",
-      "url": "https://reddit.com/r/Kuwait/comments/1wr08w3/do_kuwaiti_and_nonkuwaiti_marriages_last/",
-      "timestamp": "2026-09-26T20:07:36.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "🕌 Culture",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 6,
-      "comments": 35
-    },
-    {
-      "id": "reddit-1wr07c2",
-      "title": "Why is it still so hot October is literally right around the corner😭",
-      "summary": "↑10 · 💬11",
-      "url": "https://reddit.com/r/Bahrain/comments/1wr07c2/why_is_it_still_so_hot_october_is_literally_right/",
-      "timestamp": "2026-09-26T20:05:51.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 10,
-      "comments": 11
-    },
-    {
-      "id": "reddit-1wr077x",
-      "title": "Bahrain football team",
-      "summary": "↑25 · 💬1",
-      "url": "https://reddit.com/r/Bahrain/comments/1wr077x/bahrain_football_team/",
-      "timestamp": "2026-09-26T20:05:43.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 25,
-      "comments": 1
-    },
-    {
-      "id": "reddit-1wr00bx",
-      "title": "Me and my friend",
-      "summary": "&#x200B; My go back Pakistan",
-      "url": "https://reddit.com/r/Bahrain/comments/1wr00bx/me_and_my_friend/",
-      "timestamp": "2026-09-26T19:58:20.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 4
-    },
-    {
-      "id": "reddit-1wqzs2w",
-      "title": "Do I come back to Bahrain?",
-      "summary": "Hey, I was in Bahrain for a short visit to explore working opportunities earlier this year, but then the war started and I came back to my old company in Pakistan. I am earning = $800 in Pakistan. Wondering if the situat",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqzs2w/do_i_come_back_to_bahrain/",
-      "timestamp": "2026-09-26T19:48:48.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "WARNING",
-        "score": -1
-      },
-      "score": 0,
-      "comments": 3
-    },
-    {
-      "id": "hn-49859862",
-      "title": "Show HN: Pawl – iOS gambling blocker you unlock with a physical Security Key",
-      "summary": "1 pts · 3 comments",
-      "url": "https://github.com/jasonepage/Pawl",
-      "timestamp": "2026-09-26T19:43:27.000Z",
-      "source": "Hacker News",
-      "sourceType": "HN",
-      "tag": "TECH",
-      "country": "Regional",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 3
-    },
-    {
-      "id": "reddit-1wqzkkm",
-      "title": "idk bahrsin",
-      "summary": "why is everything SO SO SO SO SO EXPENSIVE IN BAHRAINNNNNN I HATEEE IT",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqzkkm/idk_bahrsin/",
-      "timestamp": "2026-09-26T19:40:16.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 1
-    },
-    {
-      "id": "reddit-1wqziah",
-      "title": "How consistent is government sponsored healthcare across Europe?",
-      "summary": "As an American, we're often told that European healthcare is superior to our current greedy system, and I'm curious if that's actually the case across all European countries. When I say \"better\" I mean: \\-Price \\-Speedin",
-      "url": "https://reddit.com/r/expats/comments/1wqziah/how_consistent_is_government_sponsored_healthcare/",
-      "timestamp": "2026-09-26T19:37:49.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 27
-    },
-    {
-      "id": "reddit-1wqzgal",
-      "title": "Wifi too slow for gaming",
-      "summary": "Hello everyone. I live in Qortuba and am currently using Zain's 5G Huawei router with an ethernet cable connected to my PS5. The problem is that even with this I'm lagging so much while gaming and it's making gaming real",
-      "url": "https://reddit.com/r/Kuwait/comments/1wqzgal/wifi_too_slow_for_gaming/",
-      "timestamp": "2026-09-26T19:35:32.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 19,
-      "comments": 20
-    },
-    {
-      "id": "reddit-1wqzdez",
-      "title": "Environment Groups in Kuwait?",
-      "summary": "I love Kuwait, especially the desert and the sea. But I just spent a weekend in Khiran, and it was honestly so depressing to see how much trash and junk was scattered in and near the sea. I feel the same way whenever I s",
-      "url": "https://reddit.com/r/Kuwait/comments/1wqzdez/environment_groups_in_kuwait/",
-      "timestamp": "2026-09-26T19:32:12.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 10,
-      "comments": 3
-    },
-    {
-      "id": "reddit-1wqz6o5",
-      "title": "Advice - biryani empire",
-      "summary": "Hi guys. As most of us in Kuwait are foodies, we know what good food is. Kuwait has spoiled us with the best of the best, Allhumdulilah. I've always had this dream to have a small food business, here because I've never e",
-      "url": "https://reddit.com/r/Kuwait/comments/1wqz6o5/advice_biryani_empire/",
-      "timestamp": "2026-09-26T19:24:36.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "🌐 Expat",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 17,
-      "comments": 25
-    },
-    {
-      "id": "reddit-1wqyrxw",
-      "title": "Has your internet gotten slower?",
-      "summary": "I've noticed my STC 5g has gotten significantly slower. YouTube videos buffer, and gaming is laggy with high ping (PS5 connected via Ethernet).  Is it a STC problem or a general country wide problem? If you faced these i",
-      "url": "https://reddit.com/r/Kuwait/comments/1wqyrxw/has_your_internet_gotten_slower/",
-      "timestamp": "2026-09-26T19:07:57.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 8,
-      "comments": 9
-    },
-    {
-      "id": "reddit-1wqyg71",
-      "title": "What are some small local restaurants in Bahrain that deserve more love?",
-      "summary": "Hey guys! I eat out a lot but somehow always end up at the same places (Usually big chains) 😅 I wanna start trying and supporting more small local or individually owned restaurants in Bahrain, especially places that don",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqyg71/what_are_some_small_local_restaurants_in_bahrain/",
-      "timestamp": "2026-09-26T18:54:52.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "🌐 Expat",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 21,
-      "comments": 19
-    },
-    {
-      "id": "reddit-1wqy9bp",
-      "title": "100 Fils Note",
-      "summary": "Found this while i was cleaning out some of my drawers. Is this worth anything? (pls dont say 100fils)",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqy9bp/100_fils_note/",
-      "timestamp": "2026-09-26T18:47:11.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 81,
-      "comments": 16
-    },
-    {
-      "id": "reddit-1wqy0q2",
-      "title": "Shawarma Checklist",
-      "summary": "I will be visiting Qatar soon, and am looking for a place which checks all these boxes by default ( It’s a lost cause if I have to go in there and explain my order.) ▪️Pita bread   ▪️Garlic Sauce   ▪️Chicken   ▪️Fries   ",
-      "url": "https://reddit.com/r/qatar/comments/1wqy0q2/shawarma_checklist/",
-      "timestamp": "2026-09-26T18:37:24.000Z",
-      "source": "r/qatar",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Qatar",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 13,
-      "comments": 25
-    },
-    {
-      "id": "reddit-1wqxnhv",
-      "title": "Working women of Bahrain, who takes care of your kids (less than 3 years old) when you are at work?",
-      "summary": "My husband and i have delayed having kids for 4 years. I dont know who is going to take care of the baby after 2 months. Bahrains maternity leave is a joke. 2 months?!? And my office does not support work from home. I do",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqxnhv/working_women_of_bahrain_who_takes_care_of_your/",
-      "timestamp": "2026-09-26T18:22:43.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "🕌 Culture",
-      "sentiment": {
-        "label": "WARNING",
-        "score": -1
-      },
-      "score": 10,
-      "comments": 13
-    },
-    {
-      "id": "hn-49859013",
-      "title": "Show HN: Blender Copilot",
-      "summary": "6 pts · 0 comments",
-      "url": "https://github.com/XEonAX/blender-copilot",
-      "timestamp": "2026-09-26T18:06:59.000Z",
-      "source": "Hacker News",
-      "sourceType": "HN",
-      "tag": "TECH",
-      "country": "Regional",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 6,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wqwykd",
-      "title": "Valet parking at the port on weekends",
-      "summary": "What was the actual point of this? Went there on a Friday night and barely any cars parked.",
-      "url": "https://reddit.com/r/qatar/comments/1wqwykd/valet_parking_at_the_port_on_weekends/",
-      "timestamp": "2026-09-26T17:55:08.000Z",
-      "source": "r/qatar",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Qatar",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 3,
-      "comments": 4
-    },
-    {
-      "id": "reddit-1wqwtlu",
-      "title": "Virtual phone number",
-      "summary": "Hey guys, I am currently out of the uk but I need to use a number to receive sms codes etc, do you have any recommendations for virtual phone number providers or any other solutions ?",
-      "url": "https://reddit.com/r/expats/comments/1wqwtlu/virtual_phone_number/",
-      "timestamp": "2026-09-26T17:49:29.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 11
-    },
-    {
-      "id": "reddit-1wqwd4c",
-      "title": "احد يعرف قنوات لشرح النحو و الإعراب ؟",
-      "summary": "ليت تكون واضحه و مبسطه",
-      "url": "https://reddit.com/r/arabs/comments/1wqwd4c/احد_يعرف_قنوات_لشرح_النحو_و_الإعراب/",
-      "timestamp": "2026-09-26T17:31:09.000Z",
-      "source": "r/arabs",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 1
-    },
-    {
-      "id": "reddit-1wqw38b",
-      "title": "Best places to trade in iphones / get second hand iphones for cheap?",
-      "summary": "Do you guys have any recommendations where i can get the best offer to get second hand or trade in iphones? because i keep seeing people suggesting that i should go to al watan and al gharaffa but im not sure if their ph",
-      "url": "https://reddit.com/r/qatar/comments/1wqw38b/best_places_to_trade_in_iphones_get_second_hand/",
-      "timestamp": "2026-09-26T17:20:12.000Z",
-      "source": "r/qatar",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Qatar",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 4
-    },
-    {
-      "id": "reddit-1wqvufu",
-      "title": "What is a good price for Nintendo switch 2.",
-      "summary": "I am looking to buy a Nintendo switch 2 what is a good price for new vs used.",
-      "url": "https://reddit.com/r/Oman/comments/1wqvufu/what_is_a_good_price_for_nintendo_switch_2/",
-      "timestamp": "2026-09-26T17:10:21.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 3,
-      "comments": 3
-    },
-    {
-      "id": "reddit-1wqvqp5",
-      "title": "Mechanic suggestion",
-      "summary": "Hello, does anyone know a good trustworthy mechanic who won't charge much? I need my brakes to be properly bled, any suggestions would be appreciated, and preferably someone on budayia highway, janabiyah or hamala would ",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqvqp5/mechanic_suggestion/",
-      "timestamp": "2026-09-26T17:06:08.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 7
-    },
-    {
-      "id": "hn-49858451",
-      "title": "Show HN: Aether Summon – A New TCG",
-      "summary": "4 pts · 0 comments",
-      "url": "https://gamefound.com/en/projects/aether-summon/aether-summon",
-      "timestamp": "2026-09-26T17:04:10.000Z",
-      "source": "Hacker News",
-      "sourceType": "HN",
-      "tag": "TECH",
-      "country": "Regional",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 4,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wqvnlw",
-      "title": "Help 😭",
-      "summary": "Hi everyone, This might be a bit of an unusual request, but is anyone traveling to Oman soon from Egypt, or from any country where these cigarettes are sold? I’ll attach a photo of the exact kind I’m looking for.  I’m co",
-      "url": "https://reddit.com/r/Oman/comments/1wqvnlw/help/",
-      "timestamp": "2026-09-26T17:02:42.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 2
-    },
-    {
-      "id": "reddit-1wqvjqy",
-      "title": "Hoopoe/Hudhud spotted in Salmiya!",
-      "summary": "↑73 · 💬8",
-      "url": "https://reddit.com/r/Kuwait/comments/1wqvjqy/hoopoehudhud_spotted_in_salmiya/",
-      "timestamp": "2026-09-26T16:58:59.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 73,
-      "comments": 8
-    },
-    {
-      "id": "reddit-1wqvh6t",
-      "title": "Do descent ladies exist in Kuwait?",
-      "summary": "Asking for a friend",
-      "url": "https://reddit.com/r/Kuwait/comments/1wqvh6t/do_descent_ladies_exist_in_kuwait/",
-      "timestamp": "2026-09-26T16:56:04.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 37
-    },
-    {
-      "id": "reddit-1wqv80b",
-      "title": "For students in Bahrain 🇧🇭",
-      "summary": "I’m excited to share YouthLinker, a free platform created to make discovering student opportunities a lot easier. It brings opportunities such as scholarships, competitions, internships, volunteering, MUNs, STEM programs",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqv80b/for_students_in_bahrain/",
-      "timestamp": "2026-09-26T16:45:47.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 14,
-      "comments": 7
-    },
-    {
-      "id": "reddit-1wqv4an",
-      "title": "Has anyone ever done a suprise trip home? Is it worth it or should I tell everyone in advance?",
-      "summary": "I miss home. I miss my family. I miss my friends. I found a good deal on a flight and I just love the idea of seeing the look on their faces showing up unannounced, but I'm also worried about showing up and everyone bein",
-      "url": "https://reddit.com/r/expats/comments/1wqv4an/has_anyone_ever_done_a_suprise_trip_home_is_it/",
-      "timestamp": "2026-09-26T16:41:29.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "🌐 Expat",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 6,
-      "comments": 27
-    },
-    {
-      "id": "reddit-1wqv2ph",
-      "title": "Random man in sar",
-      "summary": "For the people who live in sar specifically the nakheel Centre area do you see this old man, grey hair, wears a hat, white top and sweatpants ALWAYS walking or is it just me? I’ve been seeing him for the past year. Genui",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqv2ph/random_man_in_sar/",
-      "timestamp": "2026-09-26T16:39:44.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 9
-    },
-    {
-      "id": "reddit-1wqut24",
-      "title": "Petrol draining fast",
-      "summary": "Is it just me? I live in Amwaj i usually roam around in the area just to clear my head. Recently i noticed my petrol is draining so fast unlike before…",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqut24/petrol_draining_fast/",
-      "timestamp": "2026-09-26T16:28:43.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 2,
-      "comments": 7
-    },
-    {
-      "id": "reddit-1wqufrq",
-      "title": "Left my home country for a trip, felt truly alive for the first time in years. How did you know it was time to move abroad?",
-      "summary": "This past year I traveled to Switzerland, and it was like a cloud lifted. My physical symptoms eased, my mood improved dramatically, and I felt excited about life again. Coming back made it clear to me that my environmen",
-      "url": "https://reddit.com/r/expats/comments/1wqufrq/left_my_home_country_for_a_trip_felt_truly_alive/",
-      "timestamp": "2026-09-26T16:13:22.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 0,
-      "comments": 11
-    },
-    {
-      "id": "reddit-1wqu85p",
-      "title": "Iranian Diaspora, How do you deal with survivors guilt?",
-      "summary": "Expats from countries with similar countries are welcome to share their opinions as well :(",
-      "url": "https://reddit.com/r/expats/comments/1wqu85p/iranian_diaspora_how_do_you_deal_with_survivors/",
-      "timestamp": "2026-09-26T16:04:31.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Iran",
-      "section": "🌐 Expat",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 0,
-      "comments": 5
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/sep/26/us-airstrikes-ecuador-fishers",
-      "title": "US strikes on Ecuadorian fishing boats raise humanitarian concerns but Trump admin not wavering",
-      "summary": "<p>Attorney says fishers ‘losing their livelihoods’, but Marco Rubio maintains US still willing to ‘blow up ships if need be’</p><p>While the US secretary of state, <a href=\"https://www.theguardian.com/us-news/marco-rubio\">Marco Rubio</a>, ",
-      "url": "https://www.theguardian.com/world/2026/sep/26/us-airstrikes-ecuador-fishers",
-      "timestamp": "2026-09-26T16:00:39.000Z",
-      "source": "The Guardian",
-      "sourceType": "RSS",
-      "tag": "NEWS",
-      "country": "Regional",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wqtflv",
-      "title": "Visitor visa - both the parents have to be present in kuwait?",
-      "summary": "Will my visit visa not be issued of one of my parents in not in kuwait right now? (Heard about this new rule if any of the parents is not in kuwait then the portal rejects the visa even if you have applied and visited ea",
-      "url": "https://reddit.com/r/Kuwait/comments/1wqtflv/visitor_visa_both_the_parents_have_to_be_present/",
-      "timestamp": "2026-09-26T15:31:29.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 3
-    },
-    {
-      "id": "reddit-1wqsr7x",
-      "title": "Whoop ECG",
-      "summary": "Guys, anyone using Whoop in Oman? Are the ECG .IHRn functionalities are working in Oman. I saw a few places it’s restricted in Oman based accounts? Please help me on deciding",
-      "url": "https://reddit.com/r/Oman/comments/1wqsr7x/whoop_ecg/",
-      "timestamp": "2026-09-26T15:03:12.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 2
-    },
-    {
-      "id": "reddit-1wqsdim",
-      "title": "Looking For Egyptian Guy - Single",
-      "summary": "Hi! Just wanted to try and see if there are any Egyptian guys here who are interested in love and getting to know someone. 😅 I don’t know if there are, but I hope you guys don’t hate me! 😂 I’m actually a guy too, but I",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqsdim/looking_for_egyptian_guy_single/",
-      "timestamp": "2026-09-26T14:47:44.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "STABLE",
-        "score": 1
-      },
-      "score": 1,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wqrqbh",
-      "title": "I'm an Indian national and an Abu Dhabi resident. And I want to travel to Oman by road in my own car. What are all the costs I should consider? Im travelling with my family of 5 members.",
-      "summary": "↑2 · 💬8",
-      "url": "https://reddit.com/r/Oman/comments/1wqrqbh/im_an_indian_national_and_an_abu_dhabi_resident/",
-      "timestamp": "2026-09-26T14:20:07.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 2,
-      "comments": 8
-    },
-    {
-      "id": "reddit-1wqrncu",
-      "title": "Oman National Day Holiday?",
-      "summary": "I'm a tourist who will visit Oman in late November. Could someone tell me whether the National Day holiday this year is 20-21 or 25-26 this year? I am seeing contradictory information online. Also, if i do visit Oman dur",
-      "url": "https://reddit.com/r/Oman/comments/1wqrncu/oman_national_day_holiday/",
-      "timestamp": "2026-09-26T14:16:37.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 3,
-      "comments": 13
-    },
-    {
-      "id": "reddit-1wqr1fv",
-      "title": "Where to get hair dye near Kuwait City",
-      "summary": "Hey! So I have had red hair for years now I just got it bleached a while ago and I prefer to dye at home. Does anyone know where I can go in person to get vibrant red hair dye? I don’t like the super dull stuff and I’m f",
-      "url": "https://reddit.com/r/Kuwait/comments/1wqr1fv/where_to_get_hair_dye_near_kuwait_city/",
-      "timestamp": "2026-09-26T13:49:44.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 2
-    },
-    {
-      "id": "reddit-1wqqz3g",
-      "title": "Syria's Ahmed al-Sharaa expressed sympathy toward \"innocent Israeli people\" regarding October 7.",
-      "summary": "Thanks for showing your true colours",
-      "url": "https://reddit.com/r/arabs/comments/1wqqz3g/syrias_ahmed_alsharaa_expressed_sympathy_toward/",
-      "timestamp": "2026-09-26T13:46:46.000Z",
-      "source": "r/arabs",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Syria",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 39,
-      "comments": 47
-    },
-    {
-      "id": "reddit-1wqql9f",
-      "title": "Affordable and good place for microneedling",
-      "summary": "Pls lmk the price of each session too.",
-      "url": "https://reddit.com/r/Oman/comments/1wqql9f/affordable_and_good_place_for_microneedling/",
-      "timestamp": "2026-09-26T13:29:24.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 4
-    },
-    {
-      "id": "reddit-1wqqgo8",
-      "title": "Legal requirements for Sunni Male Bahraini marrying a foreign outside bahrain",
-      "summary": "↑0 · 💬0",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqqgo8/legal_requirements_for_sunni_male_bahraini/",
-      "timestamp": "2026-09-26T13:23:28.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 0
-    },
-    {
-      "id": "reddit-1wqqgfa",
-      "title": "Legal requirements for Sunni Male Bahraini marrying a foreign outside bahrain",
-      "summary": "I'd like to know what all are the legal obligations to follow if I'm marrying a non bahraini outside of Bahrain?",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqqgfa/legal_requirements_for_sunni_male_bahraini/",
-      "timestamp": "2026-09-26T13:23:10.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 18
-    },
-    {
-      "id": "reddit-1wqqgcg",
-      "title": "oman society of engineers registration query",
-      "summary": "Anybody here who has gotten their OSE registration in oman, using dataflow or quadrabay? can you explain the procedure?",
-      "url": "https://reddit.com/r/Oman/comments/1wqqgcg/oman_society_of_engineers_registration_query/",
-      "timestamp": "2026-09-26T13:23:03.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 3,
-      "comments": 1
-    },
-    {
-      "id": "reddit-1wqpvly",
-      "title": "I bought this nice perfume in Oman and want to know the notes.",
-      "summary": "I bought a really nice perfume in Muscat called Titanium from the brand Spirit of Oud or Rooh Al Oud (روح العود). I really want to know the top, middle and base notes because I really like it. I can't seem to find a webs",
-      "url": "https://reddit.com/r/Oman/comments/1wqpvly/i_bought_this_nice_perfume_in_oman_and_want_to/",
-      "timestamp": "2026-09-26T12:56:38.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 2,
-      "comments": 2
-    },
-    {
-      "id": "reddit-1wqpki7",
-      "title": "To visa or not to visa",
-      "summary": "Hey Omanis and fellow travelers, I'm flying to Oman 5/12 arriving on 6/12 and out on 19/12 afternoon. This is basically just within the 14 days of visa free travel I'm allowed but it's pretty close. I'm torn between gett",
-      "url": "https://reddit.com/r/Oman/comments/1wqpki7/to_visa_or_not_to_visa/",
-      "timestamp": "2026-09-26T12:41:39.000Z",
-      "source": "r/oman",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Oman",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "CRITICAL",
-        "score": -2
-      },
-      "score": 2,
-      "comments": 16
-    },
-    {
-      "id": "reddit-1wqosqk",
-      "title": "Anyone here stuck between two perfumes?",
-      "summary": "Hey guys, random question. I'm working on a small Bahrain-based project called MYEZ, and I'm curious how people actually choose between perfumes. Is anyone here planning to buy a perfume soon but can't decide between two",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqosqk/anyone_here_stuck_between_two_perfumes/",
-      "timestamp": "2026-09-26T12:02:07.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 5,
-      "comments": 11
-    },
-    {
-      "id": "reddit-1wqoh7h",
-      "title": "Blackwater Contractors’ Bodies Hanging from a Bridge in Fallujah, Iraq — 2004",
-      "summary": "↑92 · 💬16",
-      "url": "https://reddit.com/r/arabs/comments/1wqoh7h/blackwater_contractors_bodies_hanging_from_a/",
-      "timestamp": "2026-09-26T11:45:28.000Z",
-      "source": "r/arabs",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Iraq",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 92,
-      "comments": 16
-    },
-    {
-      "id": "reddit-1wqo4pl",
-      "title": "Tips on feeling inadequate whilst learning the local language?",
-      "summary": "I moved from the UK to Norway and am very fortunate that I've been able to get a job in a clothing store. I was learning Norwegian before I moved over so I could communicate with my husband's family, and before I came ov",
-      "url": "https://reddit.com/r/expats/comments/1wqo4pl/tips_on_feeling_inadequate_whilst_learning_the/",
-      "timestamp": "2026-09-26T11:25:57.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 2,
-      "comments": 6
-    },
-    {
-      "id": "reddit-1wqo0dy",
-      "title": "Study places",
-      "summary": "Any place thats good to sit and study in or near Riffa thats not a coffee shop. I'm not much of a coffee drinker. Also i study after work hours so the place atleast stays open to 10pm.",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqo0dy/study_places/",
-      "timestamp": "2026-09-26T11:19:00.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 1
-    },
-    {
-      "id": "reddit-1wqnxpj",
-      "title": "Cosori 1,725 W air fryer delivered from US - advice on how to use it in Bahrain",
-      "summary": "Hi everybody, I just received a Cosori 6 QT Turbo blaze and it is wired for 120V, 60 Hz. I perhaps stupidly assumed I could use a heavy duty step down transformer but have read conflicting issues: some say no issue but u",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqnxpj/cosori_1725_w_air_fryer_delivered_from_us_advice/",
-      "timestamp": "2026-09-26T11:14:47.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "🚨 Crisis",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 18
-    },
-    {
-      "id": "reddit-1wqns92",
-      "title": "Good private doctor to heal night cough that keeps waking me up",
-      "summary": "I went to my mustowsaf more than 3 times, and tried all meds they prescribed and still nothing helped, I’m willing to try a private doctor just to get a proper opinion about what I’m going through. It’s affecting my work",
-      "url": "https://reddit.com/r/Kuwait/comments/1wqns92/good_private_doctor_to_heal_night_cough_that/",
-      "timestamp": "2026-09-26T11:06:03.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "Other",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 4,
-      "comments": 17
-    },
-    {
-      "id": "reddit-1wqnla7",
-      "title": "Right hand drive car??",
-      "summary": "Anyone have a lead or know a right-hand drive car for sale in Bahrain. Note - checked all the usual sites, but nothing showing. Need the community now. Thx",
-      "url": "https://reddit.com/r/Bahrain/comments/1wqnla7/right_hand_drive_car/",
-      "timestamp": "2026-09-26T10:55:06.000Z",
-      "source": "r/bahrain",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Bahrain",
-      "section": "💻 Tech",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 1,
-      "comments": 1
-    },
-    {
-      "id": "reddit-1wqni01",
-      "title": "Where to find N2O/Nitrous Oxide chargers (8g) in Kuwait",
-      "summary": "The title. I have a culinary syphon that's pretty much useless in Kuwait because i haven't been able to fibd any N2O chargers. I went to AlSarhan and a few other shops and checked online but doesn't seem to be in stock a",
-      "url": "https://reddit.com/r/Kuwait/comments/1wqni01/where_to_find_n2onitrous_oxide_chargers_8g_in/",
-      "timestamp": "2026-09-26T10:49:38.000Z",
-      "source": "r/kuwait",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Kuwait",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 3,
-      "comments": 4
-    },
-    {
-      "id": "reddit-1wqnhk3",
-      "title": "Open to work",
-      "summary": "Is there any company who accept expat?",
-      "url": "https://reddit.com/r/expats/comments/1wqnhk3/open_to_work/",
-      "timestamp": "2026-09-26T10:48:53.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "🌐 Expat",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 2
-    },
-    {
-      "id": "reddit-1wqnam2",
-      "title": "Can we take action on creating an Arab Parliment in the arab league ??",
-      "summary": "I want so badly to create the arab league with an arab parliment that creates laws between all member states, can we push for it, who can tell us how can we propose this ??",
-      "url": "https://reddit.com/r/arabs/comments/1wqnam2/can_we_take_action_on_creating_an_arab_parliment/",
-      "timestamp": "2026-09-26T10:37:09.000Z",
-      "source": "r/arabs",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "Regional",
-      "section": "🏛️ Politics",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 4,
-      "comments": 11
-    },
-    {
-      "id": "reddit-1wqmpkk",
-      "title": "Moving to UAE from Germany as a Senior Leader (20 YOE)",
-      "summary": "Hello there, I am from Germany and I am in the middle of interviews for a Senior Regional Business Transformation role in Dubai for a major MNC. At this point in time, I am not sure of the salary and other benefits this ",
-      "url": "https://reddit.com/r/expats/comments/1wqmpkk/moving_to_uae_from_germany_as_a_senior_leader_20/",
-      "timestamp": "2026-09-26T10:01:02.000Z",
-      "source": "r/expats",
-      "sourceType": "Reddit",
-      "tag": "SOCIAL",
-      "country": "UAE",
-      "section": "💼 Economy",
-      "sentiment": {
-        "label": "NEUTRAL",
-        "score": 0
-      },
-      "score": 0,
-      "comments": 20
     }
   ]
 }
