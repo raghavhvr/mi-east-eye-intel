@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:57:45.421Z",
+  "generated_at": "2026-12-29T09:44:42.872Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,76 +15,76 @@
     "Iran": null
   },
   "weather": {
-    "Qatar": {
-      "temp_c": 23,
-      "wind_kmh": 15,
-      "condition": "Clear",
-      "city": "Doha"
-    },
     "Saudi Arabia": {
-      "temp_c": 21,
-      "wind_kmh": 13,
+      "temp_c": 25,
+      "wind_kmh": 6,
       "condition": "Partly Cloudy",
       "city": "Riyadh"
     },
     "UAE": {
-      "temp_c": 24,
-      "wind_kmh": 7,
+      "temp_c": 25,
+      "wind_kmh": 6,
       "condition": "Partly Cloudy",
       "city": "Abu Dhabi"
     },
     "Kuwait": {
       "temp_c": 20,
-      "wind_kmh": 15,
+      "wind_kmh": 7,
       "condition": "Partly Cloudy",
       "city": "Kuwait City"
     },
+    "Qatar": {
+      "temp_c": 26,
+      "wind_kmh": 15,
+      "condition": "Clear",
+      "city": "Doha"
+    },
     "Bahrain": {
       "temp_c": 23,
-      "wind_kmh": 17,
+      "wind_kmh": 14,
       "condition": "Partly Cloudy",
       "city": "Manama"
     },
     "Oman": {
-      "temp_c": 23,
-      "wind_kmh": 18,
+      "temp_c": 25,
+      "wind_kmh": 23,
       "condition": "Partly Cloudy",
       "city": "Muscat"
     },
     "Lebanon": {
       "temp_c": 15,
-      "wind_kmh": 32,
-      "condition": "Partly Cloudy",
+      "wind_kmh": 25,
+      "condition": "Showers",
       "city": "Beirut"
     },
     "Jordan": {
-      "temp_c": 11,
-      "wind_kmh": 29,
+      "temp_c": 10,
+      "wind_kmh": 13,
       "condition": "Partly Cloudy",
       "city": "Amman"
     },
     "Iraq": {
-      "temp_c": 21,
-      "wind_kmh": 20,
+      "temp_c": 18,
+      "wind_kmh": 4,
       "condition": "Partly Cloudy",
       "city": "Baghdad"
     },
     "Egypt": {
       "temp_c": 18,
-      "wind_kmh": 13,
+      "wind_kmh": 10,
       "condition": "Partly Cloudy",
       "city": "Cairo"
     },
     "Yemen": {
       "temp_c": 25,
-      "wind_kmh": 7,
-      "condition": "Clear",
+      "wind_kmh": 3,
+      "condition": "Partly Cloudy",
       "city": "Sanaa"
     },
     "Iran": {
-      "temp_c": 7,
-      "wind_kmh": 7,
-      "condition": "Clear",
+      "temp_c": 8,
+      "wind_kmh": 4,
+      "condition": "Partly Cloudy",
       "city": "Tehran"
     }
   },
@@ -92,12 +92,12 @@
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.311233,
+    "KWD": 0.312253,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 53.881528,
-    "IQD": 1512.890194
+    "EGP": 53.881803,
+    "IQD": 1512.810463
   },
   "lottery": {
     "items": [
@@ -205,35 +205,20 @@
         "comments": 0,
         "mood": "HOPEFUL",
         "isME": false
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly93",
-        "title": "Dubai Duty Free to open distribution hub in Dubai South",
-        "summary": "Dubai Duty Free is building a \"bigger and more sophisticated (distribution) facility\" in Dubai South to support the demands of the Al Maktoum International Airport.",
-        "url": "https://www.dubai92.com/news/business/dubai-duty-free-to-open-distribution-hub-in-dubai-south/",
-        "timestamp": "2026-12-17T17:23:27Z",
-        "source": "Dubai92.com",
-        "sourceType": "NewsAPI",
-        "tag": "ME-LOT",
-        "country": "Regional",
-        "score": 0,
-        "comments": 0,
-        "mood": "NEUTRAL",
-        "isME": true
       }
     ],
     "meta": {
-      "totalSignals": 8,
-      "meSignals": 3,
+      "totalSignals": 7,
+      "meSignals": 2,
       "moodDist": {
         "HOPEFUL": 5,
         "CYNICAL": 0,
         "ANXIOUS": 2,
-        "NEUTRAL": 1
+        "NEUTRAL": 0
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 38
+      "uncertaintyScore": 29
     }
   }
 }
