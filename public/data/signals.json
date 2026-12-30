@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:44:42.872Z",
+  "generated_at": "2026-12-30T09:33:37.123Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,76 +15,76 @@
     "Iran": null
   },
   "weather": {
+    "Kuwait": {
+      "temp_c": 19,
+      "wind_kmh": 5,
+      "condition": "Partly Cloudy",
+      "city": "Kuwait City"
+    },
+    "Bahrain": {
+      "temp_c": 23,
+      "wind_kmh": 13,
+      "condition": "Partly Cloudy",
+      "city": "Manama"
+    },
     "Saudi Arabia": {
-      "temp_c": 25,
-      "wind_kmh": 6,
+      "temp_c": 24,
+      "wind_kmh": 9,
       "condition": "Partly Cloudy",
       "city": "Riyadh"
     },
     "UAE": {
-      "temp_c": 25,
-      "wind_kmh": 6,
+      "temp_c": 24,
+      "wind_kmh": 15,
       "condition": "Partly Cloudy",
       "city": "Abu Dhabi"
     },
-    "Kuwait": {
-      "temp_c": 20,
-      "wind_kmh": 7,
+    "Jordan": {
+      "temp_c": 11,
+      "wind_kmh": 22,
       "condition": "Partly Cloudy",
-      "city": "Kuwait City"
+      "city": "Amman"
+    },
+    "Egypt": {
+      "temp_c": 17,
+      "wind_kmh": 3,
+      "condition": "Partly Cloudy",
+      "city": "Cairo"
     },
     "Qatar": {
-      "temp_c": 26,
+      "temp_c": 25,
       "wind_kmh": 15,
       "condition": "Clear",
       "city": "Doha"
     },
-    "Bahrain": {
-      "temp_c": 23,
-      "wind_kmh": 14,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
-    },
     "Oman": {
       "temp_c": 25,
-      "wind_kmh": 23,
+      "wind_kmh": 20,
       "condition": "Partly Cloudy",
       "city": "Muscat"
     },
     "Lebanon": {
       "temp_c": 15,
-      "wind_kmh": 25,
-      "condition": "Showers",
+      "wind_kmh": 7,
+      "condition": "Partly Cloudy",
       "city": "Beirut"
     },
-    "Jordan": {
-      "temp_c": 10,
-      "wind_kmh": 13,
-      "condition": "Partly Cloudy",
-      "city": "Amman"
-    },
     "Iraq": {
-      "temp_c": 18,
-      "wind_kmh": 4,
+      "temp_c": 16,
+      "wind_kmh": 7,
       "condition": "Partly Cloudy",
       "city": "Baghdad"
     },
-    "Egypt": {
-      "temp_c": 18,
-      "wind_kmh": 10,
-      "condition": "Partly Cloudy",
-      "city": "Cairo"
-    },
     "Yemen": {
-      "temp_c": 25,
-      "wind_kmh": 3,
+      "temp_c": 26,
+      "wind_kmh": 5,
       "condition": "Partly Cloudy",
       "city": "Sanaa"
     },
     "Iran": {
-      "temp_c": 8,
+      "temp_c": 7,
       "wind_kmh": 4,
-      "condition": "Partly Cloudy",
+      "condition": "Rain",
       "city": "Tehran"
     }
   },
@@ -92,15 +92,75 @@
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.312253,
+    "KWD": 0.312332,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 53.881803,
-    "IQD": 1512.810463
+    "EGP": 53.819963,
+    "IQD": 1513.205594
   },
   "lottery": {
     "items": [
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "EuroMillions £44.8million Christmas Day jackpot remains unclaimed: Brits urged to check their tickets",
+        "summary": "National Lottery operator Allwyn announced one lucky player had matched all five main numbers and both Lucky Stars, becoming the fourth UK ticket holder to win a jackpot this year.",
+        "url": "https://www.dailymail.com/news/article-16398373/EuroMillions-Christmas-Day-jackpot-unclaimed-tickets.html",
+        "timestamp": "2026-12-28T21:25:22Z",
+        "source": "Dailymail.com",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Texas Lottery Will Scan Every Buyer's ID Starting Jan. 1, Even Seniors: What Players Need to Know Before 2027",
+        "summary": "Texas lottery retailers must verify every buyer's age from 1 January, as new rules also limit ticket purchases, ban online couriers and tighten sales oversight.",
+        "url": "https://www.ibtimes.com.au/texas-lottery-buyers-must-show-id-1882116",
+        "timestamp": "2026-12-28T15:45:25Z",
+        "source": "Ibtimes.com.au",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Win a mascot experience for Bournemouth fixture",
+        "summary": "One Leeds United supporter will have the chance to walk out at Elland Road as a mascot this February, with a new prize draw now live in aid of the Leeds United Foundation.The winner will take part in ...",
+        "url": "https://www.leedsunited.com/en/news/win-a-mascot-experience-for-bournemouth-fixture",
+        "timestamp": "2026-12-28T11:14:00Z",
+        "source": "Leedsunited.com",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "hn-lot-51031674",
+        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+        "summary": "3 pts · 2 comments",
+        "url": "https://news.ycombinator.com/item?id=51031674",
+        "timestamp": "2026-12-24T01:23:05.000Z",
+        "source": "Hacker News",
+        "sourceType": "HN",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 3,
+        "comments": 2,
+        "mood": "NEUTRAL",
+        "isME": false
+      },
       {
         "id": "newsapi-lot-aHR0cHM6Ly85",
         "title": "EcoFlow Xmas Holiday Sale drops TITAN Classic 500W solar bundle + FREE Power Hat to $2,849 low ($1,378 off), more from $229",
@@ -175,50 +235,20 @@
         "comments": 0,
         "mood": "HOPEFUL",
         "isME": true
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly85",
-        "title": "Best Buy launches final Last-Minute Doorbuster Savings sale before holidays: Apple, Android, games, TVs, LEGO, more",
-        "summary": "Best Buy has now launched a giant Last-Minute Savings sale and what might very well be its final Doorbuster deals of the year. While Amazon is still offering better deals on big ticket items like AirPods Pro 3 at $100 off, the new AirPods 5 at the $89 all-tim…",
-        "url": "https://9to5toys.com/2026/12/18/best-buy-launches-final-last-minute-doorbuster-savings-sale/",
-        "timestamp": "2026-12-18T10:35:52Z",
-        "source": "9to5Toys",
-        "sourceType": "NewsAPI",
-        "tag": "ME-LOT",
-        "country": "Regional",
-        "score": 0,
-        "comments": 0,
-        "mood": "ANXIOUS",
-        "isME": true
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly9r",
-        "title": "Promo J.Chicken Grand Opening Whole Chicken Rp30.000",
-        "summary": "Promo J.Chicken Grand Opening Whole Chicken Rp30.000 untuk 30 orang pertama, diskon 50% dan lucky draw di Tasikmalaya, 20–23 Desember 2026. SAMPURASUN, WARGI TASIKMALAYA!  Kabar gembira buat para pencinta ayam crispy! J.Chicken resmi membuka - [ baca lebi…",
-        "url": "https://katalogpromosi.com/promo-j-chicken-grand-opening-whole-chicken-rp30-000/",
-        "timestamp": "2026-12-18T07:00:07Z",
-        "source": "Katalogpromosi.com",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
       }
     ],
     "meta": {
-      "totalSignals": 7,
-      "meSignals": 2,
+      "totalSignals": 9,
+      "meSignals": 1,
       "moodDist": {
-        "HOPEFUL": 5,
+        "HOPEFUL": 7,
         "CYNICAL": 0,
-        "ANXIOUS": 2,
-        "NEUTRAL": 0
+        "ANXIOUS": 1,
+        "NEUTRAL": 1
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 29
+      "uncertaintyScore": 22
     }
   }
 }
