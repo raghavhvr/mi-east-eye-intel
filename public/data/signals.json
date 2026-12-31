@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:33:37.123Z",
+  "generated_at": "2026-12-31T09:36:15.652Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,92 +15,107 @@
     "Iran": null
   },
   "weather": {
-    "Kuwait": {
-      "temp_c": 19,
-      "wind_kmh": 5,
-      "condition": "Partly Cloudy",
-      "city": "Kuwait City"
-    },
-    "Bahrain": {
-      "temp_c": 23,
-      "wind_kmh": 13,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
-    },
-    "Saudi Arabia": {
-      "temp_c": 24,
-      "wind_kmh": 9,
-      "condition": "Partly Cloudy",
-      "city": "Riyadh"
-    },
-    "UAE": {
-      "temp_c": 24,
-      "wind_kmh": 15,
-      "condition": "Partly Cloudy",
-      "city": "Abu Dhabi"
-    },
-    "Jordan": {
-      "temp_c": 11,
-      "wind_kmh": 22,
-      "condition": "Partly Cloudy",
-      "city": "Amman"
-    },
     "Egypt": {
       "temp_c": 17,
-      "wind_kmh": 3,
+      "wind_kmh": 4,
       "condition": "Partly Cloudy",
       "city": "Cairo"
     },
-    "Qatar": {
-      "temp_c": 25,
-      "wind_kmh": 15,
-      "condition": "Clear",
-      "city": "Doha"
-    },
     "Oman": {
-      "temp_c": 25,
-      "wind_kmh": 20,
+      "temp_c": 26,
+      "wind_kmh": 22,
       "condition": "Partly Cloudy",
       "city": "Muscat"
     },
+    "Jordan": {
+      "temp_c": 11,
+      "wind_kmh": 15,
+      "condition": "Partly Cloudy",
+      "city": "Amman"
+    },
     "Lebanon": {
-      "temp_c": 15,
-      "wind_kmh": 7,
+      "temp_c": 16,
+      "wind_kmh": 3,
       "condition": "Partly Cloudy",
       "city": "Beirut"
     },
-    "Iraq": {
-      "temp_c": 16,
+    "Kuwait": {
+      "temp_c": 19,
       "wind_kmh": 7,
       "condition": "Partly Cloudy",
+      "city": "Kuwait City"
+    },
+    "Iraq": {
+      "temp_c": 16,
+      "wind_kmh": 8,
+      "condition": "Clear",
       "city": "Baghdad"
+    },
+    "Qatar": {
+      "temp_c": 24,
+      "wind_kmh": 13,
+      "condition": "Clear",
+      "city": "Doha"
     },
     "Yemen": {
       "temp_c": 26,
-      "wind_kmh": 5,
+      "wind_kmh": 7,
       "condition": "Partly Cloudy",
       "city": "Sanaa"
     },
+    "Bahrain": {
+      "temp_c": 23,
+      "wind_kmh": 7,
+      "condition": "Partly Cloudy",
+      "city": "Manama"
+    },
+    "UAE": {
+      "temp_c": 25,
+      "wind_kmh": 17,
+      "condition": "Rain",
+      "city": "Abu Dhabi"
+    },
     "Iran": {
       "temp_c": 7,
-      "wind_kmh": 4,
-      "condition": "Rain",
+      "wind_kmh": 7,
+      "condition": "Showers",
       "city": "Tehran"
+    },
+    "Saudi Arabia": {
+      "temp_c": 21,
+      "wind_kmh": 7,
+      "condition": "Partly Cloudy",
+      "city": "Riyadh"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.312332,
+    "KWD": 0.312057,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 53.819963,
-    "IQD": 1513.205594
+    "EGP": 53.44689,
+    "IQD": 1513.292202
   },
   "lottery": {
     "items": [
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Powerball Winning Numbers for Dec. 28: No Jackpot Winner, but 14 Tickets Hit Big as Prize Jumps to $146M",
+        "summary": "No ticket matched all six numbers in Monday's Powerball drawing, lifting the jackpot to an estimated $146 million. Fourteen tickets won prizes of $50,000 or more.",
+        "url": "https://www.ibtimes.com.au/powerball-jackpot-rises-146-million-no-winner-1882259",
+        "timestamp": "2026-12-29T13:08:18Z",
+        "source": "Ibtimes.com.au",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "newsapi-lot-aHR0cHM6Ly93",
         "title": "EuroMillions £44.8million Christmas Day jackpot remains unclaimed: Brits urged to check their tickets",
@@ -238,17 +253,17 @@
       }
     ],
     "meta": {
-      "totalSignals": 9,
+      "totalSignals": 10,
       "meSignals": 1,
       "moodDist": {
-        "HOPEFUL": 7,
+        "HOPEFUL": 8,
         "CYNICAL": 0,
         "ANXIOUS": 1,
         "NEUTRAL": 1
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 22
+      "uncertaintyScore": 20
     }
   }
 }
