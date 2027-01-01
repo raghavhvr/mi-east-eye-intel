@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:36:15.652Z",
+  "generated_at": "2027-01-01T09:55:27.933Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,92 +15,107 @@
     "Iran": null
   },
   "weather": {
-    "Egypt": {
-      "temp_c": 17,
-      "wind_kmh": 4,
+    "Qatar": {
+      "temp_c": 21,
+      "wind_kmh": 20,
+      "condition": "Clear",
+      "city": "Doha"
+    },
+    "Bahrain": {
+      "temp_c": 20,
+      "wind_kmh": 27,
       "condition": "Partly Cloudy",
-      "city": "Cairo"
+      "city": "Manama"
     },
     "Oman": {
-      "temp_c": 26,
-      "wind_kmh": 22,
+      "temp_c": 27,
+      "wind_kmh": 21,
       "condition": "Partly Cloudy",
       "city": "Muscat"
     },
     "Jordan": {
-      "temp_c": 11,
-      "wind_kmh": 15,
+      "temp_c": 12,
+      "wind_kmh": 2,
       "condition": "Partly Cloudy",
       "city": "Amman"
     },
     "Lebanon": {
-      "temp_c": 16,
+      "temp_c": 17,
       "wind_kmh": 3,
-      "condition": "Partly Cloudy",
+      "condition": "Clear",
       "city": "Beirut"
     },
-    "Kuwait": {
-      "temp_c": 19,
-      "wind_kmh": 7,
-      "condition": "Partly Cloudy",
-      "city": "Kuwait City"
-    },
     "Iraq": {
-      "temp_c": 16,
-      "wind_kmh": 8,
-      "condition": "Clear",
+      "temp_c": 13,
+      "wind_kmh": 10,
+      "condition": "Partly Cloudy",
       "city": "Baghdad"
     },
-    "Qatar": {
-      "temp_c": 24,
-      "wind_kmh": 13,
+    "Egypt": {
+      "temp_c": 18,
+      "wind_kmh": 12,
+      "condition": "Partly Cloudy",
+      "city": "Cairo"
+    },
+    "Saudi Arabia": {
+      "temp_c": 19,
+      "wind_kmh": 6,
       "condition": "Clear",
-      "city": "Doha"
-    },
-    "Yemen": {
-      "temp_c": 26,
-      "wind_kmh": 7,
-      "condition": "Partly Cloudy",
-      "city": "Sanaa"
-    },
-    "Bahrain": {
-      "temp_c": 23,
-      "wind_kmh": 7,
-      "condition": "Partly Cloudy",
-      "city": "Manama"
+      "city": "Riyadh"
     },
     "UAE": {
-      "temp_c": 25,
+      "temp_c": 21,
       "wind_kmh": 17,
       "condition": "Rain",
       "city": "Abu Dhabi"
     },
+    "Kuwait": {
+      "temp_c": 18,
+      "wind_kmh": 16,
+      "condition": "Clear",
+      "city": "Kuwait City"
+    },
     "Iran": {
       "temp_c": 7,
-      "wind_kmh": 7,
-      "condition": "Showers",
+      "wind_kmh": 4,
+      "condition": "Partly Cloudy",
       "city": "Tehran"
     },
-    "Saudi Arabia": {
+    "Yemen": {
       "temp_c": 21,
-      "wind_kmh": 7,
-      "condition": "Partly Cloudy",
-      "city": "Riyadh"
+      "wind_kmh": 10,
+      "condition": "Rain",
+      "city": "Sanaa"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.312057,
+    "KWD": 0.312347,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 53.44689,
-    "IQD": 1513.292202
+    "EGP": 53.362408,
+    "IQD": 1513.776413
   },
   "lottery": {
     "items": [
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly9u",
+        "title": "Check your lottery tickets — an $847M Powerball prize sold in November still isn’t claimed",
+        "summary": "Who dropped the ball?",
+        "url": "https://nypost.com/2026/12/30/lifestyle/847-million-powerball-lottery-still-unclaimed-since-november/",
+        "timestamp": "2026-12-30T18:38:14Z",
+        "source": "New York Post",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "newsapi-lot-aHR0cHM6Ly93",
         "title": "Powerball Winning Numbers for Dec. 28: No Jackpot Winner, but 14 Tickets Hit Big as Prize Jumps to $146M",
@@ -205,65 +220,20 @@
         "comments": 0,
         "mood": "HOPEFUL",
         "isME": false
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly9u",
-        "title": "Maryland lottery winner lands in ER with ‘heart attack’ fearing someone took his $30K prize",
-        "summary": "“I thought I was having a heart attack!” Anthony Harrington told lottery officials. “This ticket put me in the hospital.\"",
-        "url": "https://nypost.com/2026/12/20/us-news/maryland-lottery-winner-lands-in-er-with-heart-attack-fearing-someone-took-his-30k-prize/",
-        "timestamp": "2026-12-20T17:14:22Z",
-        "source": "New York Post",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": false
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly93",
-        "title": "Alberta joins B.C., Ontario in releasing only first names of lotto winners",
-        "summary": "Lottery winners in Alberta will have a bit more privacy going forward, as Alberta, Gaming, Liquor and Cannabis (AGLC) confirms it will release only their first names and last initials.",
-        "url": "https://www.cbc.ca/news/canada/calgary/alberta-lottery-winners-first-names-9.7468785",
-        "timestamp": "2026-12-19T19:16:25Z",
-        "source": "CBC News",
-        "sourceType": "NewsAPI",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 0,
-        "comments": 0,
-        "mood": "ANXIOUS",
-        "isME": false
-      },
-      {
-        "id": "newsapi-lot-aHR0cHM6Ly9u",
-        "title": "Sneaky Mamdani pushed $27M in contracts to cronies — and illegally shortened public comment period to mere hours",
-        "summary": "NYC Mayor Zohran Mamdani's administration awarded at least $27 million in contracts to political cronies this year without giving the public virtually any time to comment on the big ticket deals -- a move that is in direct defiance of the law, The Post has le…",
-        "url": "https://nypost.com/2026/12/19/us-news/mamdani-admin-awarded-nearly-30m-in-contracts-to-cronies-without-giving-public-enough-time-to-weigh-in-violating-city-law/",
-        "timestamp": "2026-12-19T15:08:21Z",
-        "source": "New York Post",
-        "sourceType": "NewsAPI",
-        "tag": "ME-LOT",
-        "country": "Regional",
-        "score": 0,
-        "comments": 0,
-        "mood": "HOPEFUL",
-        "isME": true
       }
     ],
     "meta": {
-      "totalSignals": 10,
-      "meSignals": 1,
+      "totalSignals": 8,
+      "meSignals": 0,
       "moodDist": {
-        "HOPEFUL": 8,
+        "HOPEFUL": 7,
         "CYNICAL": 0,
-        "ANXIOUS": 1,
+        "ANXIOUS": 0,
         "NEUTRAL": 1
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 20
+      "uncertaintyScore": 13
     }
   }
 }
