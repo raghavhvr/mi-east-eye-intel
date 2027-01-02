@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:55:27.933Z",
+  "generated_at": "2027-01-02T09:20:24.415Z",
   "gdelt_tone": {
     "UAE": null,
     "Saudi Arabia": null,
@@ -15,92 +15,122 @@
     "Iran": null
   },
   "weather": {
-    "Qatar": {
+    "UAE": {
       "temp_c": 21,
+      "wind_kmh": 22,
+      "condition": "Partly Cloudy",
+      "city": "Abu Dhabi"
+    },
+    "Saudi Arabia": {
+      "temp_c": 16,
+      "wind_kmh": 4,
+      "condition": "Clear",
+      "city": "Riyadh"
+    },
+    "Kuwait": {
+      "temp_c": 15,
+      "wind_kmh": 11,
+      "condition": "Clear",
+      "city": "Kuwait City"
+    },
+    "Qatar": {
+      "temp_c": 20,
       "wind_kmh": 20,
       "condition": "Clear",
       "city": "Doha"
     },
+    "Oman": {
+      "temp_c": 24,
+      "wind_kmh": 26,
+      "condition": "Clear",
+      "city": "Muscat"
+    },
     "Bahrain": {
-      "temp_c": 20,
-      "wind_kmh": 27,
+      "temp_c": 17,
+      "wind_kmh": 24,
       "condition": "Partly Cloudy",
       "city": "Manama"
     },
-    "Oman": {
-      "temp_c": 27,
-      "wind_kmh": 21,
+    "Egypt": {
+      "temp_c": 17,
+      "wind_kmh": 11,
+      "condition": "Clear",
+      "city": "Cairo"
+    },
+    "Iraq": {
+      "temp_c": 14,
+      "wind_kmh": 6,
       "condition": "Partly Cloudy",
-      "city": "Muscat"
+      "city": "Baghdad"
     },
     "Jordan": {
-      "temp_c": 12,
-      "wind_kmh": 2,
+      "temp_c": 11,
+      "wind_kmh": 15,
       "condition": "Partly Cloudy",
       "city": "Amman"
     },
     "Lebanon": {
       "temp_c": 17,
-      "wind_kmh": 3,
-      "condition": "Clear",
+      "wind_kmh": 7,
+      "condition": "Partly Cloudy",
       "city": "Beirut"
     },
-    "Iraq": {
-      "temp_c": 13,
-      "wind_kmh": 10,
-      "condition": "Partly Cloudy",
-      "city": "Baghdad"
-    },
-    "Egypt": {
-      "temp_c": 18,
-      "wind_kmh": 12,
-      "condition": "Partly Cloudy",
-      "city": "Cairo"
-    },
-    "Saudi Arabia": {
-      "temp_c": 19,
-      "wind_kmh": 6,
-      "condition": "Clear",
-      "city": "Riyadh"
-    },
-    "UAE": {
-      "temp_c": 21,
-      "wind_kmh": 17,
+    "Yemen": {
+      "temp_c": 22,
+      "wind_kmh": 14,
       "condition": "Rain",
-      "city": "Abu Dhabi"
-    },
-    "Kuwait": {
-      "temp_c": 18,
-      "wind_kmh": 16,
-      "condition": "Clear",
-      "city": "Kuwait City"
+      "city": "Sanaa"
     },
     "Iran": {
       "temp_c": 7,
-      "wind_kmh": 4,
-      "condition": "Partly Cloudy",
+      "wind_kmh": 5,
+      "condition": "Clear",
       "city": "Tehran"
-    },
-    "Yemen": {
-      "temp_c": 21,
-      "wind_kmh": 10,
-      "condition": "Rain",
-      "city": "Sanaa"
     }
   },
   "fx": {
     "AED": 3.6725,
     "SAR": 3.75,
     "QAR": 3.64,
-    "KWD": 0.312347,
+    "KWD": 0.312147,
     "BHR": 0.376,
     "OMR": 0.384497,
     "JOD": 0.709,
-    "EGP": 53.362408,
-    "IQD": 1513.776413
+    "EGP": 53.339942,
+    "IQD": 1513.785614
   },
   "lottery": {
     "items": [
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Two lucky lottery winners start the new year sharing huge $40million jackpot - but are too busy celebrating to claim their loot",
+        "summary": "Two incredibly lucky Aussies are waking up on New Year's Day completely unaware they've become multi-millionaires after winning an eye-watering $22million.",
+        "url": "https://www.dailymail.com/news/article-16404807/powerball-results-draw-1598-new-years-eve-western-australia-winners.html",
+        "timestamp": "2027-01-01T01:22:51Z",
+        "source": "Dailymail.com",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
+      {
+        "id": "newsapi-lot-aHR0cHM6Ly93",
+        "title": "Win a Locker of Your Choice up to The Value of $1,199 from Mustard Made",
+        "summary": "Prize draw details\nWin a locker of your choice up to the value of A$1,199.\n\nPlay Stack It, post your score to the leaderboard and enter your details to go in the draw to win. 1 entry per person. Your position on the leaderboard does not affect your chance of …",
+        "url": "https://www.ozbargain.com.au/node/991270",
+        "timestamp": "2027-01-01T00:11:59Z",
+        "source": "Ozbargain.com.au",
+        "sourceType": "NewsAPI",
+        "tag": "LOT",
+        "country": "Global",
+        "score": 0,
+        "comments": 0,
+        "mood": "HOPEFUL",
+        "isME": false
+      },
       {
         "id": "newsapi-lot-aHR0cHM6Ly9u",
         "title": "Check your lottery tickets — an $847M Powerball prize sold in November still isn’t claimed",
@@ -177,21 +207,6 @@
         "isME": false
       },
       {
-        "id": "hn-lot-51031674",
-        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
-        "summary": "3 pts · 2 comments",
-        "url": "https://news.ycombinator.com/item?id=51031674",
-        "timestamp": "2026-12-24T01:23:05.000Z",
-        "source": "Hacker News",
-        "sourceType": "HN",
-        "tag": "LOT",
-        "country": "Global",
-        "score": 3,
-        "comments": 2,
-        "mood": "NEUTRAL",
-        "isME": false
-      },
-      {
         "id": "newsapi-lot-aHR0cHM6Ly85",
         "title": "EcoFlow Xmas Holiday Sale drops TITAN Classic 500W solar bundle + FREE Power Hat to $2,849 low ($1,378 off), more from $229",
         "summary": "EcoFlow has begun its Christmas Holiday power station sale, complete with a bonus extra savings code, FREE gifts on orders over $800, and Lucky Draw spins for gift cards with orders over $1,500. One notable, well-rounded bundle is the TITAN Classic 5,017.6Wh …",
@@ -223,17 +238,17 @@
       }
     ],
     "meta": {
-      "totalSignals": 8,
+      "totalSignals": 9,
       "meSignals": 0,
       "moodDist": {
-        "HOPEFUL": 7,
+        "HOPEFUL": 9,
         "CYNICAL": 0,
         "ANXIOUS": 0,
-        "NEUTRAL": 1
+        "NEUTRAL": 0
       },
       "dominantMood": "HOPEFUL",
       "avgUpvoteRatio": 75,
-      "uncertaintyScore": 13
+      "uncertaintyScore": 0
     }
   }
 }
